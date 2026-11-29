@@ -1,5 +1,27 @@
 # Ajan iş akışı
 
+> **2026-11-29'dan beri otopilot düzeni geçerli.** Eski haftalık plan/onay düzeni (Analist + Planlayıcı, Kalite Kontrol, build-reels) kapatıldı; aşağıdaki eski tablo yalnızca kayıt için duruyor.
+
+## Otopilot (günde 1 reel, insan onayı olmadan)
+```
+Her gün 10:41  Otopilot Üretici (Claude, kullanıcının bilgisayarı gerekir: Renderforest web dudak senkronu)
+               → senaryo (güncel skill'ler + lessons.md) → ElevenLabs v4 (tts.yml) → Renderforest → kurgu → kapak → SEO
+               → bağımsız eleştirmen ön izlemesi → autopilot_gate.py → main'e approved (16:48)
+Her gün 16:49  Yayın tetikleyici (Claude) → publish.yml (Instagram + hikâye + YouTube Shorts)
+Her gün 20:13  Otopilot Eleştirmen (Claude) → report.yml ile taze istatistik → kalite + performans eleştirisi
+               → lessons.md (ertesi gün üretici uygular) + log
+Kapatma anahtarı: content/autopilot/config.json "enabled": false
+```
+| Ajan | Talimat |
+|---|---|
+| Otopilot Üretici | `agents/otopilot-uretici.md` |
+| Otopilot Eleştirmen | `agents/otopilot-elestirmen.md` |
+
+Kurallar: secret okunmaz/yazılmaz; Instagram/Meta'ya doğrudan bağlanılmaz (yayın yalnızca publish.yml); takip/beğeni/yorum/DM otomasyonu yok.
+
+---
+## Eski düzen (kapalı)
+
 OpenClaw ya da başka bir ajan çerçevesi kullanılmaz. Ajanlar **Claude zamanlanmış görevleridir**: her çalışmada bu repoyu açan yeni bir Claude oturumu başlar, buradaki talimat dosyasını okur, işini yapar ve sonucu **PR veya PR yorumu** olarak bırakır. Mekanik işleri (kayıt, kurgu, yayın, istatistik) GitHub Actions yapar.
 
 ```

@@ -1,0 +1,100 @@
+{
+  "_not": "Otopilot ayarları. enabled:false → üretici üretmez, publish_due 'autopilot' işaretli spec'leri yayınlamaz (kapatma anahtarı).",
+  "enabled": true,
+  "timezone": "Europe/Istanbul",
+  "per_day": 1,
+  "slot": "16:48",
+  "slot_note": "Analiz 2026-11-29: 16:48 (L7, denemede). Saat değişikliği için en az 14 günlük veri ve 2 karşılaştırmalı deneme gerekir.",
+  "producer_start": "10:41",
+  "critic_start": "20:13",
+  "series": {
+    "rotation": {
+      "Mon": "ellietom",
+      "Tue": "harf",
+      "Wed": "duel2",
+      "Thu": "ellietom",
+      "Fri": "duel2",
+      "Sat": "harf",
+      "Sun": "ellietom"
+    },
+    "allowed": [
+      "harf",
+      "duel2",
+      "ellietom"
+    ],
+    "note": "Analiz 2026-11-29 (L1, L5): haftada 4 anlatımlı (harf, duel2) + 3 Ellie & Tom. Cumartesi erişimi en güçlü gün, bu yüzden harf. Eleştirmenin aktif dersleri sırayı değiştirebilir."
+  },
+  "characters": {
+    "Ellie": {
+      "image": "https://halililik86-alt.github.io/media/elif.jpg",
+      "voice": "pFZP5JQG7iQjIQuC4Bku",
+      "voice_name": "Lily",
+      "role": "Londralı, kalıpları harfiyen anlar"
+    },
+    "Tom": {
+      "image": "https://halililik86-alt.github.io/media/tom.jpg",
+      "voice": "bIHbv24MWmeRgasZH58o",
+      "voice_name": "Will",
+      "role": "Ellie'nin arkadaşı, İngiliz"
+    },
+    "Kerem": {
+      "image": "https://halililik86-alt.github.io/media/oliver.jpg",
+      "voice": "sqN4QwtcnanCCWx6TTYj",
+      "voice_name": "Eyyup Okan",
+      "role": "Türk, Türkçe kalıpları harfiyen çevirir; 'No problem. My English is perfect.'"
+    },
+    "Anne": {
+      "image": "https://halililik86-alt.github.io/media/anne.jpg",
+      "voice": "5RqXmIU9ikjifeWoXHMG",
+      "voice_name": "Ayça",
+      "role": "Kerem'in annesi, Türk annesi mizahı"
+    }
+  },
+  "narrators": {
+    "tr": {
+      "voice": "5RqXmIU9ikjifeWoXHMG",
+      "name": "Ayça"
+    },
+    "en_pronunciation": {
+      "voice": "Xb7hH8MSUJpSbSDYk0k2",
+      "name": "Alice"
+    },
+    "en_uk": {
+      "voice": "JBFqnCBsd6RMkjVDRZzb",
+      "name": "George"
+    }
+  },
+  "guests": {
+    "allowed": true,
+    "rules": "Ana karakterler (Ellie, Tom, Kerem, Anne) korunur; her bölümde en çok 1 konuk. Konuk görseli Renderforest AI Image ile ana karakterlerin stilinde (Pixar tarzı 3B) üretilir, media/guests/<ad>.jpg olarak site deposuna konur ve buraya eklenir. Gerçek kişi, ünlü veya marka karakteri YOK. Ses ElevenLabs kütüphanesinden (tts voices listesi), her konuğa sabit ses.",
+    "list": {}
+  },
+  "tts": {
+    "model": [
+      "eleven_v4",
+      "eleven_v3"
+    ],
+    "timestamps": true
+  },
+  "renderforest": {
+    "lipsync": "web",
+    "web_model": "Renderforest Fast",
+    "web_flow": "agents/otopilot-uretici.md 'Renderforest web dudak senkronu' bölümü",
+    "fallback": "Bilgisayar/tarayıcı erişilemezse MCP forest-1.0 + replik prompt'ta + say:[id,'auto'] hizalama",
+    "max_credits_per_day": 80
+  },
+  "gates": {
+    "min_sec": 8,
+    "max_sec": 25,
+    "lufs_min": -20,
+    "lufs_max": -10,
+    "silence_db": -40,
+    "max_silence_sec": 1.3,
+    "banned_words": [
+      "küfür",
+      "siyaset",
+      "seçim",
+      "parti"
+    ]
+  }
+}

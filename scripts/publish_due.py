@@ -27,6 +27,15 @@ def video_file(s):
     return video
 
 
+def autopilot_on():
+    # Kapatma anahtarı: content/autopilot/config.json "enabled": false iken otopilot spec'leri yayınlanmaz.
+    try:
+        return json.load(open(os.path.join(ROOT, 'content/autopilot/config.json'), encoding='utf-8')).get('enabled', False)
+    except FileNotFoundError:
+        return False
+
+
+
 def main():
     dry = '--dry-run' in sys.argv
     mx = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 1
@@ -39,6 +48,8 @@ def main():
     due = []
     for path in sorted(glob.glob(os.path.join(ROOT, 'content/reels/*.json'))):
         s = json.load(open(path, encoding='utf-8'))
+        if s.get('autopilot') and not autopilot_on():
+            continue  # kapatma anahtarı
         if s.get('status') == 'approved' and dt.datetime.fromisoformat(s['publish_at']) <= now:
             due.append((s['publish_at'], path, s))
     due.sort()
