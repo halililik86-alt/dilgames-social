@@ -6,7 +6,7 @@
   "series": "İKİ KÂĞIT ARASI",
   "episode": 6,
   "episodes": 20,
-  "status": "approved",
+  "status": "published",
   "video": "media/kagit/kagit-06-arkandaki-ses.mp4",
   "video_url": "https://halililik86-alt.github.io/reels/kagit-06-arkandaki-ses.mp4",
   "duration": 19.23,
@@ -63,5 +63,16 @@
     "elie ve tom",
     "ingilizce kalıplar",
     "animasyon dizi"
-  ]
+  ],
+  "media_id": "18003711144040779",
+  "permalink": "https://www.instagram.com/reel/DgU-pL3iALl/",
+  "published_at": "2026-11-29T13:51:58+0000",
+  "story_id": "17955311754050018",
+  "youtube": {
+    "video_id": "IGkG01nZgjM",
+    "url": "https://youtube.com/shorts/IGkG01nZgjM",
+    "privacy": "public",
+    "uploaded_at": "2026-11-29T13:52:49+00:00",
+    "thumbnail": "custom"
+  }
 }
