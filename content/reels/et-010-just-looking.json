@@ -5,7 +5,7 @@
   "pillar": "mizah",
   "series": "ELLIE & TOM",
   "episode": 10,
-  "status": "approved",
+  "status": "paused",
   "video": "media/ellie-tom/et-010-just-looking.mp4",
   "video_url": "https://halililik86-alt.github.io/reels/et-010-just-looking.mp4",
   "duration": 13.67,
@@ -60,5 +60,6 @@
     "ellie ve tom"
   ],
   "cover_y": 250,
-  "publish_at": "2026-11-29T21:48:00+03:00"
+  "publish_at": "2026-11-29T21:48:00+03:00",
+  "paused_reason": "2026-11-29 kullanıcı tüm planlı paylaşımları durdurdu (otopilot öncesi)"
 }

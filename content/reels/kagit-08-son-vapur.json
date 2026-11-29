@@ -6,7 +6,7 @@
   "series": "İKİ KÂĞIT ARASI",
   "episode": 8,
   "episodes": 20,
-  "status": "approved",
+  "status": "paused",
   "video": "media/kagit/kagit-08-son-vapur.mp4",
   "video_url": "https://halililik86-alt.github.io/reels/kagit-08-son-vapur.mp4",
   "duration": 19.63,
@@ -63,5 +63,6 @@
     "elie ve tom",
     "ingilizce kalıplar",
     "animasyon dizi"
-  ]
+  ],
+  "paused_reason": "2026-11-29 kullanıcı tüm planlı paylaşımları durdurdu (otopilot öncesi)"
 }
