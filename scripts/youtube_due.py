@@ -71,6 +71,15 @@ def backfill_thumbs(dry, mx=3):
             json.dump(s, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2); open(p, 'a').write('\n')
 
 
+def autopilot_on():
+    # Kapatma anahtarı: content/autopilot/config.json "enabled": false iken otopilot spec'leri yayınlanmaz.
+    try:
+        return json.load(open(os.path.join(ROOT, 'content/autopilot/config.json'), encoding='utf-8')).get('enabled', False)
+    except FileNotFoundError:
+        return False
+
+
+
 def main():
     dry = '--dry-run' in sys.argv
     mx = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 1
@@ -80,6 +89,8 @@ def main():
     due = []
     for p in sorted(glob.glob(os.path.join(ROOT, 'content/reels/*.json'))):
         s = json.load(open(p, encoding='utf-8'))
+        if s.get('autopilot') and s.get('status') == 'approved' and not autopilot_on():
+            continue  # kapatma anahtarı
         if s.get('status') not in ('approved', 'published') or s.get('youtube') or s.get('media') in ('image', 'story'):
             continue
         at = dt.datetime.fromisoformat(s['publish_at'])
