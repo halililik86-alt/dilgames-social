@@ -1,0 +1,19 @@
+{
+ "model": ["eleven_v4", "eleven_v3"],
+ "timestamps": true,
+ "lines": [
+  {"id": "e1", "voice": "pFZP5JQG7iQjIQuC4Bku", "text": "[British accent] [confident, relaxed] Fixing this? It's a piece of cake!", "settings": {"stability": 0.45}},
+  {"id": "t1", "voice": "bIHbv24MWmeRgasZH58o", "text": "[excited, mouth half full] Cake?! [pause] Where's my piece?", "settings": {"stability": 0.4}},
+  {"id": "e2", "voice": "pFZP5JQG7iQjIQuC4Bku", "text": "[British accent] [exasperated, laughing] Tom! It means it's EASY!", "settings": {"stability": 0.45}},
+  {"id": "p1", "voice": "Xb7hH8MSUJpSbSDYk0k2", "text": "It's a piece of cake.", "settings": {"stability": 0.6}},
+  {"id": "n1", "voice": "5RqXmIU9ikjifeWoXHMG", "language": "tr", "text": "[playfully] Yani: çok kolay! [pause] Pasta değil!", "settings": {"stability": 0.5}}
+ ],
+ "sfx": [
+  {"id": "whoosh", "text": "soft quick whoosh transition", "seconds": 0.6},
+  {"id": "plate", "text": "ceramic dessert plate set down on a wooden cafe table, fork clink", "seconds": 1.0},
+  {"id": "sting", "text": "short comedic cartoon surprise sting", "seconds": 1.0},
+  {"id": "laugh", "text": "short sitcom studio audience laugh", "seconds": 2.0},
+  {"id": "cafe", "text": "cozy London cafe ambience, soft chatter, coffee machine, cups clinking, gentle", "seconds": 14},
+  {"id": "music", "text": "light playful pizzicato comedy background music, cheerful, no vocals, loopable", "seconds": 14}
+ ]
+}
