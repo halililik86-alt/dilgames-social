@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T19:49:32+00:00",
+ "at": "2026-11-29T22:40:59+00:00",
  "account": {
   "id": "17841416860945444",
   "followers_count": 100,
@@ -17,15 +17,15 @@
    "permalink": "https://www.instagram.com/reel/DgU-pL3iALl/",
    "timestamp": "2026-11-29T13:51:58+0000",
    "insights": {
-    "views": 173,
-    "reach": 154,
+    "views": 174,
+    "reach": 155,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 2677,
-    "ig_reels_video_view_total_time": 420310
+    "ig_reels_avg_watch_time": 2671,
+    "ig_reels_video_view_total_time": 422074
    }
   },
   {
@@ -59,15 +59,15 @@
    "permalink": "https://www.instagram.com/reel/DgSZ-XIBCKj/",
    "timestamp": "2026-11-28T13:53:10+0000",
    "insights": {
-    "views": 483,
-    "reach": 407,
+    "views": 484,
+    "reach": 408,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 4,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 6021,
-    "ig_reels_video_view_total_time": 2504795
+    "ig_reels_avg_watch_time": 6011,
+    "ig_reels_video_view_total_time": 2506764
    }
   },
   {
@@ -415,15 +415,15 @@
    "permalink": "https://www.instagram.com/reel/DfkDn_vim70/",
    "timestamp": "2026-11-10T13:52:41+0000",
    "insights": {
-    "views": 2069,
+    "views": 2071,
     "reach": 1679,
     "likes": 8,
     "comments": 0,
     "shares": 1,
     "saved": 1,
     "total_interactions": 10,
-    "ig_reels_avg_watch_time": 10370,
-    "ig_reels_video_view_total_time": 17360247
+    "ig_reels_avg_watch_time": 10377,
+    "ig_reels_video_view_total_time": 17382828
    }
   },
   {
@@ -1671,7 +1671,32 @@
       "end_time": "2026-11-27T08:00:00+0000"
      },
      {
-      "value": {},
+      "value": {
+       "0": 45,
+       "1": 42,
+       "2": 49,
+       "3": 53,
+       "4": 48,
+       "5": 53,
+       "6": 51,
+       "7": 56,
+       "8": 54,
+       "9": 52,
+       "10": 56,
+       "11": 54,
+       "12": 52,
+       "13": 44,
+       "14": 37,
+       "15": 25,
+       "16": 16,
+       "17": 10,
+       "18": 8,
+       "19": 8,
+       "20": 13,
+       "21": 21,
+       "22": 28,
+       "23": 34
+      },
       "end_time": "2026-11-28T08:00:00+0000"
      },
      {
@@ -1684,8 +1709,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1794772306&until=1795377106",
-   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1795981908&until=1796586708"
+   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1794782681&until=1795387481",
+   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1795992283&until=1796597083"
   }
  },
  "daily": {
@@ -1808,7 +1833,7 @@
       "end_time": "2026-11-28T08:00:00+0000"
      },
      {
-      "value": 333,
+      "value": 337,
       "end_time": "2026-11-29T08:00:00+0000"
      }
     ],
@@ -1942,8 +1967,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1790970706&until=1793476306",
-   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1795981908&until=1798487508"
+   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1790981081&until=1793486681",
+   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1795992283&until=1798497883"
   }
  },
  "demographics": {
@@ -1963,6 +1988,12 @@
        "results": [
         {
          "dimension_values": [
+          "London, England"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
           "Webster, Texas"
          ],
          "value": 1
@@ -1970,6 +2001,12 @@
         {
          "dimension_values": [
           "Bishkek, Bishkek"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Erdemli, Mersin Province"
          ],
          "value": 1
         },
@@ -1987,6 +2024,12 @@
         },
         {
          "dimension_values": [
+          "Incili, Sakarya Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
           "Sogutlu, Trabzon Province"
          ],
          "value": 2
@@ -1999,7 +2042,13 @@
         },
         {
          "dimension_values": [
-          "Karachi, Sindh"
+          "Yalıkavak, Muğla Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Gaziantep, Gaziantep Province"
          ],
          "value": 1
         },
@@ -2011,13 +2060,13 @@
         },
         {
          "dimension_values": [
-          "Malatya, Malatya Province"
+          "Karachi, Sindh"
          ],
          "value": 1
         },
         {
          "dimension_values": [
-          "Kalkancı, Samsun Province"
+          "Malatya, Malatya Province"
          ],
          "value": 1
         },
@@ -2029,7 +2078,7 @@
         },
         {
          "dimension_values": [
-          "Balıkesir, Balıkesir Province"
+          "Kalkancı, Samsun Province"
          ],
          "value": 1
         },
@@ -2041,19 +2090,31 @@
         },
         {
          "dimension_values": [
+          "Balıkesir, Balıkesir Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
           "Denizli, Denizli Province"
          ],
          "value": 2
         },
         {
          "dimension_values": [
-          "Baku, Baku"
+          "Melbourne, Victoria"
          ],
          "value": 1
         },
         {
          "dimension_values": [
           "Kahramanmaras, Kahramanmaraş Province"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Baku, Baku"
          ],
          "value": 2
         },
@@ -2071,13 +2132,13 @@
         },
         {
          "dimension_values": [
-          "Manisa, Manisa Province"
+          "Nevshehr, Nevşehir Province"
          ],
          "value": 1
         },
         {
          "dimension_values": [
-          "Nevshehr, Nevşehir Province"
+          "Manisa, Manisa Province"
          ],
          "value": 1
         },
@@ -2091,17 +2152,23 @@
          "dimension_values": [
           "Istanbul, Istanbul Province"
          ],
-         "value": 14
+         "value": 16
         },
         {
          "dimension_values": [
-          "Emiryaman, Ankara Province"
+          "Alasehir, Manisa Province"
          ],
          "value": 1
         },
         {
          "dimension_values": [
           "Tekirdag, Tekirdağ Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Emiryaman, Ankara Province"
          ],
          "value": 1
         },
@@ -2121,7 +2188,7 @@
          "dimension_values": [
           "Ankara, Ankara Province"
          ],
-         "value": 12
+         "value": 14
         },
         {
          "dimension_values": [
@@ -2137,24 +2204,6 @@
         },
         {
          "dimension_values": [
-          "Serdivan, Sakarya Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Bayat, Afyonkarahisar Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Çaycuma, Zonguldak Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
           "New York, New York"
          ],
          "value": 1
@@ -2167,13 +2216,7 @@
         },
         {
          "dimension_values": [
-          "Sivas, Sivas Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Siirt, Siirt Province"
+          "Erzurum, Erzurum Province"
          ],
          "value": 1
         },
@@ -2186,18 +2229,6 @@
         {
          "dimension_values": [
           "Tarsus, Mersin Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Erzurum, Erzurum Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Kayseri, Kayseri Province"
          ],
          "value": 1
         },
@@ -2222,12 +2253,6 @@
         {
          "dimension_values": [
           "Bismil, Diyarbakır Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Bahçeköy, Istanbul Province"
          ],
          "value": 1
         }
