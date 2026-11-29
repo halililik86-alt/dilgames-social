@@ -22,6 +22,7 @@ jobs:
         run: |
           if [ -z "$IG_ACCESS_TOKEN" ]; then echo "Instagram henüz bağlı değil."; exit 0; fi
           python3 scripts/report.py
+          python3 scripts/account_dump.py || echo 'Hesap dökümü alınamadı'
       - name: Raporu kaydet
         run: |
           git config user.name "dilgames-bot"; git config user.email "dilgames-bot@users.noreply.github.com"
