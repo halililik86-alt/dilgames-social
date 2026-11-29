@@ -6,7 +6,7 @@
   "series": "İKİ KÂĞIT ARASI",
   "episode": 9,
   "episodes": 20,
-  "status": "approved",
+  "status": "paused",
   "video": "media/kagit/kagit-09-tek-bilet.mp4",
   "video_url": "https://halililik86-alt.github.io/reels/kagit-09-tek-bilet.mp4",
   "duration": 18.77,
@@ -63,5 +63,6 @@
     "elie ve tom",
     "ingilizce kalıplar",
     "animasyon dizi"
-  ]
+  ],
+  "paused_reason": "2026-11-29 kullanıcı tüm planlı paylaşımları durdurdu (otopilot öncesi)"
 }
