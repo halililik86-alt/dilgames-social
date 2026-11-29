@@ -3,8 +3,8 @@
   "enabled": true,
   "timezone": "Europe/Istanbul",
   "per_day": 1,
-  "slot": "16:48",
-  "slot_note": "Analiz 2026-11-29: 16:48 (L7, denemede). Saat değişikliği için en az 14 günlük veri ve 2 karşılaştırmalı deneme gerekir.",
+  "slot": "19:47",
+  "slot_note": "Kullanıcı kararı 2026-11-29 22:20: yayın 19:47 (önceki 16:48, analiz önerisiydi). Eleştirmen saat performansını 16:48 dönemine göre karşılaştırır.",
   "producer_start": "10:41",
   "critic_start": "20:13",
   "series": {

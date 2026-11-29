@@ -6,8 +6,8 @@
 ```
 Her gün 10:41  Otopilot Üretici (Claude, kullanıcının bilgisayarı gerekir: Renderforest web dudak senkronu)
                → senaryo (güncel skill'ler + lessons.md) → ElevenLabs v4 (tts.yml) → Renderforest → kurgu → kapak → SEO
-               → bağımsız eleştirmen ön izlemesi → autopilot_gate.py → main'e approved (16:48)
-Her gün 16:49  Yayın tetikleyici (Claude) → publish.yml (Instagram + hikâye + YouTube Shorts)
+               → bağımsız eleştirmen ön izlemesi → autopilot_gate.py → main'e approved (19:47)
+Her gün 19:48  Yayın tetikleyici (Claude) → publish.yml (Instagram + hikâye + YouTube Shorts)
 Her gün 20:13  Otopilot Eleştirmen (Claude) → report.yml ile taze istatistik → kalite + performans eleştirisi
                → lessons.md (ertesi gün üretici uygular) + log
 Kapatma anahtarı: content/autopilot/config.json "enabled": false

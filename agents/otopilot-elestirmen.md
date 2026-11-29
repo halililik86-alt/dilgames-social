@@ -25,7 +25,7 @@ Görselleri **Read ile gerçekten incele**. Her kalemi 1–5 arası puanla. Her 
 | Ses | Ses seviyesi dengeli mi? Boşluk ya da kesik var mı? Müzik konuşmayı bastırıyor mu? |
 | Kapak | Kanca yazısı var mı, yüz yazının altında kalıyor mu, 3:4 alanında mı? |
 | Süre/tempo | Format süresinde mi? (Ellie & Tom 9–14 sn, anlatımlı 15–22 sn.) |
-| Bitiş/CTA | "Bilmeyen arkadaşına gönder" + "Yarın 16:48" var mı? |
+| Bitiş/CTA | "Bilmeyen arkadaşına gönder" + "Yarın 19:47" var mı? |
 
 **Karar:**
 - `yayınlama` — Herhangi bir kalem 1 aldıysa ya da İngilizce doğruluğu 3'ün altındaysa.
