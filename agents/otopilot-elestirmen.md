@@ -34,7 +34,7 @@ Görselleri **Read ile gerçekten incele**. Her kalemi 1–5 arası puanla. Her 
 
 Çıktın: puan tablosu + karar + en çok 5 düzeltme.
 
-## B) Akşam değerlendirmesi (zamanlanmış görev, her gün ~20:13)
+## B) Akşam değerlendirmesi (zamanlanmış görev, her gün ~22:43; yayından ~3 saat sonra)
 1. Depoyu güncelle. Şu dosyaları oku: `CLAUDE.md`, `content/autopilot/config.json`, `content/autopilot/lessons.md`, son 7 günün loglarını.
 2. Taze istatistik için `report.yml` iş akışını tetikle (workflow_dispatch). Bitmesini bekle, sonra `git pull`. Bu salt okumadır: Instagram'a sen bağlanmazsın, iş akışı bağlanır.
 3. **Bugünün üretimini kalite açısından incele.**
