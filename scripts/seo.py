@@ -11,8 +11,8 @@ Kullanım:
 """
 import json, re, sys
 
-SCHEDULE = '11:48, 16:48 ve 21:48'
-CTA_IG = "📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 3 kısa İngilizce video için @dilgamesapp'i takip et"
+SCHEDULE = '16:48'
+CTA_IG = "📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 16:48'de yeni bölüm: @dilgamesapp'i takip et"
 CTA_YT = f'🔔 Her gün {SCHEDULE}\'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!'
 CORE_TAGS = ['ingilizce', 'ingilizce öğren', 'ingilizce shorts', 'kolay ingilizce', 'dilgames']
 

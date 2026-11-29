@@ -26,16 +26,18 @@
   },
   "characters": {
     "Ellie": {
-      "image": "https://halililik86-alt.github.io/media/elif.jpg",
+      "image": "https://halililik86-alt.github.io/media/ap-ellie.jpg",
       "voice": "pFZP5JQG7iQjIQuC4Bku",
       "voice_name": "Lily",
-      "role": "Londralı, kalıpları harfiyen anlar"
+      "role": "Londralı, kalıpları harfiyen anlar",
+      "look": "dalgalı koyu kahve saç, hardal/sarı blazer, beyaz bluz, altın küpe, çil"
     },
     "Tom": {
-      "image": "https://halililik86-alt.github.io/media/tom.jpg",
+      "image": "https://halililik86-alt.github.io/media/ap-tom.jpg",
       "voice": "bIHbv24MWmeRgasZH58o",
       "voice_name": "Will",
-      "role": "Ellie'nin arkadaşı, İngiliz"
+      "role": "Ellie'nin arkadaşı, İngiliz",
+      "look": "kızıl-kahve dağınık saç, siyah dikdörtgen gözlük, lacivert kazak + beyaz yakalı gömlek, uzun burun (ET dizisindeki Tom; media/tom.jpg DEĞİL)"
     },
     "Kerem": {
       "image": "https://halililik86-alt.github.io/media/oliver.jpg",
@@ -96,5 +98,8 @@
       "seçim",
       "parti"
     ]
+  },
+  "build": {
+    "lufs": -15
   }
 }

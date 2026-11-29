@@ -1,0 +1,191 @@
+{
+  "id": "ap-2026-11-30-ellietom-piece-of-cake",
+  "type": "ellietom",
+  "format": "E-AP",
+  "pillar": "mizah",
+  "series": "ELLIE & TOM",
+  "episode": 12,
+  "status": "approved",
+  "autopilot": {
+    "date": "2026-11-30",
+    "topic": "yemek",
+    "lessons_applied": [
+      "L2 Ellie & Tom 9–14 sn (eleştirmen düzeltmesiyle)",
+      "L3 ilk saniyede komik sonuç kancası",
+      "L4 yemek konusu",
+      "L6 bitiş kartı: arkadaşına gönder + yarın 16:48",
+      "L8 web dudak senkronu"
+    ],
+    "lipsync": "web",
+    "renderforest_projects": [
+      2267781,
+      2267800,
+      2267808
+    ],
+    "renderforest_clips": [
+      6362479,
+      6362540,
+      6362588
+    ],
+    "credits_used": 0,
+    "cover_checked": true,
+    "critic_verdict": "yayınla-düzeltmeyle",
+    "critic_score": 3.9,
+    "critic_notes": "Bağımsız eleştirmen 3,9/5. Düzeltmeler uygulandı: süre 15,2→13,4 sn (sahneler 2,7/2,5/3,0, kart 5,2), gülme efekti 2,9 sn'ye, kalıp kartın en büyük satırı, seo.meaning noktası, ders numaraları. Yarına: L9–L11."
+  },
+  "voice_dir": "tts/audio/ap-2026-11-30-ellietom-piece-of-cake",
+  "music": "music",
+  "ambience": "cafe",
+  "lufs": -15,
+  "hook": [
+    "KOLAY DEDİ. PASTA GELDİ!"
+  ],
+  "scenes": [
+    {
+      "clip": "media/ap/ap-2026-11-30-ellietom-piece-of-cake/s1.mp4",
+      "start": 0,
+      "dur": 2.7,
+      "hook_until": 2.7,
+      "say": [
+        [
+          "e1",
+          0
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 2.7,
+          "speaker": "Ellie",
+          "en": "Fixing this? It's a piece of cake!",
+          "tr": "Bunu düzeltmek mi? Çocuk oyuncağı!"
+        }
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-11-30-ellietom-piece-of-cake/s2.mp4",
+      "start": 0,
+      "dur": 2.5,
+      "say": [
+        [
+          "t1",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "plate",
+          0.0
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 2.5,
+          "speaker": "Tom",
+          "en": "Cake?! Where's my piece?",
+          "tr": "Pasta mı?! Benim dilimim nerede?"
+        }
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-11-30-ellietom-piece-of-cake/s3.mp4",
+      "start": 0,
+      "dur": 3.0,
+      "say": [
+        [
+          "e2",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "laugh",
+          2.9
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 3.0,
+          "speaker": "Ellie",
+          "en": "Tom! It means it's EASY!",
+          "tr": "Tom! “Çok kolay” demek!"
+        }
+      ]
+    }
+  ],
+  "card": {
+    "wrong": "Bir dilim pasta",
+    "wrong_note": "kelimesi kelimesine (Tom böyle anladı)",
+    "right": "Çok kolay!",
+    "alt": "Türkçesi: Çocuk oyuncağı!",
+    "use": "Bir işin hiç zor olmadığını söylerken.",
+    "next": "Yarın 16:48'de yeni video",
+    "cta": "Bilmeyen arkadaşına gönder!",
+    "dur": 5.2,
+    "say": [
+      [
+        "p1",
+        0.2
+      ],
+      [
+        "n1",
+        1.9
+      ]
+    ],
+    "sfx": [
+      [
+        "whoosh",
+        0.0
+      ]
+    ],
+    "phrase": "It's a piece of cake!"
+  },
+  "cover_scene": 1,
+  "cover_t": 0.5,
+  "cover_y": 230,
+  "seo": {
+    "phrase": "It's a piece of cake",
+    "literal": "Bir dilim pasta",
+    "meaning": "Çok kolay.",
+    "use": "Bir işin hiç zor olmadığını söylerken.",
+    "ex_en": "Don't worry about the test, it's a piece of cake!",
+    "ex_tr": "Sınavı dert etme, çocuk oyuncağı!",
+    "cover_q": "KOLAY DEDİ. PASTA GELDİ!"
+  },
+  "seo_story": "Ellie “It's a piece of cake” dedi... Tom hemen pastasını kaptı 🍰",
+  "seo_question": "Senin için hangi iş “a piece of cake”? 👇",
+  "publish_at": "2026-11-30T16:48:00+03:00",
+  "video": "media/ap/ap-2026-11-30-ellietom-piece-of-cake.mp4",
+  "video_url": "https://halililik86-alt.github.io/reels/ap-2026-11-30-ellietom-piece-of-cake.mp4",
+  "duration": 13.4,
+  "cover": "media/covers/ap-2026-11-30-ellietom-piece-of-cake.jpg",
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-11-30-ellietom-piece-of-cake.jpg",
+  "caption": "İngilizcede “It's a piece of cake” ne demek? “Bir dilim pasta” değil! 😅\n\nEllie “It's a piece of cake” dedi... Tom hemen pastasını kaptı 🍰\n\n🇬🇧 It's a piece of cake!\n❌ Bir dilim pasta (kelimesi kelimesine)\n✅ Çok kolay.\n💡 Bir işin hiç zor olmadığını söylerken.\n\n“Don't worry about the test, it's a piece of cake!”\nSınavı dert etme, çocuk oyuncağı!\n\nSenin için hangi iş “a piece of cake”? 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 16:48'de yeni bölüm: @dilgamesapp'i takip et",
+  "hashtags": [
+    "#ingilizce",
+    "#ingilizceöğren",
+    "#ingilizcekalıplar",
+    "#ingilizcedeyimler",
+    "#englishidioms"
+  ],
+  "yt_title": "“It's a piece of cake” ne demek? Bir dilim pasta değil! 😅 İngilizce kalıplar",
+  "yt_description": "İngilizcede “It's a piece of cake” ne demek? Kelimesi kelimesine “bir dilim pasta” ama anlamı: çok kolay. Ne zaman söylendiği ve örnek cümlesi bu videoda.\n\nEllie “It's a piece of cake” dedi... Tom hemen pastasını kaptı 🍰\n\n🇬🇧 It's a piece of cake!\n❌ Bir dilim pasta (kelimesi kelimesine)\n✅ Çok kolay.\n💡 Bir işin hiç zor olmadığını söylerken.\n\n“Don't worry about the test, it's a piece of cake!”\nSınavı dert etme, çocuk oyuncağı!\n\n🔔 Her gün 16:48'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcekalıplar #shorts",
+  "yt_tags": [
+    "ingilizce",
+    "ingilizce öğren",
+    "ingilizce shorts",
+    "kolay ingilizce",
+    "dilgames",
+    "ingilizce kalıplar",
+    "ingilizce deyimler",
+    "it's a piece of cake",
+    "it's a piece of cake ne demek",
+    "it's a piece of cake anlamı",
+    "çok kolay ingilizce",
+    "english idioms",
+    "bugünün ifadesi",
+    "ellie ve tom"
+  ]
+}

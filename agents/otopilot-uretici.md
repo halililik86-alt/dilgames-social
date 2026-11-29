@@ -85,6 +85,15 @@ Herhangi bir katman kalırsa o gün **yayın yok**. Spec `status: planned` kalı
    - Ağız bölgesinden 8 fps kare paftası çıkar ve Read ile bak: dudaklar konuşmayla hareket etmeli.
 10. Kurguda klibin sesi ElevenLabs kaydının aynısıdır ve t=0'da başlar. Sahnede `start: 0` ve `say: [["<satır id>", 0]]` kullan; `"auto"` hizalaması gerekmez.
 
+**Deneme üretiminden (2026-11-29) pratik notlar:**
+- Karakter görseli için referans `config.characters.<ad>.image` ve `look` alanıdır (`ap-ellie.jpg`, `ap-tom.jpg`). Eski `tom.jpg` dizideki Tom değildir; kullanma.
+- Aynı başlangıç karesi birden çok sahnede kullanılabilir (ör. Ellie iki sahnede). Oyunculuğu istem değiştirir.
+- Yükleme menüsü (Upload / My Files) aşağıdan kayarak açılır. "Upload"a tıklamadan önce 2 sn bekle; `noinput` dönerse tıklamayı tekrarla.
+- Yeni sahne için aynı sekmede `…/v-editor/new?selectedTab=aiVideo` adresine yeniden git. En-boy oranı her seferinde 16:9'a döner, 9:16'yı yeniden seç.
+- 3 sahne ≈ 10 dk içinde biter; klipler 3 sn olur (ses ≤ 3 sn ise). Ses 3 sn'yi biraz aşarsa kurguda ses karta taşar, sorun değil.
+- Spec'e `"lufs": -15` yaz (en iyi ET bölümü -15,7 LUFS). Kurgu betiği bu hedefe normalleştirir.
+- Bölüm numarası: serinin yayınlanmış ya da duraklatılmış en büyük numarasının bir fazlası.
+
 **Konuşmasız sahne:** MCP `generate_video` (forest-1.0, 0 kredi), başlangıç karesi referanslı.
 
 **Yedek:** Tarayıcıya erişilemiyorsa (bilgisayar kapalı ya da masaüstü uygulaması kapalı) konuşmalı sahneleri MCP forest-1.0 ile üret: replik istemde yazılır ve `say: [id,"auto"]` hizalaması kullanılır. Bunu loga "yedek yol" diye yaz. Eleştirmen dudak uyumunu ayrıca puanlar.

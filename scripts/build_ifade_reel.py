@@ -75,10 +75,16 @@ def sub_png(path, s, r):
 def sitcom_card(im, d, c, path):
     """Sitkom bitişi: ❌ harfiyen çeviri / ✅ doğrusu + sıradaki bölüm (takip sebebi)."""
     RED = (240, 110, 110)
-    d.text((W / 2, 455), c.get('kicker', 'BUGÜNÜN DERSİ'), font=font('ExtraBold', 34), fill=(140, 236, 200), anchor='mm')
+    y = 520
+    if c.get('phrase'):  # öğretilen İngilizce kalıp kartın en büyük satırı olsun
+        fp = font('Black', 112)
+        while fp.size > 60 and d.textlength(c['phrase'], font=fp) > 960: fp = font('Black', fp.size - 4)
+        d.text((W / 2, 410), c['phrase'], font=fp, fill=(255, 255, 255), anchor='ma'); y = 410 + fp.size + 50
+    else:
+        d.text((W / 2, 455), c.get('kicker', 'BUGÜNÜN DERSİ'), font=font('ExtraBold', 34), fill=(140, 236, 200), anchor='mm')
     fw = font('Black', 64)
     while fw.size > 44 and d.textlength('✗  ' + c['wrong'], font=fw) > 960: fw = font('Black', fw.size - 4)
-    y = 520; tw = d.textlength(c['wrong'], font=fw)
+    tw = d.textlength(c['wrong'], font=fw)
     d.text((W / 2, y), c['wrong'], font=fw, fill=RED, anchor='ma')
     d.line([W / 2 - tw / 2 - 10, y + fw.size * 0.62, W / 2 + tw / 2 + 10, y + fw.size * 0.62], fill=RED, width=6)
     y += fw.size + 18
@@ -247,8 +253,9 @@ def audio(tmp, r, total, music=True):
         ins += ['-stream_loop', '-1', '-i', os.path.join(vd, r['music'] + '.mp3')]
         parts.append(f'[{n}:a]aresample=44100,volume=0.16,atrim=0:{total},afade=t=out:st={total - 1.2}:d=1.2[mus]')
         labels.append('[mus]'); n += 1
+    norm = f"loudnorm=I={r['lufs']}:TP=-1.5:LRA=11," if r.get('lufs') else ''  # spec'te lufs varsa hedef ses yüksekliği
     parts.append(''.join(labels) + f'amix=inputs={len(labels)}:normalize=0:duration=longest,atrim=0:{total},'
-                 'alimiter=limit=0.95,aformat=channel_layouts=stereo[a]')
+                 f'{norm}alimiter=limit=0.95,aformat=channel_layouts=stereo,aresample=44100[a]')
     out = os.path.join(tmp, 'mix.m4a')
     run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(parts), '-map', '[a]', '-c:a', 'aac', '-b:a', '192k', out])
     return out
