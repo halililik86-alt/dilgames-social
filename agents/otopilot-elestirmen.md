@@ -25,7 +25,7 @@ Görselleri **Read ile gerçekten incele**. Her kalemi 1–5 arası puanla. Her 
 | Ses | Ses seviyesi dengeli mi? Boşluk ya da kesik var mı? Müzik konuşmayı bastırıyor mu? |
 | Kapak | Kanca yazısı var mı, yüz yazının altında kalıyor mu, 3:4 alanında mı? |
 | Süre/tempo | Format süresinde mi? (Ellie & Tom 9–14 sn, anlatımlı 15–22 sn.) |
-| Bitiş/CTA | "Bilmeyen arkadaşına gönder" + "Yarın 19:47" var mı? |
+| Bitiş/CTA | "Bilmeyen arkadaşına gönder" + "Yarın 16:48" var mı? |
 
 **Karar:**
 - `yayınlama` — Herhangi bir kalem 1 aldıysa ya da İngilizce doğruluğu 3'ün altındaysa.
@@ -34,7 +34,7 @@ Görselleri **Read ile gerçekten incele**. Her kalemi 1–5 arası puanla. Her 
 
 Çıktın: puan tablosu + karar + en çok 5 düzeltme.
 
-## B) Akşam değerlendirmesi (zamanlanmış görev, her gün ~22:43; yayından ~3 saat sonra)
+## B) Akşam değerlendirmesi (zamanlanmış görev, her gün ~19:43; yayından ~3 saat sonra)
 1. Depoyu güncelle. Şu dosyaları oku: `CLAUDE.md`, `content/autopilot/config.json`, `content/autopilot/lessons.md`, son 7 günün loglarını.
 2. Taze istatistik için `report.yml` iş akışını tetikle (workflow_dispatch). Bitmesini bekle, sonra `git pull`. Bu salt okumadır: Instagram'a sen bağlanmazsın, iş akışı bağlanır.
 3. **Bugünün üretimini kalite açısından incele.**

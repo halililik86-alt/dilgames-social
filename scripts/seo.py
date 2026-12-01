@@ -11,8 +11,8 @@ Kullanım:
 """
 import json, re, sys
 
-SCHEDULE = '19:47'
-CTA_IG = "📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 19:47'de yeni bölüm: @dilgamesapp'i takip et"
+SCHEDULE = '16:48'
+CTA_IG = "📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 16:48'de yeni bölüm: @dilgamesapp'i takip et"
 CTA_YT = f'🔔 Her gün {SCHEDULE}\'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!'
 CORE_TAGS = ['ingilizce', 'ingilizce öğren', 'ingilizce shorts', 'kolay ingilizce', 'dilgames']
 
@@ -128,13 +128,13 @@ def build(s):
         about = ('📚 İki Kâğıt Arası nedir? DilGames’in 20 bölümlük İngilizce öğrenme dizisi. Elie, dayısından kalan kitapçıda '
                  '“iki kâğıt arasına” saklanmış bir not bulur; ipuçları onu kapalı bir vapur iskelesine ve son vapura götürür. '
                  'Her bölüm yaklaşık 20 saniye; tüm konuşmalar İngilizce ve Türkçe altyazılı, her bölümde bir günlük İngilizce kalıp var. '
-                 f'Yeni bölüm her gün 19:47’de.')
+                 f'Yeni bölüm her gün 16:48’de.')
         yt3 = '#ingilizce #ingilizcedizi #shorts'
         tags = CORE_TAGS + ['ingilizce dizi', 'ingilizce altyazılı dizi', 'ingilizce öğrenmek için dizi', 'iki kağıt arası', 'between two sheets of paper',
                             ph.lower(), f'{ph.lower()} ne demek', f'{ph.lower()} anlamı', f'{tr_lower(x["tr"])} ingilizce', 'gizem dizisi', 'elie ve tom',
                             'ingilizce kalıplar', 'animasyon dizi']
         s['seo_about'] = about
-        cta_ig = "📌 Kaydet, diziyi sırayla izle · 📩 Gizem seven arkadaşına gönder\n🔔 Yeni bölüm her gün 19:47'de: @dilgamesapp'i takip et"
+        cta_ig = "📌 Kaydet, diziyi sırayla izle · 📩 Gizem seven arkadaşına gönder\n🔔 Yeni bölüm her gün 16:48'de: @dilgamesapp'i takip et"
     elif t in ('promo', 'post'):
         # Oyun tanıtımı (Reels) ve aynı kapağın akış gönderisi (görsel). Spec'te seo: keyword, mode, how, sentences [[en, tr]], cta
         x = s['seo']
