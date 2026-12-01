@@ -1,0 +1,18 @@
+{
+ "lines": [
+  {
+   "id": "words-5",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[clear, friendly teacher voice] Seat.\n\nMiddle.\n\nFlight.\n\nDelayed.\n\nFind.\n\nLuggage.\n\nTicket.\n\nJapan.\n\nChina.\n\nShow.\n\nPassport.\n\nSuitcase.\n\nBehind.\n\nAirport.\n\nLeaves.\n\nWalk.\n\nBoarding.\n\nGate.\n\nFlying.\n\nTwelve.\n\nBooked.\n\nPilot.\n\nFlew.\n\nPlane.\n\nGerman.\n\nItalian.\n\nKeep.\n\nBelt.\n\nFastened.\n\nDoes.\n\nTrip.\n\nLanded.\n\nChecked.\n\nPolice.\n\nBrought.\n\nJacket.\n\nChanged.\n\nFeels.\n\nBack.",
+   "timestamps": true,
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  }
+ ]
+}

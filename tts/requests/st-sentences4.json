@@ -1,0 +1,264 @@
+{
+ "lines": [
+  {
+   "id": "L11-01",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] I would like a window seat please.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-02",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] Our flight has been delayed again.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-03",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] Where can I find my luggage?",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-04",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] I have never been to Japan before.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-05",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] Could you show me your passport please?",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-06",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] My suitcase was left behind in London.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-07",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] The airport train leaves every ten minutes.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-08",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] If we miss the bus we will walk.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-09",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] I am looking for the boarding gate.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-10",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] We have been flying for twelve hours.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-11",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] You should have booked a cheaper hotel.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-12",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] The pilot who flew our plane was German.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-13",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] Please keep your seat belt fastened.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-14",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] How long does the flight take?",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-15",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] I was sleeping when the plane landed.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-16",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] Our bags were checked by the police.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-17",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] I wish I had brought a warmer coat.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-18",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] Have you ever lost your passport?",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-19",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] She told me the gate had changed.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  },
+  {
+   "id": "L11-20",
+   "voice": "hpp4J3VqNfWAUOO0d1Us",
+   "text": "[warm, clear] It feels good to be home again.",
+   "model": [
+    "eleven_v4",
+    "eleven_v3"
+   ],
+   "language": "en",
+   "settings": {
+    "stability": 0.5
+   }
+  }
+ ]
+}
