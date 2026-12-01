@@ -1,0 +1,55 @@
+{
+ "model": [
+  "eleven_v4",
+  "eleven_v3"
+ ],
+ "timestamps": true,
+ "lines": [
+  {
+   "id": "tr",
+   "voice": "5RqXmIU9ikjifeWoXHMG",
+   "language": "tr",
+   "timestamps": true,
+   "settings": {
+    "stability": 0.5
+   },
+   "text": "[surprised] Havuçlu kek istedi... papağan geldi! [pause] Çünkü tek bir harf farklıydı. [pause] Papağan. [pause] Havuç. [playful] Bir harf değişti... [laughs] kek geldi!"
+  },
+  {
+   "id": "en",
+   "voice": "Xb7hH8MSUJpSbSDYk0k2",
+   "timestamps": true,
+   "settings": {
+    "stability": 0.5
+   },
+   "text": "[cheerfully] One parrot cake, please! [pause] Parrot. [pause] Carrot. [pause] [relieved] One carrot cake, please!"
+  }
+ ],
+ "sfx": [
+  {
+   "id": "squawk",
+   "text": "comedic loud parrot squawk with quick wing flaps",
+   "seconds": 1.2
+  },
+  {
+   "id": "pop",
+   "text": "soft bright UI pop, word appears",
+   "seconds": 0.5
+  },
+  {
+   "id": "whoosh",
+   "text": "quick soft rewind whoosh, flashback transition",
+   "seconds": 0.8
+  },
+  {
+   "id": "chirp",
+   "text": "happy little parrot chirp",
+   "seconds": 0.8
+  },
+  {
+   "id": "music",
+   "text": "light playful pizzicato comedy background music, cheerful cafe mood, no vocals, loopable",
+   "seconds": 20
+  }
+ ]
+}

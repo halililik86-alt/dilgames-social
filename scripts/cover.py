@@ -95,6 +95,15 @@ def cover_harf(s):
     vignette(im, 0.75, 0.75); badge(im, s, MINT)
     words = [b['word'] for b in s['beats'] if b.get('word')]
     d = ImageDraw.Draw(im); y = 520
+    if s.get('cover_hook'):  # L6: ana yazı ilk karedeki kanca; kelime çifti küçük alt satır
+        hk = s['cover_hook']
+        stroke_text(im, (W / 2, 520), hk[0], fit(d, hk[0], 'Black', 130, 960), (255, 255, 255))
+        if len(hk) > 1: stroke_text(im, (W / 2, 670), hk[1], fit(d, hk[1], 'Black', 130, 960), GOLD)
+        pair = f"{words[0]['en']} mi? {words[1]['en']}" if len(words) > 1 else ''
+        if pair: f = fit(d, pair, 'Black', 80, 900); stroke_text(im, (W / 2, 800), pair, f, MINT)
+        hook = re.sub(r'[^\w\s,.!?’\'-]', '', s.get('seo_story') or '').strip()
+        if hook: f = fit(d, hook, 'ExtraBold', 70, 980, 44); stroke_text(im, (W / 2, 1490), hook, f, (255, 255, 255), stroke=8)
+        return im
     for i, w in enumerate(words[:2]):
         txt = w['en']; f = fit(d, txt, 'Black', 170, 900); x = W / 2 - d.textlength(txt, font=f) / 2
         for k, ch in enumerate(txt):

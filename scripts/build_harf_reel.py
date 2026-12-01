@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """"Bir Harfin Hikâyesi" Reels şablonu: tek harfle (ya da aynı sesle) anlamı değişen iki İngilizce kelimenin mini hikâyesi.
 
-Kullanım: python3 scripts/build_harf_reel.py <reel.json> <çıktı.mp4>
+Kullanım: python3 scripts/build_harf_reel.py <reel.json> <çıktı.mp4> [--nomusic]  (--nomusic: sessizlik ölçümü için müziksiz kopya)
 Akış (~15 sn): görsel şaka sonucu ("X istedi. Y geldi!") → "3 saniye önce" yanlış sipariş → "tek bir harf" →
 iki kelime kartı (farklı harf vurgulu) → "şimdi oldu" → mutlu son → "Bir kelime daha?".
 reel.json alanları (type: "harf"):
@@ -131,7 +131,7 @@ def voice(vd, t, n):  # "take#metin": tek parça anlatımdan o cümleyi zaman da
     return dst
 
 
-def build(spec_path, out):
+def build(spec_path, out, nomusic=False):
     s = json.load(open(spec_path, encoding='utf-8'))
     vd = os.path.join(ROOT, s['voice_dir'])
     t = tempfile.mkdtemp(prefix='harf-')
@@ -167,9 +167,9 @@ def build(spec_path, out):
         if not os.path.exists(p): return
         k = len(labs); inp.extend(['-i', p]); dl = f',adelay={int(at * 1000)}|{int(at * 1000)}' if at is not None else ''
         fc.append(f'[{k}:a]{flt}{dl}[a{k}]'); labs.append(f'[a{k}]')
-    add(os.path.join(ROOT, s['music']), f'aloop=loop=2:size=3e6,atrim=0:{total:.2f},volume=0.18,afade=t=in:d=0.3,afade=t=out:st={total - 1.0:.2f}:d=1.0', 0)
+    if not nomusic: add(os.path.join(ROOT, s['music']), f'aloop=loop=2:size=3e6,atrim=0:{total:.2f},volume=0.18,afade=t=in:d=0.3,afade=t=out:st={total - 1.0:.2f}:d=1.0', 0)
     for p, a, v in audio: add(p, f'volume={v}', max(0, a))
-    fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=longest,atrim=0:{total:.2f},alimiter=limit=0.9,loudnorm=I=-14:TP=-1.5:LRA=11[out]')
+    fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=longest,atrim=0:{total:.2f},alimiter=limit=0.9,loudnorm=I={s.get("lufs", -14)}:TP=-1.5:LRA=11[out]')
     run(['ffmpeg', '-y', '-loglevel', 'error', *inp, '-filter_complex', ';'.join(fc), '-map', '[out]', '-ar', '48000', '-ac', '2', f'{t}/mix.wav'])
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{t}/video.mp4', '-i', f'{t}/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
          '-shortest', '-movflags', '+faststart', out])
@@ -178,4 +178,5 @@ def build(spec_path, out):
 
 
 if __name__ == '__main__':
-    build(sys.argv[1], sys.argv[2])
+    a = [x for x in sys.argv[1:] if not x.startswith('--')]
+    build(a[0], a[1], nomusic='--nomusic' in sys.argv)
