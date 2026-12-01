@@ -1,284 +1,295 @@
 {
- "id": "ap-2026-12-01-harf-carrot-parrot",
- "type": "harf",
- "format": "H1",
- "pillar": "bir harfin hikâyesi",
- "episode": 8,
- "status": "approved",
- "publish_at": "2026-12-01T19:47:00+03:00",
- "autopilot": {
-  "date": "2026-12-01",
-  "topic": "yemek/sipariş",
-  "skills": [
-   "anthropic-skills:dilgames-otopilot-uretici",
-   "social-media-skills:short-form-video-script",
-   "social-media-skills:hook-writer",
-   "social-media-skills:instagram-seo",
-   "social-media-skills:instagram-reels-publishing",
-   "social-media-skills:ai-voiceover",
-   "social-media-skills:thumbnail-design"
+  "id": "ap-2026-12-01-harf-carrot-parrot",
+  "type": "harf",
+  "format": "H1",
+  "pillar": "bir harfin hikâyesi",
+  "episode": 8,
+  "status": "published",
+  "publish_at": "2026-12-01T19:47:00+03:00",
+  "autopilot": {
+    "date": "2026-12-01",
+    "topic": "yemek/sipariş",
+    "skills": [
+      "anthropic-skills:dilgames-otopilot-uretici",
+      "social-media-skills:short-form-video-script",
+      "social-media-skills:hook-writer",
+      "social-media-skills:instagram-seo",
+      "social-media-skills:instagram-reels-publishing",
+      "social-media-skills:ai-voiceover",
+      "social-media-skills:thumbnail-design"
+    ],
+    "lessons_applied": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L6",
+      "L12",
+      "L13",
+      "L14",
+      "L16"
+    ],
+    "lipsync": "gerekmez (harf: anlatım üstten akar)",
+    "renderforest_images": [
+      14527498,
+      14527528,
+      14527559
+    ],
+    "credits_used": 0,
+    "cover_checked": true,
+    "critic_verdict": "yayınla-düzeltmeyle",
+    "critic_score": 4.3,
+    "renderforest_clips": [
+      6429635,
+      6429685,
+      6429718
+    ],
+    "critic_notes": "Bağımsız eleştirmen 4,3/5 (kanca 5, anlaşılırlık 4, mizah 4, İngilizce 4, tutarlılık 5, ses 4, kapak 4, tempo 5, CTA 4). Uygulanan düzeltmeler: 3. sahne altyazısı '(Bir papağanlı kek, lütfen!)'; bitiş kartında yarının konusu ('yemekli bir deyim'), kart 1,8 sn; kapakta ana yazı ilk kare kancası 'KEK İSTEDİ. PAPAĞAN GELDİ!' (cover_hook), kelime çifti alt satırda. 📩 işareti font emojiyi çizemediği için eklenmedi.",
+    "gate": "geçti (16/16)"
+  },
+  "voice_dir": "tts/audio/ap-2026-12-01-harf-carrot-parrot",
+  "music": "tts/audio/ap-2026-12-01-harf-carrot-parrot/music.mp3",
+  "lufs": -15,
+  "beats": [
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
+      "start": 0.0,
+      "dur": 1.3,
+      "chip": "BİR HARFİN HİKÂYESİ",
+      "title": [
+        "KEK İSTEDİ.",
+        "PAPAĞAN GELDİ!"
+      ],
+      "say": [
+        [
+          "tr#Havuçlu kek istedi... papağan geldi!",
+          0.1
+        ]
+      ],
+      "sfx": [
+        [
+          "squawk",
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
+      "start": 2.2,
+      "dur": 1.85,
+      "zoom": 0.14,
+      "chip": "BİR HARFİN HİKÂYESİ",
+      "title": [
+        "KEK İSTEDİ.",
+        "PAPAĞAN GELDİ!"
+      ],
+      "sub": "Nerede yanlış yaptı?"
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/b.mp4",
+      "start": 0.2,
+      "chip": "3 SANİYE ÖNCE",
+      "title": [
+        "“One parrot cake,",
+        "please!”"
+      ],
+      "sub": "(Bir papağanlı kek, lütfen!)",
+      "say": [
+        [
+          "en#One parrot cake, please!",
+          0.2
+        ]
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
+      "start": 1.0,
+      "chip": "SORUN SİPARİŞTE",
+      "title": [
+        "TEK BİR HARF",
+        "FARKLIYDI."
+      ],
+      "say": [
+        [
+          "tr#Çünkü tek bir harf farklıydı.",
+          0.1
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
+      "start": 2.8,
+      "blur": true,
+      "chip": "1 HARF · 2 FARKLI ANLAM",
+      "word": {
+        "en": "PARROT",
+        "hi": [
+          0,
+          1
+        ],
+        "tr": "PAPAĞAN"
+      },
+      "sub": "Okunuşu: “perıt”",
+      "say": [
+        [
+          "en#Parrot.",
+          0.1
+        ],
+        [
+          "tr#Papağan.",
+          0.8
+        ]
+      ],
+      "sfx": [
+        [
+          "pop",
+          0.0
+        ]
+      ],
+      "tail": 0.1
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/c.mp4",
+      "start": 0.0,
+      "blur": true,
+      "chip": "1 HARF · 2 FARKLI ANLAM",
+      "word": {
+        "en": "CARROT",
+        "hi": [
+          0,
+          1
+        ],
+        "tr": "HAVUÇ"
+      },
+      "sub": "Okunuşu: “kerıt”",
+      "say": [
+        [
+          "en#Carrot.",
+          0.1
+        ],
+        [
+          "tr#Havuç.",
+          0.8
+        ]
+      ],
+      "sfx": [
+        [
+          "pop",
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/b.mp4",
+      "start": 1.8,
+      "chip": "ŞİMDİ OLDU",
+      "title": [
+        "“One carrot cake,",
+        "please!”"
+      ],
+      "sub": "Bir havuçlu kek, lütfen!",
+      "accent": [
+        120,
+        230,
+        190
+      ],
+      "say": [
+        [
+          "en#One carrot cake, please!",
+          0.2
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/c.mp4",
+      "start": 0.8,
+      "chip": "MUTLU SON",
+      "title": [
+        "BİR HARF DEĞİŞTİ.",
+        "KEK GELDİ!"
+      ],
+      "accent": [
+        120,
+        230,
+        190
+      ],
+      "say": [
+        [
+          "tr#Bir harf değişti... [laughs] kek geldi!",
+          0.1
+        ]
+      ],
+      "sfx": [
+        [
+          "chirp",
+          1.2
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/c.mp4",
+      "start": 3.2,
+      "dur": 1.8,
+      "chip": "CARROT ≠ PARROT · DEYİM DÜELLOSU YARIN",
+      "title": [
+        "Yarın 19:47: yemekli bir deyim",
+        "Bilmeyen arkadaşına gönder!"
+      ],
+      "sub": "Kaydet, sonra tekrar bak."
+    }
   ],
-  "lessons_applied": [
-   "L1",
-   "L2",
-   "L3",
-   "L4",
-   "L6",
-   "L12",
-   "L13",
-   "L14",
-   "L16"
+  "seo_story": "Havuçlu kek istedi, papağan geldi! 🥕🦜",
+  "seo_question": "Sen hiç böyle bir sipariş kazası yaşadın mı? Yorumlara yaz 👇",
+  "caption": "İngilizcede Parrot ve Carrot farkı: küçük bir fark, bambaşka anlam! 😅\n\nHavuçlu kek istedi, papağan geldi! 🥕🦜\n\n🔤 Parrot = Papağan (okunuşu: “perıt”)\n🔤 Carrot = Havuç (okunuşu: “kerıt”)\n\nSen hiç böyle bir sipariş kazası yaşadın mı? Yorumlara yaz 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 19:47'de yeni bölüm: @dilgamesapp'i takip et",
+  "hashtags": [
+    "#ingilizce",
+    "#ingilizceöğren",
+    "#ingilizcekelimeler",
+    "#ingilizcetelaffuz",
+    "#englishlearning"
   ],
-  "lipsync": "gerekmez (harf: anlatım üstten akar)",
-  "renderforest_images": [
-   14527498,
-   14527528,
-   14527559
+  "yt_title": "Parrot / Carrot farkı 😅 İngilizcede tek harf, iki anlam",
+  "yt_description": "İngilizcede Parrot ile Carrot karıştırılıyor: papağan ve havuç. Okunuşu ve farkı bu videoda.\n\nHavuçlu kek istedi, papağan geldi! 🥕🦜\n\n🔤 Parrot = Papağan (okunuşu: “perıt”)\n🔤 Carrot = Havuç (okunuşu: “kerıt”)\n\n🔔 Her gün 19:47'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcekelimeler #shorts",
+  "yt_tags": [
+    "ingilizce",
+    "ingilizce öğren",
+    "ingilizce shorts",
+    "kolay ingilizce",
+    "dilgames",
+    "ingilizce kelimeler",
+    "ingilizce telaffuz",
+    "karıştırılan ingilizce kelimeler",
+    "parrot",
+    "carrot",
+    "parrot carrot farkı",
+    "bir harfin hikayesi"
   ],
-  "credits_used": 0,
-  "cover_checked": true,
-  "critic_verdict": "yayınla-düzeltmeyle",
-  "critic_score": 4.3,
-  "renderforest_clips": [
-   6429635,
-   6429685,
-   6429718
-  ],
-  "critic_notes": "Bağımsız eleştirmen 4,3/5 (kanca 5, anlaşılırlık 4, mizah 4, İngilizce 4, tutarlılık 5, ses 4, kapak 4, tempo 5, CTA 4). Uygulanan düzeltmeler: 3. sahne altyazısı '(Bir papağanlı kek, lütfen!)'; bitiş kartında yarının konusu ('yemekli bir deyim'), kart 1,8 sn; kapakta ana yazı ilk kare kancası 'KEK İSTEDİ. PAPAĞAN GELDİ!' (cover_hook), kelime çifti alt satırda. 📩 işareti font emojiyi çizemediği için eklenmedi.",
-  "gate": "geçti (16/16)"
- },
- "voice_dir": "tts/audio/ap-2026-12-01-harf-carrot-parrot",
- "music": "tts/audio/ap-2026-12-01-harf-carrot-parrot/music.mp3",
- "lufs": -15,
- "beats": [
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
-   "start": 0.0,
-   "dur": 1.3,
-   "chip": "BİR HARFİN HİKÂYESİ",
-   "title": [
+  "cover_t": 3.4,
+  "cover_shift": 400,
+  "cover_hook": [
     "KEK İSTEDİ.",
     "PAPAĞAN GELDİ!"
-   ],
-   "say": [
-    [
-     "tr#Havuçlu kek istedi... papağan geldi!",
-     0.1
-    ]
-   ],
-   "sfx": [
-    [
-     "squawk",
-     0.0
-    ]
-   ]
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
-   "start": 2.2,
-   "dur": 1.85,
-   "zoom": 0.14,
-   "chip": "BİR HARFİN HİKÂYESİ",
-   "title": [
-    "KEK İSTEDİ.",
-    "PAPAĞAN GELDİ!"
-   ],
-   "sub": "Nerede yanlış yaptı?"
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/b.mp4",
-   "start": 0.2,
-   "chip": "3 SANİYE ÖNCE",
-   "title": [
-    "“One parrot cake,",
-    "please!”"
-   ],
-   "sub": "(Bir papağanlı kek, lütfen!)",
-   "say": [
-    [
-     "en#One parrot cake, please!",
-     0.2
-    ]
-   ],
-   "sfx": [
-    [
-     "whoosh",
-     0.0
-    ]
-   ]
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
-   "start": 1.0,
-   "chip": "SORUN SİPARİŞTE",
-   "title": [
-    "TEK BİR HARF",
-    "FARKLIYDI."
-   ],
-   "say": [
-    [
-     "tr#Çünkü tek bir harf farklıydı.",
-     0.1
-    ]
-   ]
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/a.mp4",
-   "start": 2.8,
-   "blur": true,
-   "chip": "1 HARF · 2 FARKLI ANLAM",
-   "word": {
-    "en": "PARROT",
-    "hi": [
-     0,
-     1
-    ],
-    "tr": "PAPAĞAN"
-   },
-   "sub": "Okunuşu: “perıt”",
-   "say": [
-    [
-     "en#Parrot.",
-     0.1
-    ],
-    [
-     "tr#Papağan.",
-     0.8
-    ]
-   ],
-   "sfx": [
-    [
-     "pop",
-     0.0
-    ]
-   ],
-   "tail": 0.1
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/c.mp4",
-   "start": 0.0,
-   "blur": true,
-   "chip": "1 HARF · 2 FARKLI ANLAM",
-   "word": {
-    "en": "CARROT",
-    "hi": [
-     0,
-     1
-    ],
-    "tr": "HAVUÇ"
-   },
-   "sub": "Okunuşu: “kerıt”",
-   "say": [
-    [
-     "en#Carrot.",
-     0.1
-    ],
-    [
-     "tr#Havuç.",
-     0.8
-    ]
-   ],
-   "sfx": [
-    [
-     "pop",
-     0.0
-    ]
-   ]
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/b.mp4",
-   "start": 1.8,
-   "chip": "ŞİMDİ OLDU",
-   "title": [
-    "“One carrot cake,",
-    "please!”"
-   ],
-   "sub": "Bir havuçlu kek, lütfen!",
-   "accent": [
-    120,
-    230,
-    190
-   ],
-   "say": [
-    [
-     "en#One carrot cake, please!",
-     0.2
-    ]
-   ]
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/c.mp4",
-   "start": 0.8,
-   "chip": "MUTLU SON",
-   "title": [
-    "BİR HARF DEĞİŞTİ.",
-    "KEK GELDİ!"
-   ],
-   "accent": [
-    120,
-    230,
-    190
-   ],
-   "say": [
-    [
-     "tr#Bir harf değişti... [laughs] kek geldi!",
-     0.1
-    ]
-   ],
-   "sfx": [
-    [
-     "chirp",
-     1.2
-    ]
-   ]
-  },
-  {
-   "clip": "media/ap/ap-2026-12-01-harf-carrot-parrot/c.mp4",
-   "start": 3.2,
-   "dur": 1.8,
-   "chip": "CARROT ≠ PARROT · DEYİM DÜELLOSU YARIN",
-   "title": [
-    "Yarın 19:47: yemekli bir deyim",
-    "Bilmeyen arkadaşına gönder!"
-   ],
-   "sub": "Kaydet, sonra tekrar bak."
+  ],
+  "video": "media/ap/ap-2026-12-01-harf-carrot-parrot.mp4",
+  "duration": 21.48,
+  "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-01-harf-carrot-parrot.mp4",
+  "cover": "media/covers/ap-2026-12-01-harf-carrot-parrot.jpg",
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-01-harf-carrot-parrot.jpg",
+  "media_id": "18139659925633795",
+  "permalink": "https://www.instagram.com/reel/DgaczCXz29n/",
+  "published_at": "2026-12-01T16:51:41+0000",
+  "story_id": "17921269896521659",
+  "youtube": {
+    "video_id": "NpP_fBLBEGg",
+    "url": "https://youtube.com/shorts/NpP_fBLBEGg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-01T16:52:28+00:00",
+    "thumbnail": "custom"
   }
- ],
- "seo_story": "Havuçlu kek istedi, papağan geldi! 🥕🦜",
- "seo_question": "Sen hiç böyle bir sipariş kazası yaşadın mı? Yorumlara yaz 👇",
- "caption": "İngilizcede Parrot ve Carrot farkı: küçük bir fark, bambaşka anlam! 😅\n\nHavuçlu kek istedi, papağan geldi! 🥕🦜\n\n🔤 Parrot = Papağan (okunuşu: “perıt”)\n🔤 Carrot = Havuç (okunuşu: “kerıt”)\n\nSen hiç böyle bir sipariş kazası yaşadın mı? Yorumlara yaz 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 19:47'de yeni bölüm: @dilgamesapp'i takip et",
- "hashtags": [
-  "#ingilizce",
-  "#ingilizceöğren",
-  "#ingilizcekelimeler",
-  "#ingilizcetelaffuz",
-  "#englishlearning"
- ],
- "yt_title": "Parrot / Carrot farkı 😅 İngilizcede tek harf, iki anlam",
- "yt_description": "İngilizcede Parrot ile Carrot karıştırılıyor: papağan ve havuç. Okunuşu ve farkı bu videoda.\n\nHavuçlu kek istedi, papağan geldi! 🥕🦜\n\n🔤 Parrot = Papağan (okunuşu: “perıt”)\n🔤 Carrot = Havuç (okunuşu: “kerıt”)\n\n🔔 Her gün 19:47'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcekelimeler #shorts",
- "yt_tags": [
-  "ingilizce",
-  "ingilizce öğren",
-  "ingilizce shorts",
-  "kolay ingilizce",
-  "dilgames",
-  "ingilizce kelimeler",
-  "ingilizce telaffuz",
-  "karıştırılan ingilizce kelimeler",
-  "parrot",
-  "carrot",
-  "parrot carrot farkı",
-  "bir harfin hikayesi"
- ],
- "cover_t": 3.4,
- "cover_shift": 400,
- "cover_hook": [
-  "KEK İSTEDİ.",
-  "PAPAĞAN GELDİ!"
- ],
- "video": "media/ap/ap-2026-12-01-harf-carrot-parrot.mp4",
- "duration": 21.48,
- "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-01-harf-carrot-parrot.mp4",
- "cover": "media/covers/ap-2026-12-01-harf-carrot-parrot.jpg",
- "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-01-harf-carrot-parrot.jpg"
 }
