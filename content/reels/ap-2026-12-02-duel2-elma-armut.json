@@ -4,7 +4,7 @@
   "format": "D1",
   "pillar": "deyim düellosu",
   "episode": 16,
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-02T18:47:00+03:00",
   "autopilot": {
     "date": "2026-12-02",
@@ -277,5 +277,16 @@
   "cover": "media/covers/ap-2026-12-02-duel2-elma-armut.jpg",
   "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-02-duel2-elma-armut.mp4",
   "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-02-duel2-elma-armut.jpg",
-  "cover_scale": 0.8
+  "cover_scale": 0.8,
+  "media_id": "18210649873372697",
+  "permalink": "https://www.instagram.com/reel/Dgc6naRhk6B/",
+  "published_at": "2026-12-02T15:50:55+0000",
+  "story_id": "17960923662308973",
+  "youtube": {
+    "video_id": "UScM06iinTo",
+    "url": "https://youtube.com/shorts/UScM06iinTo",
+    "privacy": "public",
+    "uploaded_at": "2026-12-02T15:52:15+00:00",
+    "thumbnail": "custom"
+  }
 }
