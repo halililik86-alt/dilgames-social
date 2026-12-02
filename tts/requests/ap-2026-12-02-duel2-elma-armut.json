@@ -1,0 +1,28 @@
+{
+ "model": ["eleven_v4", "eleven_v3"],
+ "timestamps": true,
+ "lines": [
+  {
+   "id": "tr",
+   "voice": "5RqXmIU9ikjifeWoXHMG",
+   "language": "tr",
+   "timestamps": true,
+   "settings": {"stability": 0.5},
+   "text": "[playful] Alakasız iki şeyi kıyaslayana biz ne deriz? [pause] [laughs] Elmayla armudu karıştırma! [pause] Peki İngilizler ne der? [pause] [amused] Bizde armut... onlarda portakal! [pause] Sence hangisi daha mantıklı? Yorumlara yaz!"
+  },
+  {
+   "id": "en",
+   "voice": "Xb7hH8MSUJpSbSDYk0k2",
+   "timestamps": true,
+   "settings": {"stability": 0.5},
+   "text": "[cheerfully] Apples and oranges! [pause] Apples... and... oranges. [pause] Cats and dogs? That's apples and oranges."
+  }
+ ],
+ "sfx": [
+  {"id": "pop", "text": "soft bright UI pop, word appears", "seconds": 0.5},
+  {"id": "whoosh", "text": "quick soft whoosh transition", "seconds": 0.8},
+  {"id": "ding", "text": "cheerful short bell ding, correct answer", "seconds": 0.8},
+  {"id": "tumble", "text": "comedic fruit tumbling and bouncing in a big bowl, wooden spoon stirring, short", "seconds": 1.2},
+  {"id": "music", "text": "light playful pizzicato comedy background music, cheerful kitchen mood, no vocals, loopable", "seconds": 22}
+ ]
+}
