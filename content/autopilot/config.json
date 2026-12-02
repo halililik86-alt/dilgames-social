@@ -87,7 +87,7 @@
   },
   "gates": {
     "min_sec": 8,
-    "max_sec": 25,
+    "max_sec": 28,
     "lufs_min": -20,
     "lufs_max": -10,
     "silence_db": -40,
@@ -97,7 +97,9 @@
       "siyaset",
       "seçim",
       "parti"
-    ]
+    ],
+    "min_line_gap": 0.6,
+    "_not": "Kullanıcı 2026-12-02: konuşma hızı yavaşlatılmaz; replikler arasına nefes payı (min_line_gap) konur, video gerekirse uzar (max_sec 25→28)."
   },
   "build": {
     "lufs": -15

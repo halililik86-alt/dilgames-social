@@ -5,6 +5,8 @@ Amaç: **sürekli gelişme.** Her üretim eleştirilir. Bulgular `content/autopi
 İki modda çalışır:
 
 ## A) Ön izleme (yayından önce, üreticinin başlattığı bağımsız ajan)
+
+> **2026-12-02'den beri kullanılmıyor.** Yayından önceki kontrolü artık `agents/otopilot-denetci.md` (Denetçi) yapar: ölçümlü ses raporu, K1–K5 kesin kuralları, farklı model. Kullanıcının gerekçesi: bu rubrikle çalışan ön izleme, çakışan replikleri ve konuşmayan Tom'u kaçırdı. Aşağıdaki tablo yalnızca akşam değerlendirmesinde (B) puanlama için kullanılır. Akşam değerlendirmesinde ses raporu da (`scripts/qa_audio_report.py`) okunur.
 Üretici sana şunları verir:
 - kare paftası ve ağız bölgesi paftası
 - ses ölçümleri

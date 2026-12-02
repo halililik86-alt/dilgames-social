@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_reel import C, ROOT, W, H, font, run, wrap  # noqa: E402
+import timeline  # noqa: E402
 
 UP = 'scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,setsar=1'
 ACCENT = (255, 196, 92)
@@ -143,7 +144,7 @@ def build(spec_path, out, nomusic=False):
             end = max([g + dur(V(n)) for n, g in b.get('say', [])] or [1.2])
             b['dur'] = round(end + b.get('tail', 0.25), 2)
     total = sum(b['dur'] for b in beats)
-    segs, audio, at = [], [], 0.0
+    segs, audio, at, tl = [], [], 0.0, []
     for i, b in enumerate(beats):
         overlay(f'{t}/o{i}.png', b, (at + b['dur']) / total)
         z = b.get('zoom', 0.04); n = int(b['dur'] * 30)
@@ -154,8 +155,10 @@ def build(spec_path, out, nomusic=False):
         run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(ROOT, b['clip']), '-loop', '1', '-t', str(b['dur']), '-i', f'{t}/o{i}.png',
              '-filter_complex', vf, '-map', '[o]', '-an', '-t', str(b['dur']), '-c:v', 'libx264', '-crf', '16', '-r', '30', f'{t}/s{i}.mp4'])
         segs.append(f'{t}/s{i}.mp4')
-        for n_, g in b.get('say', []): audio.append((V(n_), at + g, 1.0))
-        for n_, g in b.get('sfx', []): audio.append((V(n_), at + g, 0.55))
+        for n_, g in b.get('say', []):
+            audio.append((V(n_), at + g, 1.0)); tl.append(timeline.item(n_, 'say', at + g, V(n_), i, b.get('on_screen'), b.get('blur')))
+        for n_, g in b.get('sfx', []):
+            audio.append((V(n_), at + g, 0.55)); tl.append(timeline.item(n_, 'sfx', at + g, V(n_), i, b.get('on_screen'), b.get('blur')))
         at += b['dur']
     inp = []
     for p in segs: inp += ['-i', p]
@@ -174,7 +177,12 @@ def build(spec_path, out, nomusic=False):
     run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{t}/video.mp4', '-i', f'{t}/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
          '-shortest', '-movflags', '+faststart', out])
     run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '0.8', '-i', out, '-frames:v', '1', '-q:v', '3', out[:-4] + '.jpg'])
-    print(json.dumps({'out': out, 'duration': round(total, 2)}, ensure_ascii=False))
+    tp = timeline.write(out, tl, total)
+    say = sorted((x for x in tl if x['kind'] == 'say'), key=lambda x: x['speech'][0])
+    for x, y in zip(say, say[1:]):  # replik çakışması: kapı bunu kaldırır, burada erken uyarı
+        if y['speech'][0] < x['speech'][1] + 0.12:
+            print(f"UYARI: replik çakışması {x['name']} ({x['speech'][1]:.2f} sn bitiyor) ↔ {y['name']} ({y['speech'][0]:.2f} sn başlıyor)", file=sys.stderr)
+    print(json.dumps({'out': out, 'duration': round(total, 2), 'timeline': tp}, ensure_ascii=False))
 
 
 if __name__ == '__main__':

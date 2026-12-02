@@ -65,6 +65,36 @@ def main():
     else:
         ok('müziksiz kopya verildi', False, 'sessizlik ölçümü için müziksiz kopya şart')
 
+    # Ses zaman çizelgesi (kurgu betiği yazar): replik çakışması / boşluk ve "ekrandaki karakter kendi sesiyle konuşur" (kullanıcı 2026-12-02)
+    tlp = next((p[:-4] + '.timeline.json' for p in (dry, video) if p and os.path.exists(p[:-4] + '.timeline.json')), None)
+    ok('ses zaman çizelgesi var', tlp, tlp or 'kurgu betiği <çıktı>.timeline.json yazmalı')
+    if tlp:
+        say = sorted((x for x in json.load(open(tlp, encoding='utf-8'))['items'] if x['kind'] == 'say'), key=lambda x: x['speech'][0])
+        gap = G.get('min_line_gap', 0.6)
+        tight = [f"{x['name'].split('#')[-1][:28]} → {y['name'].split('#')[-1][:28]}: {y['speech'][0] - x['speech'][1]:+.2f} sn"
+                 for x, y in zip(say, say[1:]) if y['speech'][0] - x['speech'][1] < gap]
+        ok(f'replikler çakışmıyor, aralarında ≥ {gap} sn boşluk', not tight, '; '.join(tight))
+        if (s.get('autopilot') or {}).get('date', '') >= '2026-12-03':
+            req = os.path.join(ROOT, 'tts/requests', os.path.basename(s.get('voice_dir', '')) + '.json')
+            vmap = {l['id']: l['voice'] for l in json.load(open(req, encoding='utf-8')).get('lines', [])} if os.path.exists(req) else {}
+            chars = CFG.get('characters', {}); names = {c['voice']: n for n, c in chars.items()}
+            names.update({c['voice']: c['name'] for c in CFG.get('narrators', {}).values()})
+            units = s.get('beats') or s.get('scenes') or []
+            undeclared = [i for i, b in enumerate(units) if 'on_screen' not in b]
+            ok('her sahnede on_screen (ekranda yüzü görünen karakterler) yazılı', not undeclared, f'eksik: {undeclared}')
+            wrong = []
+            for x in say:
+                if not x['on_screen'] or x['blur']: continue
+                v = vmap.get(x['name'].split('#')[0])
+                allowed = {chars[c]['voice'] for c in x['on_screen'] if c in chars}
+                if v not in allowed:
+                    wrong.append(f"{x['name'].split('#')[-1][:30]}: {names.get(v, v)} konuşuyor, ekranda {'/'.join(x['on_screen'])}")
+            ok('ekrandaki karakter varken duyulan ses o karakterin sesi', not wrong, '; '.join(wrong))
+            seen = {c for b in units if not b.get('blur') for c in b.get('on_screen', []) if c in chars}
+            spoke = {names.get(vmap.get(x['name'].split('#')[0])) for x in say}
+            mute = sorted(seen - spoke)
+            ok('ekranda görünen her ana karakterin kendi sesiyle en az bir repliği var', not mute, f'konuşmayan: {mute}')
+
     cap = s.get('caption') or ''
     first = cap.split('\n')[0] if cap else ''
     ok('açıklama var, ilk satır anahtar kelimeli', bool(first) and len(first) <= 125, first[:80])

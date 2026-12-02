@@ -2,7 +2,7 @@
 
 Kullanıcı 29 Kasım 2026'da tam otomasyon istedi: üret, kalite kapısından geçir, **onaya sunmadan** yayına al.
 Güvence artık insan değil; şu üç katman:
-1. Bağımsız eleştirmen ajanın ön izlemesi (adım 9),
+1. Bağımsız **denetçi** ajanın ön izlemesi (adım 9, `agents/otopilot-denetci.md`, üreticiden farklı model),
 2. `scripts/autopilot_gate.py` otomatik kalite kapısı (adım 10),
 3. Kapatma anahtarı: `content/autopilot/config.json` → `"enabled": false`.
 
@@ -31,6 +31,14 @@ Herhangi bir katman kalırsa o gün **yayın yok**. Spec `status: planned` kalı
   - Konuda yemek ve sipariş öncelikli.
   - Sözlük sorusu, gizem kancası ve "kurabilir misin?" kancası yok.
 - Son 30 günde işlenmiş kelime, kalıp ve deyimi tekrarlama. `content/reels/*.json` içinde `seo.phrase`, `beats[].word`, `card` alanlarına bak.
+- **Ses ve karakter kuralları (kullanıcı kararı 2026-12-02; denetçi K1–K3, kapı bunları ölçer):**
+  - Replikler üst üste binmez. Bir replik bittikten sonra bir sonrakine en az `config.gates.min_line_gap` (0,6 sn) nefes payı kalır.
+  - Konuşma hızı yavaşlatılmaz (ElevenLabs `speed` düşürülmez). Gerekirse video uzar; kapı üst sınırı `config.gates.max_sec`.
+  - Sabit `dur` verilen bir beat'te, içindeki repliğin sesi bitmeden sonraki beat'in repliği başlamaz. Kısa görsel kesme (L16) için ses beat'ler arasında sürebilir, ama bir sonraki replik ancak o ses bitip boşluk dolunca girer.
+  - Ekranda yüzü görünen karakter varken duyulan her replik o karakterin kendi sesidir (`config.characters.*.voice`) ve dudak senkronludur. Anlatıcı (Ayça, Alice, George) yalnızca karakter yüzü görünmeyen karelerde konuşur: kart, `blur: true` arka plan, nesne yakın planı.
+  - Ekranda görünen her ana karakter kendi sesiyle en az bir replik söyler.
+  - Her beat/sahneye `on_screen: ["Ellie", …]` yaz (yüzü görünenler; yoksa `[]`). Kapı bu alanla kontrol eder.
+  - Anlatımlı serilerde (harf, duel2) karakterler kendi repliklerini söyler. Türkçe deyim ya da yanlış sipariş repliği Türk karakterde (Kerem, Anne), İngilizce karşılık Ellie ya da Tom'da olur. Anlatıcı kartları ve geçişleri seslendirir.
 - Her seri için yapı:
   - **harf** (Bir Harfin Hikâyesi, `scripts/build_harf_reel.py`): 15–22 sn. Anlatıcı Ayça, İngilizce Alice. Şablon: `content/reels/harf-004-soap-soup.json`. Karakterli sahnelerde dudak senkronu gerekmez, anlatım üstten akar.
   - **duel2** (Deyim Düellosu 2. sezon, `scripts/build_harf_reel.py`): 15–22 sn. Şablon: en iyi duel2 spec'i.
@@ -46,6 +54,7 @@ Herhangi bir katman kalırsa o gün **yayın yok**. Spec `status: planned` kalı
   - `autopilot`: `{"date": "...", "skills": [...], "lessons_applied": ["L3", ...]}`.
 - Bitiş kartında (son 1,5 sn) şunlar olsun: "📩 Bilmeyen arkadaşına gönder" ve "Yarın 18:47" + yarının konusu (biliniyorsa).
 - Repliği kısa tut: sahne başına en çok 8–10 kelime. İngilizce satırın altında Türkçe altyazı olsun.
+- Kurgudan sonra betik `out/<id>.timeline.json` yazar ve çakışma varsa `UYARI: replik çakışması` basar. Uyarı varsa beat sürelerini ya da gecikmeleri düzelt; denetçiye çakışmalı kurgu gönderme.
 
 ## 3. Seslendirme (ElevenLabs v4)
 - İstek dosyası: `tts/requests/<id>.json`. Alanlar:
@@ -58,7 +67,7 @@ Herhangi bir katman kalırsa o gün **yayın yok**. Spec `status: planned` kalı
 ## 4. Görüntü (Renderforest)
 **Sahne başlangıç karesi:** Önce her sahne için karakter + mekân görseli gerekir. MCP `generate_image` ile üret. `config.characters.*.image` referans olarak verilir; stil Pixar tarzı 3B, sıcak ışık, 9:16. Önce maliyet tahmini al. Günlük kredi tavanı `config.renderforest.max_credits_per_day`. Üretilen görseli `media/ap/<id>/<sahne>.jpg` olarak indir ve site deposunda `lipsync/<id>/` altına koy (herkese açık adres gerekir).
 
-**Konuşmalı sahne → web dudak senkronu** (bilgisayar açıksa; `mcp__remote-devices__Claude_Browser__*`):
+**Konuşmalı sahne → web dudak senkronu** (bütün serilerde; harf ve duel2 dahil, karakter ekranda konuşuyorsa) (bilgisayar açıksa; `mcp__remote-devices__Claude_Browser__*`):
 1. `https://www.renderforest.com/home/v-editor/new?selectedTab=aiVideo` adresini aç.
 2. Model: **Renderforest Fast** (0 kredi). En-boy oranı: **9:16**.
 3. İstem: sahne, karakter hareketi ve duygu. Ekranda yazı olmasın ("no on-screen text").
@@ -121,19 +130,20 @@ Uygunsa spec'e `autopilot.cover_checked: true` yaz. Uygun değilse `cover_t` / `
 - Spec'e `video_url` ve `cover_url` alanlarını yaz.
 - İki adres de 200 dönene kadar bekle.
 
-## 9. Bağımsız eleştirmen ön izlemesi (ZORUNLU)
-`Agent` aracıyla yeni bir `general-purpose` ajan başlat. Bu ajan üretimi görmemiş olmalı. Vereceklerin:
-- Kare paftası (`scripts/qa_sheet.py` ya da 1 fps tile) ve ağız bölgesi paftası.
-- Ses ölçümleri: LUFS, silencedetect.
-- Senaryo ve Türkçe altyazılar.
-- Açıklama, kapak yolu.
-- `agents/otopilot-elestirmen.md` içindeki **ön izleme rubriği**.
+## 9. Bağımsız denetçi ön izlemesi (ZORUNLU)
+Önce kapıyı çalıştır (adım 10'daki komut). Kapı kaldıysa denetçiye gitmeden düzelt.
 
-Ajandan beklenen: puanlar ve `yayınla` / `yayınla-düzeltmeyle` / `yayınlama` kararı + somut düzeltmeler.
-- `yayınla-düzeltmeyle`: düzeltmeyi uygula (yeniden kurgu, kapak, metin), sonra kararı yaz.
-- `yayınlama`: o gün yayın yok.
+Sonra **`agents/otopilot-denetci.md`** dosyasındaki tanıma göre denetçiyi başlat:
+- `Agent`, `general-purpose`, **`model: "fable"`** (yoksa `sonnet`; üreticinin modeli kullanılmaz).
+- Denetçi üretimi görmemiş olmalı.
+- Vereceklerin o dosyada listeli: ses raporu (`scripts/qa_audio_report.py`), kapı çıktısı, 2 fps tam pafta, her replik için 8 fps ağız paftası, 0–3 sn paftası, kapak, ölçümler.
 
-Kararı spec'e `autopilot.critic_verdict` + `autopilot.critic_notes` olarak yaz.
+Karara göre:
+- `yayınla-düzeltmeyle`: yalnızca metin, kapak ya da yazı konumu düzeltilir.
+- Ses ya da zamanlama değişecekse yeniden kurgu yapılır ve **yeni** bir denetçi ajanına tekrar sunulur.
+- `yayınlama`: düzeltilip yeni denetçiye sunulabilir. Gün içinde düzelmezse o gün yayın yok.
+
+Kararı spec'e `autopilot.critic_verdict` + `autopilot.critic_notes` olarak yaz (alan adları kapı için aynı kalır). `autopilot.critic_model` alanına denetçinin modelini yaz.
 
 ## 10. Kalite kapısı ve yayına alma
 ```

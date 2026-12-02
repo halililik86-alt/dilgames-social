@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_reel import C, ROOT, W, H, font, run, wrap  # noqa: E402
+import timeline  # noqa: E402
 
 FPS = 30
 ENC = ['-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-r', str(FPS)]
@@ -220,22 +221,29 @@ def lipsync_pieces(line, clip, clip_start, win, clip_speed=1.0):
 
 def audio(tmp, r, total, music=True):
     vd = os.path.join(ROOT, r['voice_dir']); ev, t0 = [], 0.0
-    sync = []
-    for sc in r['scenes']:
+    sync, tl = [], []
+    mp3 = lambda n: os.path.join(vd, n + '.mp3')  # noqa: E731
+    for i, sc in enumerate(r['scenes']):
         for item in sc.get('say', []):
             name, at = item[0], item[1]
             if at == 'auto':  # dudak senkronu: [id, "auto", pencere_başı, pencere_sonu]
                 win = (item[2] if len(item) > 2 else 0.0, item[3] if len(item) > 3 else sc['dur'])
-                for la, lb, ca, tempo in lipsync_pieces(os.path.join(vd, name + '.mp3'), os.path.join(ROOT, sc['clip']),
-                                                        sc.get('start', 0), win):
+                pcs = lipsync_pieces(mp3(name), os.path.join(ROOT, sc['clip']), sc.get('start', 0), win)
+                for la, lb, ca, tempo in pcs:
                     sync.append((name, t0 + ca, la, lb, tempo))
+                a0 = t0 + pcs[0][2]; a1 = max(t0 + ca + ((lb or timeline.speech_span(mp3(name))[2]) - la) / tempo for la, lb, ca, tempo in pcs)
+                tl.append({'name': name, 'kind': 'say', 'start': round(a0, 3), 'end': round(a1, 3), 'speech': [round(a0, 3), round(a1, 3)],
+                           'beat': i, 'on_screen': sc.get('on_screen', []), 'blur': False})
             else:
-                ev.append((name, t0 + at, 1.0))
-        for name, at in sc.get('sfx', []): ev.append((name, t0 + at, 0.55))
+                ev.append((name, t0 + at, 1.0)); tl.append(timeline.item(name, 'say', t0 + at, mp3(name), i, sc.get('on_screen')))
+        for name, at in sc.get('sfx', []):
+            ev.append((name, t0 + at, 0.55)); tl.append(timeline.item(name, 'sfx', t0 + at, mp3(name), i, sc.get('on_screen')))
         t0 += sc['dur']
     scenes_end = t0
-    for name, at in r['card'].get('say', []): ev.append((name, t0 + at, 1.0))
+    for name, at in r['card'].get('say', []):
+        ev.append((name, t0 + at, 1.0)); tl.append(timeline.item(name, 'say', t0 + at, mp3(name), 'card', r['card'].get('on_screen')))
     for name, at in r['card'].get('sfx', []): ev.append((name, t0 + at, 0.55))
+    r['_timeline'] = tl
     ins, parts = [], []
     for k, (name, at, vol) in enumerate(ev):
         ins += ['-i', os.path.join(vd, name + '.mp3')]
@@ -274,6 +282,7 @@ def main():
         run(['ffmpeg', '-v', 'error', '-y', '-i', vid, '-i', a, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'copy',
              '-shortest', '-movflags', '+faststart', part])
         os.replace(part, out)
+    timeline.write(out, r.get('_timeline', []), total)
     print(out, f'{total:.2f} sn')
 
 
