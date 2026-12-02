@@ -88,7 +88,7 @@ def overlay(path, b, progress):
         d = ImageDraw.Draw(im); size = 92
         while size > 50 and max(d.textlength(x, font=font('ExtraBold', size)) for x in t or ['']) > 980: size -= 4
         f = font('ExtraBold', size)
-        y0 = 300 if b.get('label') else 245
+        y0 = b.get('title_y', 300 if b.get('label') else 245)
         if t: shadowed(im, (W / 2, y0), t[0], f, (255, 255, 255))
         if len(t) > 1: shadowed(im, (W / 2, y0 + size + 14), t[1], f, tuple(b.get('accent', ACCENT)))
     if b.get('sub'):
@@ -150,7 +150,7 @@ def build(spec_path, out, nomusic=False):
         vf = (f"[0:v]trim={b.get('start', 0)}:{b.get('start', 0) + b['dur']},setpts=PTS-STARTPTS,{UP},fps=30,tpad=stop_mode=clone:stop_duration={b['dur']},"
               f"scale=1134:2016,zoompan=z='1+{z}*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30"
               + (",gblur=sigma=14,eq=brightness=-0.08" if b.get('blur') else '') + "[v];"
-              "[1:v]format=rgba" + (",fade=in:st=0:d=0.12:alpha=1" if i == 0 or beats[i - 1]['clip'] != b['clip'] or beats[i - 1].get('blur') != b.get('blur') else '') + "[a];[v][a]overlay,format=yuv420p[o]")
+              "[1:v]format=rgba" + (f",scale=w='trunc(1080*(1+{b['card_push']}*t/{b['dur']})/2)*2':h='trunc(1920*(1+{b['card_push']}*t/{b['dur']})/2)*2':eval=frame,crop=1080:1920" if b.get('card_push') else '') + (",fade=in:st=0:d=0.12:alpha=1" if i > 0 and (beats[i - 1]['clip'] != b['clip'] or beats[i - 1].get('blur') != b.get('blur')) else '') + "[a];[v][a]overlay,format=yuv420p[o]")
         run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(ROOT, b['clip']), '-loop', '1', '-t', str(b['dur']), '-i', f'{t}/o{i}.png',
              '-filter_complex', vf, '-map', '[o]', '-an', '-t', str(b['dur']), '-c:v', 'libx264', '-crf', '16', '-r', '30', f'{t}/s{i}.mp4'])
         segs.append(f'{t}/s{i}.mp4')

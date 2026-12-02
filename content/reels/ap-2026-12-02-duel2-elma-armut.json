@@ -1,0 +1,281 @@
+{
+  "id": "ap-2026-12-02-duel2-elma-armut",
+  "type": "duel2",
+  "format": "D1",
+  "pillar": "deyim düellosu",
+  "episode": 16,
+  "status": "approved",
+  "publish_at": "2026-12-02T18:47:00+03:00",
+  "autopilot": {
+    "date": "2026-12-02",
+    "topic": "yemek (meyve) · elmayla armudu karıştırmak / apples and oranges",
+    "skills": [
+      "anthropic-skills:dilgames-otopilot-uretici",
+      "social-media-skills:short-form-video-script",
+      "social-media-skills:hook-writer",
+      "social-media-skills:instagram-seo",
+      "social-media-skills:instagram-reels-publishing",
+      "social-media-skills:ai-voiceover",
+      "social-media-skills:thumbnail-design"
+    ],
+    "lessons_applied": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L6",
+      "L12",
+      "L13",
+      "L14",
+      "L16",
+      "L17",
+      "L18",
+      "L19"
+    ],
+    "lipsync": "gerekmez (duel2: anlatım üstten akar, karakterler konuşmuyor)",
+    "credits_used": 0,
+    "renderforest_images": [
+      14572852,
+      14573006,
+      14573033,
+      14573077,
+      14573093
+    ],
+    "renderforest_clips": [
+      6476541,
+      6476703
+    ],
+    "cover_checked": true,
+    "critic_verdict": "yayınla-düzeltmeyle",
+    "critic_score": 3.78,
+    "critic_notes": "Bağımsız eleştirmen 3,78/5 (kanca 3, anlaşılırlık 4, mizah 3, İngilizce 3, dudak yok, tutarlılık 4, ses 4, kapak 4, tempo 4, CTA 4). Uygulanan düzeltmeler: kart Türkçe örneği 'Kediyle köpeği mi kıyaslıyorsun? Elmayla armudu karıştırma!'; kartta yazı katmanına 3 sn itme (card_push 0.04, L19); açıklamada 'İngilizcede iş portakala dönüyor' + İngiliz karşılığı 'as different as chalk and cheese' satırı; bitiş kartına seslendirilmiş CTA ('Sence hangisi daha mantıklı? Yorumlara yaz!'); 'Bizde armut, onlarda portakal!' yazısı yüzden göğüs hizasına indi (title_y 1250); ilk karede kanca yazısı tam opak (belirme yok); kapakta kare %80'e küçültüldü, kâse 3:4 alanına tam sığıyor (L18). Uygulanmayan: 📩 işareti (kurgu fontu emoji çizemiyor), 'Peki İngilizler ne der?' sesi (eleştirmen şart koşmadı).",
+    "gate": "geçti (16/16)"
+  },
+  "voice_dir": "tts/audio/ap-2026-12-02-duel2-elma-armut",
+  "music": "tts/audio/ap-2026-12-02-duel2-elma-armut/music.mp3",
+  "lufs": -15,
+  "beats": [
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/a.mp4",
+      "start": 0.0,
+      "dur": 1.5,
+      "chip": "DEYİM DÜELLOSU #16",
+      "title": [
+        "Alakasız iki şeyi kıyaslayana",
+        "biz ne deriz?"
+      ],
+      "say": [
+        [
+          "tr#Alakasız iki şeyi kıyaslayana biz ne deriz?",
+          0.05
+        ]
+      ],
+      "sfx": [
+        [
+          "tumble",
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/a.mp4",
+      "start": 1.5,
+      "zoom": 0.12,
+      "chip": "DEYİM DÜELLOSU #16",
+      "label": "TÜRKÇE",
+      "label_color": [
+        227,
+        66,
+        66
+      ],
+      "title": [
+        "Elmayla armudu",
+        "karıştırma!"
+      ],
+      "sub": "Kelimesi kelimesine: “Don't mix apples and pears!”",
+      "say": [
+        [
+          "tr#Elmayla armudu karıştırma!",
+          0.1
+        ]
+      ],
+      "sfx": [
+        [
+          "pop",
+          0.0
+        ]
+      ],
+      "tail": 0.2
+    },
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/b.mp4",
+      "start": 0.0,
+      "chip": "DEYİM DÜELLOSU #16",
+      "title": [
+        "Peki İngilizler",
+        "ne der?"
+      ],
+      "say": [
+        [
+          "tr#Peki İngilizler ne der?",
+          0.05
+        ]
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          0.0
+        ]
+      ],
+      "tail": 0.1
+    },
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/b.mp4",
+      "start": 1.2,
+      "zoom": 0.1,
+      "chip": "DEYİM DÜELLOSU #16",
+      "label": "İNGİLİZCE",
+      "label_color": [
+        76,
+        132,
+        232
+      ],
+      "title": [
+        "Apples and oranges!"
+      ],
+      "sub": "Kelimesi kelimesine: “Elmalar ve portakallar”",
+      "say": [
+        [
+          "en#Apples and oranges!",
+          0.1
+        ]
+      ],
+      "sfx": [
+        [
+          "ding",
+          0.0
+        ]
+      ],
+      "tail": 0.15
+    },
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/b.mp4",
+      "start": 2.6,
+      "zoom": 0.1,
+      "chip": "TELAFFUZ",
+      "title": [
+        "Apples and oranges"
+      ],
+      "sub": "Okunuşu: “epılz end orıncız”",
+      "say": [
+        [
+          "en#Apples... and... oranges.",
+          0.05
+        ]
+      ],
+      "tail": 0.15
+    },
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/a.mp4",
+      "start": 3.0,
+      "zoom": 0.1,
+      "chip": "DEYİM DÜELLOSU #16",
+      "title": [
+        "Bizde armut,",
+        "onlarda portakal!"
+      ],
+      "accent": [
+        120,
+        230,
+        190
+      ],
+      "say": [
+        [
+          "tr#Bizde armut... onlarda portakal!",
+          0.05
+        ]
+      ],
+      "tail": 0.1,
+      "title_y": 1250
+    },
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/b.mp4",
+      "start": 3.0,
+      "dur": 3.0,
+      "zoom": 0.12,
+      "blur": true,
+      "chip": "DEYİM DÜELLOSU #16",
+      "card": {
+        "a": "Elmayla armudu karıştırmak",
+        "b": "Apples and oranges",
+        "meaning": "Kıyaslanamaz iki farklı şey.",
+        "ex_en": "Cats and dogs? That's apples and oranges.",
+        "ex_tr": "Kediyle köpeği mi kıyaslıyorsun? Elmayla armudu karıştırma!"
+      },
+      "say": [
+        [
+          "en#Cats and dogs? That's apples and oranges.",
+          0.15
+        ]
+      ],
+      "card_push": 0.04
+    },
+    {
+      "clip": "media/ap/ap-2026-12-02-duel2-elma-armut/a.mp4",
+      "start": 4.0,
+      "zoom": 0.08,
+      "chip": "ELMA ≠ PORTAKAL · YARIN ELLIE & TOM",
+      "title": [
+        "Yarın 18:47: sipariş kazası",
+        "Bilmeyen arkadaşına gönder!"
+      ],
+      "sub": "Sence hangisi daha mantıklı? Yorumlara yaz.",
+      "say": [
+        [
+          "tr#Sence hangisi daha mantıklı? Yorumlara yaz!",
+          0.05
+        ]
+      ],
+      "tail": 0.25
+    }
+  ],
+  "seo_story": "Biz elmayla armudu karıştırıyoruz, İngilizcede iş portakala dönüyor 🍎🍐🍊",
+  "seo_question": "Sence hangisi daha mantıklı: armut mu, portakal mı? Yorumlara yaz 👇",
+  "cover_hook": [
+    "Alakasız iki şeyi kıyaslayana",
+    "biz ne deriz?"
+  ],
+  "cover_t": 0.4,
+  "cover_shift": 260,
+  "cover_text_y": 455,
+  "caption": "“Elmayla armudu karıştırmak” İngilizcede nasıl denir? 🇬🇧\n\nBiz elmayla armudu karıştırıyoruz, İngilizcede iş portakala dönüyor 🍎🍐🍊\n\n🇹🇷 Elmayla armudu karıştırmak\n🇬🇧 Apples and oranges\nAnlamı: Kıyaslanamaz iki farklı şey.\n\n“Cats and dogs? That's apples and oranges.”\nKediyle köpeği mi kıyaslıyorsun? Elmayla armudu karıştırma!\n\n🇬🇧 İngiltere'de bir de şöyle denir: as different as chalk and cheese (tebeşirle peynir kadar farklı).\n\nSence hangisi daha mantıklı: armut mu, portakal mı? Yorumlara yaz 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 18:47'de yeni bölüm: @dilgamesapp'i takip et",
+  "hashtags": [
+    "#ingilizce",
+    "#ingilizceöğren",
+    "#ingilizcedeyimler",
+    "#deyimler",
+    "#englishidioms"
+  ],
+  "yt_title": "Elmayla armudu karıştırmak İngilizcede nasıl denir? “Apples and oranges”",
+  "yt_description": "“Elmayla armudu karıştırmak” deyiminin İngilizcesi: “Apples and oranges”. Anlamı: kıyaslanamaz iki farklı şey. Telaffuzu ve örnek cümlesi bu videoda.\n\nBiz elmayla armudu karıştırıyoruz, İngilizcede iş portakala dönüyor 🍎🍐🍊\n\n🇹🇷 Elmayla armudu karıştırmak\n🇬🇧 Apples and oranges\nAnlamı: Kıyaslanamaz iki farklı şey.\n\n“Cats and dogs? That's apples and oranges.”\nKediyle köpeği mi kıyaslıyorsun? Elmayla armudu karıştırma!\n\n🇬🇧 İngiltere'de bir de şöyle denir: as different as chalk and cheese (tebeşirle peynir kadar farklı).\n\n🔔 Her gün 18:47'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcedeyimler #shorts",
+  "yt_tags": [
+    "ingilizce",
+    "ingilizce öğren",
+    "ingilizce shorts",
+    "kolay ingilizce",
+    "dilgames",
+    "ingilizce deyimler",
+    "türkçe deyimlerin ingilizcesi",
+    "elmayla armudu karıştırmak",
+    "apples and oranges",
+    "elmayla armudu karıştırmak ingilizcesi",
+    "deyim düellosu",
+    "english idioms"
+  ],
+  "video": "media/ap/ap-2026-12-02-duel2-elma-armut.mp4",
+  "duration": 21.7,
+  "cover": "media/covers/ap-2026-12-02-duel2-elma-armut.jpg",
+  "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-02-duel2-elma-armut.mp4",
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-02-duel2-elma-armut.jpg",
+  "cover_scale": 0.8
+}

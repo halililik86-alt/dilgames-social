@@ -41,6 +41,15 @@ def shift_down(im, dy):
     return bg
 
 
+def shrink(im, sc, top):
+    """Kareyi küçült (sc), üstten `top` piksel aşağı yerleştir; kenarlar bulanık uzatmayla dolar (ana nesne 3:4 alanına sığsın, L18)."""
+    bg = im.filter(ImageFilter.GaussianBlur(40)); w, h = int(W * sc), int(H * sc)
+    sm = im.resize((w, h), Image.LANCZOS); m = Image.new('L', (w, h), 255); dm = ImageDraw.Draw(m)
+    for k in range(40): dm.rectangle([k, k, w - 1 - k, h - 1 - k], outline=int(255 * k / 40))
+    sm.putalpha(m); bg.alpha_composite(sm, ((W - w) // 2, top))
+    return bg
+
+
 def fit(d, text, weight, size, maxw, minsize=48):
     while size > minsize and d.textlength(text, font=font(weight, size)) > maxw: size -= 4
     return font(weight, size)
@@ -119,8 +128,16 @@ def cover_harf(s):
 
 def cover_duel2(s):
     a = next(b for b in s['beats'] if b.get('label') == 'TÜRKÇE')
-    im = shift_down(frame(a['clip'], s.get('cover_t', a.get('start', 0) + 1.5)), s.get('cover_shift', 200))
+    fr = frame(a['clip'], s.get('cover_t', a.get('start', 0) + 1.5))
+    im = shrink(fr, s['cover_scale'], s.get('cover_shift', 180)) if s.get('cover_scale') else shift_down(fr, s.get('cover_shift', 200))
     vignette(im, 0.75, 0.75); badge(im, s, GOLD)
+    if s.get('cover_hook'):  # L6/L18: ana yazı ilk karedeki kanca (bir kez), altında tek kısa satır; altyazı yok
+        d = ImageDraw.Draw(im); hk = s['cover_hook']
+        f = min((fit(d, l, 'Black', 120, 960, 64) for l in hk[:2]), key=lambda f: f.size); y0 = s.get('cover_text_y', 520)
+        stroke_text(im, (W / 2, y0), hk[0], f, (255, 255, 255))
+        if len(hk) > 1: stroke_text(im, (W / 2, y0 + f.size + 30), hk[1], f, GOLD)
+        if len(hk) > 2: stroke_text(im, (W / 2, y0 + 2 * f.size + 70), hk[2], fit(d, hk[2], 'Black', 76, 900, 48), MINT)
+        return im
     chip(im, W / 2, 470, 'TÜRKÇE DEYİM', font('Black', 50), RED + (255,), (255, 255, 255), rot=-3)
     d = ImageDraw.Draw(im); idiom = ' '.join(a['title']).rstrip('!')
     words = idiom.split(); lines = [idiom]
