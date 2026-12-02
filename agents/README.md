@@ -6,8 +6,8 @@
 ```
 Her gün 10:41  Otopilot Üretici (Claude, kullanıcının bilgisayarı gerekir: Renderforest web dudak senkronu)
                → senaryo (güncel skill'ler + lessons.md) → ElevenLabs v4 (tts.yml) → Renderforest → kurgu → kapak → SEO
-               → bağımsız eleştirmen ön izlemesi → autopilot_gate.py → main'e approved (16:48)
-Her gün 16:49  Yayın tetikleyici (Claude) → publish.yml (Instagram + hikâye + YouTube Shorts)
+               → bağımsız eleştirmen ön izlemesi → autopilot_gate.py → main'e approved (18:47)
+Her gün 18:47  Yayın tetikleyici (Claude) → publish.yml (Instagram + hikâye + YouTube Shorts)
 Her gün 19:43  Otopilot Eleştirmen (Claude) → report.yml ile taze istatistik → kalite + performans eleştirisi
                → lessons.md (ertesi gün üretici uygular) + log
 Kapatma anahtarı: content/autopilot/config.json "enabled": false
@@ -32,7 +32,7 @@ Pzt  08:00   build-reels.yml (Actions)      Planlı reel'leri oyundan kaydeder, 
 Pzt  10:51   Kalite Kontrol (Claude)        Onay PR'ındaki videoları izler (kare paftası, ses, süre) → PR yorumu
              ── sen Onay PR'ını birleştirirsin ──
 Her 10 dk    publish.yml (Actions)          Saati gelen onaylı reel'i resmi Instagram API ile yayınlar
-11:49 16:49 21:49  Yayın tetikleyici (Claude)  GitHub zamanlayıcısı saatlerce gecikebildiği için publish.yml'i elle tetikler (yalnızca tetikler)
+18:47              Yayın tetikleyici (Claude)  GitHub zamanlayıcısı saatlerce gecikebildiği için publish.yml'i elle tetikler (yalnızca tetikler)
 ```
 
 ## Kurallar (tüm ajanlar)

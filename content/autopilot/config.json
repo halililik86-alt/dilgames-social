@@ -3,8 +3,8 @@
   "enabled": true,
   "timezone": "Europe/Istanbul",
   "per_day": 1,
-  "slot": "16:48",
-  "slot_note": "Kullanıcı kararı 2026-12-01 23:00: hesapta en güçlü etkileşimi alan saate (16:48, analysis-2026-11-29 §5e: 16:48 slotunda 10/10 kırıldı, medyan 1.887) geri dönüldü. 2026-11-29..12-01 arası 19:47 denendi; 2 reel 1.000 altında kaldı (24 sa 202 izlenme).",
+  "slot": "18:47",
+  "slot_note": "Kullanıcı kararı 2026-12-02: yayın saati 18:47. Önceki: 16:48 (2026-12-01 kararı; 16:48 slotunda 10/10 kırıldı, medyan 1.887), 2026-11-29..12-01 arası 19:47 denendi.",
   "producer_start": "10:41",
   "critic_start": "19:43",
   "series": {

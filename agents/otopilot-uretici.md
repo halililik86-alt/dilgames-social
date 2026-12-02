@@ -44,7 +44,7 @@ Herhangi bir katman kalırsa o gün **yayın yok**. Spec `status: planned` kalı
   - `publish_at`: `<bugün>T<config.slot>:00+03:00`.
   - `status`: `"planned"`.
   - `autopilot`: `{"date": "...", "skills": [...], "lessons_applied": ["L3", ...]}`.
-- Bitiş kartında (son 1,5 sn) şunlar olsun: "📩 Bilmeyen arkadaşına gönder" ve "Yarın 16:48" + yarının konusu (biliniyorsa).
+- Bitiş kartında (son 1,5 sn) şunlar olsun: "📩 Bilmeyen arkadaşına gönder" ve "Yarın 18:47" + yarının konusu (biliniyorsa).
 - Repliği kısa tut: sahne başına en çok 8–10 kelime. İngilizce satırın altında Türkçe altyazı olsun.
 
 ## 3. Seslendirme (ElevenLabs v4)
@@ -139,7 +139,7 @@ Kararı spec'e `autopilot.critic_verdict` + `autopilot.critic_notes` olarak yaz.
 ```
 python3 scripts/autopilot_gate.py <spec> media/ap/<id>.mp4 out/<id>-nomusic.mp4
 ```
-- **Geçerse:** spec'te `status: "approved"` yap. Spec ve medyayı **doğrudan main'e** it (otopilot istisnası; CLAUDE.md'de tanımlı). `publish.yml` slot saatinde yayınlar; 16:49'daki yayın tetikleyicisi de onu başlatır.
+- **Geçerse:** spec'te `status: "approved"` yap. Spec ve medyayı **doğrudan main'e** it (otopilot istisnası; CLAUDE.md'de tanımlı). `publish.yml` slot saatinde yayınlar; 18:47'deki yayın tetikleyicisi de onu başlatır.
 - **Kalırsa:** `status: "planned"` bırak, kapı raporunu loga yaz ve kullanıcıya bildir.
 
 ## 11. Log ve bildirim
