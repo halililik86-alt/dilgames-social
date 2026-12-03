@@ -77,13 +77,33 @@ def all_done(ep, platforms):
     return all(pub.get(keys[p], {}).get("status") in DONE for p in platforms)
 
 
+def cleanup(keep_days=2):
+    """Yayını bitmiş ya da tarihi geçmiş bölümlerin video dallarını siler (depo büyümesin)."""
+    r = git("ls-remote", "--heads", "origin", "et-media/*", check=False)
+    today = dt.datetime.now(TZ).date()
+    for line in r.stdout.splitlines():
+        ref = line.split("\t")[-1]
+        name = ref.split("et-media/", 1)[-1]
+        ep = ROOT / "episodes" / name
+        try:
+            old = (today - dt.date.fromisoformat(name[:10])).days > keep_days
+        except ValueError:
+            old = False
+        if old or (ep.is_dir() and all_done(ep, ["ig", "fb", "tt"])):
+            d = git("push", "origin", "--delete", ref.replace("refs/heads/", ""), check=False)
+            summary(f"- eski video dalı silindi: {name}" if d.returncode == 0 else f"- dal silinemedi: {name}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slot", choices=["A", "B", "auto"], default="auto")
     ap.add_argument("--episode", default="")
     ap.add_argument("--now", action="store_true", help="saat bekleme/pencere denetimi yok (elle tetikleme)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--cleanup", action="store_true", help="yalnız eski video dallarını temizle")
     a = ap.parse_args()
+    if a.cleanup:
+        cleanup(); return 0
 
     if CFG.get("publisher") != "github" and not a.dry_run:
         summary("Ellie & Tom yayını henüz bilgisayarda (config.publisher != github) — GitHub yayın yapmadı.")

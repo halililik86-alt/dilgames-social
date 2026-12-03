@@ -86,6 +86,9 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Eski video dallarını temizle
+        if: ${{ inputs.mode != 'check' && !cancelled() }}
+        run: python3 ellietom/due.py --cleanup || true
       - name: Sonuç
         if: ${{ inputs.mode != 'check' }}
         run: |
