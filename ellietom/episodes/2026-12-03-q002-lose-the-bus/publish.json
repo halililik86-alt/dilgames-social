@@ -7,5 +7,28 @@
   "thumbnail": "ok",
   "playlist": "ok",
   "at_utc": "2026-12-02T20:45:17Z"
+ },
+ "instagram": {
+  "status": "published",
+  "media_id": "17965907484253923",
+  "permalink": "https://www.instagram.com/reel/DggWAZLpCfH/",
+  "timestamp": "2026-12-03T23:47:41+0000",
+  "at_utc": "2026-12-03T23:47:46Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1804941263938986",
+  "url": "https://www.facebook.com/reel/1804941263938986",
+  "at_utc": "2026-12-03T23:47:55Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7715228096057411591",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "lose the bus vs miss the bus — which one is right? 🚌 Tom grabs a magnifying glass 🔍\nmiss = too late · lose = can't find\nlost the match or missed the match? 👇 #learnenglish #englishtips #esl #englishquiz #speakenglish",
+  "at_utc": "2026-12-03T23:47:59Z",
+  "by": "github"
  }
 }
