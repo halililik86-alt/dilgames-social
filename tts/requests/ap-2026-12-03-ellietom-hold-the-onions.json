@@ -1,0 +1,19 @@
+{
+ "model": ["eleven_v4", "eleven_v3"],
+ "timestamps": true,
+ "lines": [
+  {"id": "t1", "voice": "bIHbv24MWmeRgasZH58o", "text": "[proudly, pleased with himself] Burger, hold the onions? [pause] Done!", "settings": {"stability": 0.4}},
+  {"id": "e1", "voice": "pFZP5JQG7iQjIQuC4Bku", "text": "[British accent] [exasperated, laughing] Tom! It means NO onions!", "settings": {"stability": 0.45}},
+  {"id": "t2", "voice": "bIHbv24MWmeRgasZH58o", "text": "[sheepish] Oh. [pause] Can I put them down now?", "settings": {"stability": 0.4}},
+  {"id": "p1", "voice": "Xb7hH8MSUJpSbSDYk0k2", "text": "Hold the onions.", "settings": {"stability": 0.6}},
+  {"id": "n1", "voice": "5RqXmIU9ikjifeWoXHMG", "language": "tr", "text": "[playfully] Yani: soğansız olsun!", "settings": {"stability": 0.5}}
+ ],
+ "sfx": [
+  {"id": "whoosh", "text": "soft quick whoosh transition", "seconds": 0.6},
+  {"id": "plate", "text": "ceramic plate with a burger set down on a wooden diner counter", "seconds": 1.0},
+  {"id": "sting", "text": "short comedic cartoon surprise sting", "seconds": 1.0},
+  {"id": "laugh", "text": "short sitcom studio audience laugh", "seconds": 2.0},
+  {"id": "cafe", "text": "cozy burger diner ambience, soft chatter, grill sizzle, cutlery, gentle", "seconds": 18},
+  {"id": "music", "text": "light playful pizzicato comedy background music, cheerful, no vocals, loopable", "seconds": 18}
+ ]
+}

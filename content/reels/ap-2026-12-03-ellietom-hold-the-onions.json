@@ -1,0 +1,249 @@
+{
+  "id": "ap-2026-12-03-ellietom-hold-the-onions",
+  "type": "ellietom",
+  "format": "E-AP",
+  "pillar": "mizah",
+  "series": "ELLIE & TOM",
+  "episode": 13,
+  "status": "approved",
+  "autopilot": {
+    "date": "2026-12-03",
+    "topic": "yemek/sipariş",
+    "skills": [
+      "anthropic-skills:dilgames-otopilot-uretici",
+      "social-media-skills:short-form-video-script",
+      "social-media-skills:hook-writer",
+      "social-media-skills:instagram-seo",
+      "social-media-skills:instagram-reels-publishing",
+      "social-media-skills:ai-voiceover",
+      "social-media-skills:thumbnail-design",
+      "anthropic-skills:built-in-browser"
+    ],
+    "lessons_applied": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L6",
+      "L8",
+      "L9",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L20",
+      "L21",
+      "L22"
+    ],
+    "lipsync": "web",
+    "renderforest_images": [
+      14617117,
+      14617141,
+      14617274
+    ],
+    "renderforest_projects": [
+      2302471,
+      2302496,
+      2302510
+    ],
+    "credits_used": 0,
+    "renderforest_clips": [
+      6522925,
+      6523054,
+      6523083
+    ],
+    "cover_checked": true,
+    "critic_model": "fable",
+    "critic_verdict": "yayınla",
+    "critic_score": 4.18,
+    "critic_notes": "3. denetçi (yeni ajan, fable): K1–K5 geçti; kanca 4, anlaşılırlık 4, mizah 4, İngilizce 5, dudak 3, tutarlılık 4, ritim 5, ses 4, kapak 4, tempo 5, CTA 4. Önceki denetçiler 'yayınlama' dedi: (1) gülme efekti kart telaffuzunu bastırıyordu, Tom'un 'Oh'u kısık, zemin boşlukta çok düşüktü → efekt kırpıldı/kısıldı, t2 yükseltildi, zemin/müzik ayarlandı, kart metni somutlaştı; (2) sonda 1,67 sn sessiz kuyruk (kapı kısa ses izini ölçmüyordu) → kart 3,0 sn, miks video sonuna tamamlanıyor, kapı düzeltildi. Kalan notlar (engellemez): iki yerde 'onions' sabit sırıtışla (L11), altyazı kutusu biraz aşağıda, kanca bandı küçük, 2,25 sn'de tabak değişiyor.",
+    "gate": "geçti (21/21)"
+  },
+  "voice_dir": "tts/audio/ap-2026-12-03-ellietom-hold-the-onions",
+  "music": "music",
+  "ambience": "cafe",
+  "lufs": -15,
+  "hook": [
+    "SOĞANSIZ İSTEDİ. SOĞAN GELDİ!"
+  ],
+  "scenes": [
+    {
+      "clip": "media/ap/ap-2026-12-03-ellietom-hold-the-onions/s1.mp4",
+      "start": 0,
+      "dur": 3.8,
+      "hook_until": 3.8,
+      "on_screen": [
+        "Tom"
+      ],
+      "punch": [
+        [
+          2.25,
+          1.1,
+          0.3
+        ]
+      ],
+      "say": [
+        [
+          "t1",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "plate",
+          0.0
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 3.8,
+          "speaker": "Tom",
+          "en": "Burger, hold the onions? Done!",
+          "tr": "Burger, soğanları tut? Tuttum!"
+        }
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-03-ellietom-hold-the-onions/s2.mp4",
+      "start": 0,
+      "dur": 4.1,
+      "on_screen": [
+        "Ellie"
+      ],
+      "say": [
+        [
+          "e1",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 4.1,
+          "speaker": "Ellie",
+          "en": "Tom! It means NO onions!",
+          "tr": "Tom! “Soğansız” demek!"
+        }
+      ],
+      "hold": 0.4
+    },
+    {
+      "clip": "media/ap/ap-2026-12-03-ellietom-hold-the-onions/s3.mp4",
+      "start": 0,
+      "dur": 4.0,
+      "on_screen": [
+        "Tom"
+      ],
+      "say": [
+        [
+          "t2",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "laugh",
+          3.6
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 4.0,
+          "speaker": "Tom",
+          "en": "Oh. Can I put them down now?",
+          "tr": "Ha. Artık bırakabilir miyim?"
+        }
+      ],
+      "hold": 0.3
+    }
+  ],
+  "card": {
+    "wrong": "Soğanları tut",
+    "wrong_note": "kelimesi kelimesine (Tom böyle anladı)",
+    "right": "Soğansız olsun!",
+    "alt": "Siparişte: hold the … = … koymayın",
+    "use": "Yemek siparişinde bir malzemeyi istemediğini söylerken.",
+    "next": "Yarın 18:47: “Turp gibi” İngilizcede ne?",
+    "cta": "Bilmeyen arkadaşına gönder!",
+    "dur": 3.0,
+    "on_screen": [],
+    "say": [
+      [
+        "p1",
+        0.7
+      ]
+    ],
+    "sfx": [
+      [
+        "whoosh",
+        0.0
+      ]
+    ],
+    "phrase": "Hold the onions!"
+  },
+  "cover_scene": 0,
+  "cover_t": 1.1,
+  "cover_y": 230,
+  "seo": {
+    "phrase": "Hold the onions",
+    "literal": "Soğanları tut",
+    "meaning": "Soğansız olsun.",
+    "use": "Yemek siparişinde bir malzemeyi istemediğini söylerken.",
+    "ex_en": "A cheeseburger, please. Hold the onions!",
+    "ex_tr": "Bir çizburger lütfen. Soğansız olsun!",
+    "cover_q": "SOĞANSIZ İSTEDİ. SOĞAN GELDİ!"
+  },
+  "seo_story": "Ellie “hold the onions” dedi... Tom soğanları gerçekten eline aldı 🧅",
+  "seo_question": "Sen siparişte neyi “hold” dersin? 👇",
+  "publish_at": "2026-12-03T18:47:00+03:00",
+  "video": "media/ap/ap-2026-12-03-ellietom-hold-the-onions.mp4",
+  "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-03-ellietom-hold-the-onions.mp4",
+  "duration": 14.9,
+  "cover": "media/covers/ap-2026-12-03-ellietom-hold-the-onions.jpg",
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-03-ellietom-hold-the-onions.jpg",
+  "caption": "İngilizcede “Hold the onions” ne demek? “Soğanları tut” değil! 😅\n\nEllie “hold the onions” dedi... Tom soğanları gerçekten eline aldı 🧅\n\n🇬🇧 Hold the onions!\n❌ Soğanları tut (kelimesi kelimesine)\n✅ Soğansız olsun.\n💡 Yemek siparişinde bir malzemeyi istemediğini söylerken.\n\n“A cheeseburger, please. Hold the onions!”\nBir çizburger lütfen. Soğansız olsun!\n\nSen siparişte neyi “hold” dersin? 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 18:47'de yeni bölüm: @dilgamesapp'i takip et",
+  "hashtags": [
+    "#ingilizce",
+    "#ingilizceöğren",
+    "#ingilizcekalıplar",
+    "#ingilizcedeyimler",
+    "#englishidioms"
+  ],
+  "yt_title": "“Hold the onions” ne demek? Soğanları tut değil! 😅 İngilizce kalıplar",
+  "yt_description": "İngilizcede “Hold the onions” ne demek? Kelimesi kelimesine “soğanları tut” ama anlamı: soğansız olsun. Ne zaman söylendiği ve örnek cümlesi bu videoda.\n\nEllie “hold the onions” dedi... Tom soğanları gerçekten eline aldı 🧅\n\n🇬🇧 Hold the onions!\n❌ Soğanları tut (kelimesi kelimesine)\n✅ Soğansız olsun.\n💡 Yemek siparişinde bir malzemeyi istemediğini söylerken.\n\n“A cheeseburger, please. Hold the onions!”\nBir çizburger lütfen. Soğansız olsun!\n\n🔔 Her gün 18:47'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcekalıplar #shorts",
+  "yt_tags": [
+    "ingilizce",
+    "ingilizce öğren",
+    "ingilizce shorts",
+    "kolay ingilizce",
+    "dilgames",
+    "ingilizce kalıplar",
+    "ingilizce deyimler",
+    "hold the onions",
+    "hold the onions ne demek",
+    "hold the onions anlamı",
+    "soğansız olsun ingilizce",
+    "english idioms",
+    "bugünün ifadesi",
+    "ellie ve tom"
+  ],
+  "fx": {
+    "laugh": "atrim=0:0.9,afade=t=out:st=0.45:d=0.45,volume=0.5",
+    "t2": "volume=volume='if(lt(t,1.05),2.6,1.7)':eval=frame"
+  },
+  "ambience_vol": 0.7,
+  "music_vol": 0.22
+}

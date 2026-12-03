@@ -24,7 +24,8 @@ def probe(path):
 
 
 def silences(path, db, dur):
-    err = subprocess.run(['ffmpeg', '-hide_banner', '-i', path, '-af', f'silencedetect=noise={db}dB:d={dur}', '-f', 'null', '-'],
+    total = probe(path)[0]  # ses izi videodan kısaysa sondaki sessizlik de ölçülsün (denetçi bulgusu 2026-12-03)
+    err = subprocess.run(['ffmpeg', '-hide_banner', '-i', path, '-af', f'apad=whole_dur={total},silencedetect=noise={db}dB:d={dur}', '-f', 'null', '-'],
                          capture_output=True, text=True).stderr
     return [float(x) for x in re.findall(r'silence_duration: ([\d.]+)', err)]
 

@@ -106,7 +106,9 @@ def sitcom_card(im, d, c, path):
     fn = font('Black', 72)
     while fn.size > 44 and d.textlength(c['next'], font=fn) > 820: fn = font('Black', fn.size - 4)
     d.text((W / 2, by + 110), c['next'], font=fn, fill=(255, 255, 255), anchor='mm')
-    d.text((W / 2, by + 210), c['cta'], font=font('SemiBold', 40), fill=(140, 236, 200), anchor='mm')
+    fc = font('Black', 56)  # L13: gönder çağrısı kartın ikinci büyük satırı
+    while fc.size > 40 and d.textlength(c['cta'], font=fc) > 820: fc = font('Black', fc.size - 4)
+    d.text((W / 2, by + 215), c['cta'], font=fc, fill=(140, 236, 200), anchor='mm')
     d.text((W / 2, 1650), '@dilgamesapp', font=font('ExtraBold', 60), fill=(140, 236, 200), anchor='mm')
     d.line([W / 2 - 300, 1740, W / 2 + 300, 1740], fill=(70, 110, 116), width=3)
     d.text((W / 2, 1790), 'GÜL  •  ÖĞREN  •  TAKİP ET', font=font('ExtraBold', 26), fill=(200, 222, 220), anchor='mm')
@@ -151,7 +153,14 @@ def scene_mp4(tmp, i, sc, r):
     src = os.path.join(ROOT, sc['clip']); sp = sc.get('speed', 1.0)
     ins, chain = ['-ss', str(sc.get('start', 0)), '-t', str(sc['dur'] / sp + 0.2), '-i', src], []
     chain.append(f"[0:v]setpts=PTS*{1 / sp:.4f},fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,"
-                 f"crop=1080:1920,setsar=1,trim=duration={sc['dur']}[v0]")
+                 f"crop=1080:1920,setsar=1,tpad=stop_mode=clone:stop_duration={sc.get('hold', 0)},trim=duration={sc['dur']}[v0]")  # hold: klip kısa kalırsa son kare (ağız kapalı) dondurulur
+    if sc.get('punch'):  # L16: sahne içinde ani yakınlaşma kesmesi, [[saniye, oran, odak_y], ...]
+        expr = '1'
+        for t, z, *fy in sorted(sc['punch']):
+            expr = f"if(gte(t,{t}),{z},{expr})"
+        fy = (sorted(sc['punch'])[-1][2:] or [0.4])[0]
+        chain[-1] = chain[-1][:-4] + (f"[vz];[vz]scale=w='trunc(1080*{expr}/2)*2':h='trunc(1920*{expr}/2)*2':eval=frame:flags=lanczos,"
+                                      f"crop=1080:1920:(in_w-1080)/2:(in_h-1920)*{fy},setsar=1[v0]")
     layers = []
     if i == 0 and r.get('hook'):
         p = os.path.join(tmp, 'hook.png'); hook_png(p, r); layers.append((p, 0, sc.get('hook_until', sc['dur'])))
@@ -247,7 +256,8 @@ def audio(tmp, r, total, music=True):
     ins, parts = [], []
     for k, (name, at, vol) in enumerate(ev):
         ins += ['-i', os.path.join(vd, name + '.mp3')]
-        ms = int(at * 1000); parts.append(f'[{k}:a]aresample=44100,volume={vol},adelay={ms}|{ms}[e{k}]')
+        fx = r.get('fx', {}).get(name, '')  # spec 'fx': {ad: ek ffmpeg süzgeci} (efekt kırpma, bölgesel kazanç; zamanlama değişmez)
+        ms = int(at * 1000); parts.append(f'[{k}:a]aresample=44100,{fx + "," if fx else ""}volume={vol},adelay={ms}|{ms}[e{k}]')
     for j, (name, at, la, lb, tempo) in enumerate(sync):
         k = len(ev) + j; ins += ['-i', os.path.join(vd, name + '.mp3')]; ms = int(at * 1000)
         cut = f'atrim={la}:{lb},' if lb else f'atrim={la},'
@@ -255,15 +265,15 @@ def audio(tmp, r, total, music=True):
     labels = [f'[e{k}]' for k in range(len(ev) + len(sync))]; n = len(ev) + len(sync)
     if r.get('ambience'):
         ins += ['-i', os.path.join(vd, r['ambience'] + '.mp3')]
-        parts.append(f'[{n}:a]aresample=44100,volume=0.32,atrim=0:{scenes_end},afade=t=out:st={scenes_end - 0.6}:d=0.6[amb]')
+        parts.append(f'[{n}:a]aresample=44100,volume={r.get('ambience_vol', 0.32)},atrim=0:{scenes_end},afade=t=out:st={scenes_end - 0.6}:d=0.6[amb]')
         labels.append('[amb]'); n += 1
     if music and r.get('music'):
         ins += ['-stream_loop', '-1', '-i', os.path.join(vd, r['music'] + '.mp3')]
-        parts.append(f'[{n}:a]aresample=44100,volume=0.16,atrim=0:{total},afade=t=out:st={total - 1.2}:d=1.2[mus]')
+        parts.append(f'[{n}:a]aresample=44100,volume={r.get('music_vol', 0.16)},atrim=0:{total},afade=t=out:st={total - 1.2}:d=1.2[mus]')
         labels.append('[mus]'); n += 1
     norm = f"loudnorm=I={r['lufs']}:TP=-1.5:LRA=11," if r.get('lufs') else ''  # spec'te lufs varsa hedef ses yüksekliği
     parts.append(''.join(labels) + f'amix=inputs={len(labels)}:normalize=0:duration=longest,atrim=0:{total},'
-                 f'{norm}alimiter=limit=0.95,aformat=channel_layouts=stereo,aresample=44100[a]')
+                 f'{norm}alimiter=limit=0.95,aformat=channel_layouts=stereo,aresample=44100,apad=whole_dur={total}[a]')
     out = os.path.join(tmp, 'mix.m4a')
     run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(parts), '-map', '[a]', '-c:a', 'aac', '-b:a', '192k', out])
     return out
