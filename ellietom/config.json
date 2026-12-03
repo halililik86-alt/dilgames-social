@@ -1,7 +1,7 @@
 {
   "_not": "Ellie & Tom (@ellieandtom.english / FB sayfası / @ellie.and.tom.english / @ellie.tom.english) yayın ayarları. DilGames hesabından bağımsızdır; anahtarlar ET_ önekli secret'larda. Üretim bilgisayardaki ellietom-autopilot klasöründe kalır; buraya yalnız yayına hazır bölüm gelir.",
   "enabled": true,
-  "publisher": "local",
+  "publisher": "github",
   "timezone": "Europe/Istanbul",
   "slots": {
     "A": {"time": "19:47", "folder_glob": "*-ep*", "format": "sitkom bölümü"},
