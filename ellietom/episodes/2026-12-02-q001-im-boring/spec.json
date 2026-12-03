@@ -1,0 +1,180 @@
+{
+  "episode_no": 1,
+  "quiz_no": 1,
+  "slot": "B",
+  "date": "2026-12-02",
+  "slug": "im-boring",
+  "title": "I'm boring or I'm bored?",
+  "format": "B quiz (15–20 sn)",
+  "duration_s": 19.6,
+  "dm": {
+    "keyword": "BORED",
+    "message": "Hi! 👋 Here's your free Ellie & Tom cheat sheet: BORED\n1) I'm bored ✅ = I feel bored (how YOU feel)\n2) I'm boring ❌ (unless you mean: I make other people bored 😅)\n3) The film is boring → so I'm bored.\n4) Same pattern: interested / interesting, tired / tiring, excited / exciting\n5) Quiz answer: \"I'm interested in music\" ✅ (not \"interesting in\")\nPractise everyday English with free games 🎮 https://dilgames.app/en/?ref=ellietom"
+  },
+  "absurd": {
+    "used": true,
+    "brief": "Tom proudly says 'I'm boring!' — taken literally, he is so boring that Ellie next to him on the sofa has been bored for a hundred years: dust, cobwebs, a cartoon spider on her head.",
+    "wrong_option": "I'm boring",
+    "right_option": "I'm bored",
+    "qa": "absurd_qa.json (tur 3 klip testi geçti; kare seçimi tur 2: cand_6)"
+  },
+  "lines": [
+    {
+      "id": "S01_E",
+      "speaker": "Ellie",
+      "emotion": "playful quiz host, to camera",
+      "text": "I'm boring... or I'm bored? Three, two, one!",
+      "t0": 1.6,
+      "t1": 6.24
+    },
+    {
+      "id": "S02_T",
+      "speaker": "Tom",
+      "emotion": "confident",
+      "text": "Easy! I'm boring!",
+      "wrong_words": [
+        "boring"
+      ],
+      "t0": 6.6,
+      "t1": 8.18
+    },
+    {
+      "id": "S03_E",
+      "speaker": "Ellie",
+      "emotion": "deadpan",
+      "text": "Yes, Tom. You are.",
+      "t0": 9.15,
+      "t1": 10.65
+    },
+    {
+      "id": "S04_E",
+      "speaker": "Ellie",
+      "emotion": "friendly teacher",
+      "text": "You feel bored. Boring makes other people bored.",
+      "t0": 10.95,
+      "t1": 13.97
+    },
+    {
+      "id": "S05_E",
+      "speaker": "Ellie",
+      "emotion": "curious, to camera",
+      "text": "Quick test! \"I'm interesting in music.\" Right or wrong? Comment BORED!",
+      "wrong_words": [
+        "interesting"
+      ],
+      "t0": 14.25,
+      "t1": 19.09
+    }
+  ],
+  "hook": "0–1,6 sn absürt kare (Tom keyifle anlatıyor, yanındaki Ellie sıkılmaktan toz ve örümcek ağı tutmuş, başında çizgi film örümceği) + üstte 'I'm BORING or I'm BORED?'; 1,6 sn'de Ellie kameraya soruyor, 3-2-1 geri sayım; Tom'un yanlış tahmini 7,7 sn; absürt kare 8,3–9,0 sn'de ❌ ile geri döner; ✅ 10,9 sn",
+  "wrong_words": [
+    "boring"
+  ],
+  "rule": "-ed = nasıl hissettiğin (I'm bored); -ing = başkalarına o hissi veren şey/kişi (The film is boring). \"I'm boring\" = ben sıkıcı biriyim.",
+  "trap": "\"I'm interesting in music.\" right or wrong? (yanlış: I'm interested in music — Oxford Learner's 'interested in something')",
+  "sources": [
+    "https://www.oxfordlearnersdictionaries.com/definition/english/bored",
+    "https://www.oxfordlearnersdictionaries.com/definition/english/boring",
+    "https://www.merriam-webster.com/dictionary/bored",
+    "https://www.oxfordlearnersdictionaries.com/definition/english/interested",
+    "https://learnersdictionary.com/definition/interested"
+  ],
+  "experiment": {
+    "variable": "B hattının ilk videosu: format (kısa quiz + 0 sn görsel şok) — taban",
+    "A": "yok (B hattında önceki video yok)",
+    "B": "q001: 0–1,6 sn absürt kare + 'I'm BORING or I'm BORED?' yazısı, 19,6 sn, ✅ 10,9 sn",
+    "metric": "IG avg_watch_pct ve shares/reach (L20 ölçütü); taban değer olarak kaydedilir, A hattıyla doğrudan kıyaslanmaz",
+    "confounders": "yayın saati 04:01 (A 21:47), süre 19,6 sn (A 26 sn)"
+  },
+  "kaizen": {
+    "previous_episode": null,
+    "previous_score": null,
+    "applied_lessons": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L7",
+      "L8",
+      "L9",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20"
+    ],
+    "improvement_note": "B hattının ilk videosu (karşılaştırma yok). A hattı derslerinin hepsi uygulandı: ilk kare görsel şok + soru (L5, L20), Ellie/Tom master referansla ve on-model (L3, L11), yalnız yanlış kelime kırmızı/çizili (L14), ✅ 10,9 sn ve kural kartı 11,4 sn (B formatı 6–12 sn), tek statik çekim ≤ 3,3 sn (L17; uzun repliklerde kadraj değişimi), ışık sabitleme (L4, C1/C2/C5 %9–10 → %3), kuyruk 0,5 sn ve son kart sönmüyor (L13), kartlar ağzı örtmüyor (L12), YouTube önceden zamanlanır (L18), kapak üst panel + tek kare (L19 ruhuna uygun quiz varyantı).",
+    "preview_score": 45,
+    "preview_rounds": [
+      {
+        "round": 1,
+        "score": 45,
+        "decision": "yayınla-düzeltmeyle",
+        "fixes_applied": [
+          "kapak satır aralığı +45 px",
+          "0–1,55 sn 'How do YOU feel?' + ❌ kartında '= others get bored'",
+          "kanca yazısı t=0'da tam opak",
+          "TikTok metni ve YouTube başlığı anlam odaklı",
+          "10,83 sn klibi 1,047x uzatıldı (donuk son kaldırıldı)"
+        ]
+      }
+    ]
+  },
+  "captions": {
+    "instagram": "I'm boring or I'm bored? 🥱\nTom answers with total confidence… and Ellie has been sitting there for 100 years 🕸️😂\n\n📌 Save this cheat sheet:\n• I'm bored ✅ = how YOU feel\n• I'm boring ❌ = you make OTHER people bored 😅\n• The film is boring → so I'm bored ✅\n• Same trick: interested / interesting · tired / tiring · excited / exciting\n• 🤔 \"I'm interesting in music.\" right or wrong? Answer in the comments 👇\n\n💬 Comment BORED and we'll DM you the free cheat sheet.\nSend this to a friend who always says \"I'm so boring\" 😅\n\n#learnenglish #englishgrammar #speakenglish #englishtips #esl",
+    "tiktok": "i'm boring vs i'm bored — which one means you feel bored? 🥱 Tom guesses… Ellie collects cobwebs 🕸️\nbored = how you feel · boring = makes others bored\n\"I'm interesting in music\" right or wrong? 👇 #learnenglish #englishtips #esl #englishquiz #speakenglish",
+    "youtube": {
+      "title": "Feeling bored? Don't say \"I'm boring\" ❌ #shorts",
+      "description": "I'm boring or I'm bored? 🥱 If you FEEL it, say \"I'm bored\". \"I'm boring\" means you make other people bored!\n\nIn this Ellie & Tom quiz, Tom says \"I'm boring!\" — and Ellie takes it literally 🕸️\n\n✅ The rule\n• -ed adjectives = how you feel: bored, interested, tired, excited\n• -ing adjectives = the thing (or person) that makes you feel it: boring, interesting, tiring, exciting\n\n✅ Examples\n• This film is boring. I'm bored.\n• I'm interested in music. Music is interesting.\n• The trip was tiring, so we were tired.\n\n📝 Free cheat sheet: BORED\n1) I'm bored ✅ = how you feel\n2) I'm boring = you make other people bored\n3) interested / interesting · tired / tiring · excited / exciting\n\n🤔 Quick test: \"I'm interesting in music.\" — right or wrong? Tell us in the comments!\n\n🎮 Practise everyday English with free games: https://dilgames.app/en/?ref=ellietom\n\nEllie & Tom · Everyday English Mistakes — short sitcom episodes and quick quizzes every day.\nCharacters and voices are AI-generated.\n\n#shorts #learnenglish #englishquiz",
+      "tags": [
+        "i'm boring",
+        "i'm bored",
+        "boring or bored",
+        "bored vs boring",
+        "ed and ing adjectives",
+        "english quiz",
+        "english mistakes",
+        "learn english",
+        "english grammar",
+        "ellie and tom"
+      ]
+    }
+  },
+  "ig_thumb_offset_ms": 300,
+  "files": {
+    "video": "final.mp4",
+    "cover": "cover.jpg",
+    "dialogue": "dialogue.wav",
+    "stems": {
+      "dia": "st_dia.wav",
+      "bg": "st_bg.wav"
+    }
+  },
+  "playlist": "Ellie & Tom · Everyday English Mistakes",
+  "voices": {
+    "Tom": "Killian",
+    "Ellie": "Beth"
+  },
+  "tts": {
+    "engine": "ElevenLabs web, Eleven v4, multi-speaker tek parça",
+    "note": "Downloads klasörüne erişim olmadığından ses tarayıcıda yakalandı (Opus 32 kbps, 48 kHz) ve buluta alındı."
+  },
+  "renderforest_credits_spent": 0,
+  "status": "approved",
+  "clips": {
+    "C0_gag": "rf 6456199 (cand_6 başlangıç karesi)",
+    "C1": "rf 6456840",
+    "C2": "rf 6456320",
+    "C3": "rf 6456474",
+    "C4": "rf 6456730",
+    "C5": "rf 6456987"
+  },
+  "cover_note": "Quiz kapağı: cover_quiz.py (make_cover_v2 düzeni: rozet + iki satır 'I'm BORING / or I'm BORED?' 3:4 alanında, altında absürt kare; cevap kapakta verilmez)"
+}
