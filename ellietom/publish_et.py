@@ -262,7 +262,15 @@ def check():
         out["tiktok"] = js.get("data", {}).get("creator_username") or "hata: " + scrub(js)[:200]
     except Exception as e:
         out["tiktok"] = "hata: " + scrub(str(e))[:200]
-    for v in out.values():
+    # Biçim tanısı (değer yazdırılmaz): uzunluk, ön ek, boşluk/tırnak, sha256 parmak izinin ilk 8 hanesi
+    import hashlib
+    t = os.environ.get("ET_IG_ACCESS_TOKEN", "")
+    out["_ig_token_bicim"] = {"uzunluk": len(t), "EAA_ile_baslar": t.startswith("EAA"),
+                              "bosluk_var": any(c.isspace() for c in t), "tirnak_var": any(c in "\"'" for c in t),
+                              "iz": hashlib.sha256(t.encode()).hexdigest()[:8]}
+    for k, v in out.items():
+        if k.startswith("_"):
+            continue
         if not v or str(v).startswith("hata"):
             ok = False
     print(scrub(json.dumps(out, ensure_ascii=False, indent=1)))
