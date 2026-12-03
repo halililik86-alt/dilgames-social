@@ -5,7 +5,7 @@
   "pillar": "mizah",
   "series": "ELLIE & TOM",
   "episode": 13,
-  "status": "approved",
+  "status": "published",
   "autopilot": {
     "date": "2026-12-03",
     "topic": "yemek/sipariş",
@@ -245,5 +245,16 @@
     "t2": "volume=volume='if(lt(t,1.05),2.6,1.7)':eval=frame"
   },
   "ambience_vol": 0.7,
-  "music_vol": 0.22
+  "music_vol": 0.22,
+  "media_id": "18448236256177195",
+  "permalink": "https://www.instagram.com/reel/DgfgvGBhtSQ/",
+  "published_at": "2026-12-03T16:02:20+0000",
+  "story_id": "17967416829245884",
+  "youtube": {
+    "video_id": "f_LXCOphSgc",
+    "url": "https://youtube.com/shorts/f_LXCOphSgc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-03T16:03:09+00:00",
+    "thumbnail": "custom"
+  }
 }
