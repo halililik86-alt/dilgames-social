@@ -1,0 +1,95 @@
+name: Ellie & Tom yayını
+
+# Ellie & Tom (@ellieandtom.english + FB sayfası + TikTok gelen kutusu; YouTube zamanlanmamışsa o da) — DilGames hesabından bağımsız.
+# A hattı 19:47 TR (16:47 UTC), B hattı 02:47 TR (23:47 UTC, bir önceki UTC günü).
+# Zamanlayıcı gecikebildiği için her hat için iki erken çalışma var; iş yayın saatine kadar kendisi bekler.
+# Asıl tetik, Claude'un "Ellie & Tom yayın tetikleyici" görevidir (workflow_dispatch); bunlar yedek.
+# Yayına giren yalnızca main'deki ellietom/episodes/<tarih>-* bölümüdür (status approved + gate.json pass).
+on:
+  schedule:
+    - cron: '17 16 * * *'
+    - cron: '37 16 * * *'
+    - cron: '17 23 * * *'
+    - cron: '37 23 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'due = saati gelen bölüm; episode = belirli bölüm, beklemeden; check = anahtar testi (salt okuma)'
+        type: choice
+        options: [due, episode, check]
+        default: due
+      episode:
+        description: 'Bölüm klasörü (mode=episode için), ör. 2026-12-03-ep004-...'
+        type: string
+        default: ''
+      dry_run:
+        description: 'Yalnızca dene (yayınlama)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ellietom-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      ET_IG_ACCESS_TOKEN: ${{ secrets.ET_IG_ACCESS_TOKEN }}
+      ET_IG_USER_ID: ${{ secrets.ET_IG_USER_ID }}
+      ET_FB_PAGE_ID: ${{ secrets.ET_FB_PAGE_ID }}
+      ET_YT_CLIENT_ID: ${{ secrets.ET_YT_CLIENT_ID }}
+      ET_YT_CLIENT_SECRET: ${{ secrets.ET_YT_CLIENT_SECRET }}
+      ET_YT_REFRESH_TOKEN: ${{ secrets.ET_YT_REFRESH_TOKEN }}
+      ET_TIKTOK_CLIENT_KEY: ${{ secrets.ET_TIKTOK_CLIENT_KEY }}
+      ET_TIKTOK_CLIENT_SECRET: ${{ secrets.ET_TIKTOK_CLIENT_SECRET }}
+      ET_TIKTOK_REFRESH_TOKEN: ${{ secrets.ET_TIKTOK_REFRESH_TOKEN }}
+    steps:
+      # Depo büyük; yalnız ellietom/ klasörü alınır.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: ellietom
+      - name: Anahtar testi
+        if: ${{ inputs.mode == 'check' }}
+        run: python3 ellietom/publish_et.py --check
+      - name: Yayınla
+        id: pub
+        if: ${{ inputs.mode != 'check' }}
+        env:
+          MODE: ${{ inputs.mode }}
+          EPISODE: ${{ inputs.episode }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          set +e
+          ARGS=()
+          if [ "$MODE" = "episode" ]; then ARGS+=(--episode "$EPISODE" --now); fi
+          if [ "$DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          python3 ellietom/due.py "${ARGS[@]}"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+      - name: Durumu kaydet
+        if: ${{ inputs.mode != 'check' && !cancelled() }}
+        run: |
+          git config user.name "ellietom-bot"; git config user.email "ellietom-bot@users.noreply.github.com"
+          git add ellietom/episodes/*/publish.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Ellie & Tom yayınlandı: $(date -u +%F\ %H:%M)"
+          # Yayın geri alınamaz; durum mutlaka main'e yazılmalı ki sonraki çalışma aynı bölümü tekrar yayınlamasın.
+          for i in 1 2 3 4 5; do
+            git push origin HEAD:main && exit 0
+            git fetch --depth=20 origin main && git rebase origin/main || exit 1
+            sleep 5
+          done
+          exit 1
+      - name: Sonuç
+        if: ${{ inputs.mode != 'check' }}
+        run: |
+          rc="${{ steps.pub.outputs.rc }}"
+          if [ "$rc" = "1" ]; then echo "::error::En az bir platformda yayın hatası (özet bölümüne bak)"; exit 1; fi
+          if [ "$rc" = "2" ]; then echo "::warning::Bölüm yayına hazır değil (özet bölümüne bak)"; fi
+          exit 0

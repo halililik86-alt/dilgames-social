@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 .env
 assets/ai/*.mp4
+ellietom/episodes/*/final.mp4
+ellietom/episodes/*/*.wav
