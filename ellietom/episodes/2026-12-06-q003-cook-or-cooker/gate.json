@@ -1,0 +1,123 @@
+{
+ "pass": true,
+ "checks": {
+  "format_1080x1920": {
+   "pass": true,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 21.6,
+   "audio": true
+  },
+  "length": {
+   "pass": true,
+   "dur": 21.6,
+   "limits": [
+    18,
+    55
+   ]
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.1,
+   "true_peak": -2.1
+  },
+  "no_long_gaps": {
+   "pass": true,
+   "max_gap": 0.918917
+  },
+  "line_snr": {
+   "pass": true,
+   "worst_three": [
+    [
+     23.9,
+     "S04_E"
+    ],
+    [
+     24.5,
+     "S01b_E"
+    ],
+    [
+     25.9,
+     "S05_E"
+    ]
+   ]
+  },
+  "transcript_match": {
+   "pass": true,
+   "ratio": 1.0,
+   "heard": " Tom made dinner! Is he a good cook or a good cooker? Three, two, one!  Easy! I'm a great cooker.  Lovely. Can I bake a cake in you?  A cook is a person. A cooker is the oven. Your turn.  Who's the best cook in your home? You or your mum?"
+  },
+  "cover": {
+   "pass": true,
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  "dm_cta": {
+   "pass": true,
+   "keyword": "COOK"
+  },
+  "captions": {
+   "pass": true,
+   "ig_hashtags": 5,
+   "yt_title_len": 58
+  },
+  "absurd_qa": {
+   "pass": true,
+   "decision": "geçti",
+   "round": 1
+  },
+  "kaizen_delta": {
+   "pass": true,
+   "applied": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L7",
+    "L8",
+    "L9",
+    "L10",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "L17",
+    "L18",
+    "L19",
+    "L20",
+    "L21",
+    "L22",
+    "L24",
+    "L26",
+    "L27",
+    "L28",
+    "L29",
+    "L30",
+    "L33",
+    "L34",
+    "L35"
+   ]
+  },
+  "loop_ssim": {
+   "pass": true,
+   "ssim_first_last": 0.968
+  },
+  "stem_clipping": {
+   "pass": true,
+   "clipped_samples": {
+    "st_dia": 0,
+    "st_bg": 0,
+    "mix": 0
+   }
+  },
+  "card_face_overlap_max": {
+   "pass": true,
+   "value": 0,
+   "note": "bağımsız ön izleme L12: hiçbir kart yüz/ağız örtmüyor; kopya kâğıdı y 1070–1510, Ellie çenesi ≤ ~1040"
+  }
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "episode_no": 3,
+ "quiz_no": 3,
+ "slot": "B",
+ "date": "2026-12-06",
+ "slug": "cook-or-cooker",
+ "title": "Cook or cooker?",
+ "format": "B quiz (15–22 sn)",
+ "duration_s": 21.57,
+ "dm": {
+  "keyword": "COOK",
+  "message": "Hi! 👋 Here's your free Ellie & Tom cheat sheet: COOK 🍳\n1) I'm a good cook ✅ = a person who cooks\n2) I'm a good cooker ❌ (a cooker = the oven!)\n3) My mum is a great cook ✅ · a gas cooker ✅\n4) cook (verb): I cook dinner every night ✅\n5) Also: a baker (person) · a mixer, a toaster (machines)\nPractise everyday English with free games 🎮 https://dilgames.app/en/?ref=ellietom"
+ },
+ "absurd": {
+  "used": true,
+  "brief": "Tom says 'I'm a great cooker!' — taken literally, Tom's body has turned into a white retro kitchen cooker (oven door with a roast chicken on his belly, steaming pot on top) while Ellie stares in shock, hands on her cheeks.",
+  "wrong_option": "a good cooker",
+  "right_option": "a good cook",
+  "qa": "absurd_qa.json (tur 1 kare: cand_3 geçti; tur 1 klip: geçti, yalnız 0,0–1,75 sn kullanılabilir; kullanılan 0,0–1,50 + geri çağırma 0,25–0,88)"
+ },
+ "hook_frame": {
+  "t0": 0.0,
+  "t1": 1.5,
+  "both_characters": true,
+  "face_width_pct": [
+   28,
+   28
+  ],
+  "gag": "Tom'un gövdesi fırına dönüşmüş, Ellie şokta",
+  "needs_knowledge": false
+ },
+ "lines": [
+  {
+   "id": "S01a_E",
+   "speaker": "Ellie",
+   "emotion": "playful quiz host, to camera",
+   "text": "Tom made dinner! Is he a good cook... or a good cooker?",
+   "t0": 1.5,
+   "t1": 6.01
+  },
+  {
+   "id": "S01b_E",
+   "speaker": "Ellie",
+   "emotion": "excited countdown",
+   "text": "Three, two, one!",
+   "t0": 6.28,
+   "t1": 8.05
+  },
+  {
+   "id": "S02_T",
+   "speaker": "Tom",
+   "emotion": "confident",
+   "text": "Easy! I'm a great cooker!",
+   "t0": 8.46,
+   "t1": 10.69,
+   "wrong_words": [
+    "cooker"
+   ]
+  },
+  {
+   "id": "S03_E",
+   "speaker": "Ellie",
+   "emotion": "deadpan",
+   "text": "Lovely. Can I bake a cake in you?",
+   "t0": 11.44,
+   "t1": 14.07
+  },
+  {
+   "id": "S04_E",
+   "speaker": "Ellie",
+   "emotion": "warm teacher",
+   "text": "A cook is a person. A cooker is the oven!",
+   "t0": 14.36,
+   "t1": 17.35
+  },
+  {
+   "id": "S05_E",
+   "speaker": "Ellie",
+   "emotion": "curious, to camera",
+   "text": "Your turn! Who's the best cook in your home? You, or your mum?",
+   "t0": 17.6,
+   "t1": 21.27
+  }
+ ],
+ "hook": "0–1,5 sn absürt iki kişilik kare (Tom'un gövdesi beyaz retro fırın, karnında kızarmış tavuk; Ellie elleri yanaklarında şokta) + üstte 'a good COOK or a good COOKER?' t=0'da tam opak; 1,5 sn'de Ellie kameraya sorar, 3-2-1; Tom'un yanlış cevabı 8,46 sn; absürt kare 10,75–11,38 sn'de ❌ 'COOKER = an oven!' ile döner; ✅ 'a great COOK' 11,38 sn; kopya kâğıdı 13,6–17,6 sn; kişisel kapanış sorusu 17,6 sn'den sona.",
+ "wrong_words": [
+  "cooker"
+ ],
+ "rule": "cook = yemek yapan kişi, aşçı (a good cook); cooker (BrE) = fırın + ocak gözlerinden oluşan mutfak aleti (Oxford Learner's). 'I'm a good cooker' = 'İyi bir ocak/fırınım'.",
+ "trap": "\"Who's the best cook in your home? 1) ME 2) MY MUM\" — kişisel durum sorusu (L34), izleyici cevabında 'cook' kelimesini doğru kullanır.",
+ "sources": [
+  "https://www.oxfordlearnersdictionaries.com/definition/english/cooker",
+  "https://www.oxfordlearnersdictionaries.com/definition/english/cook_2",
+  "https://www.merriam-webster.com/dictionary/cooker"
+ ],
+ "experiment": {
+  "variable": "L30 — yazısız okunan, iki yüzü büyük (≥%25) absürt iki kişilik ilk kare (needs_knowledge: false)",
+  "A": "q002 lose-the-bus (02:47; 7,6 sa yaşta 218 erişim, ort. izlenme 7,50 sn; gag bilgi gerektiriyor, yüzler küçük)",
+  "B": "q003 cook-or-cooker: Tom'un gövdesi fırına dönüşmüş + şoktaki Ellie, iki yüz ~%28, kapak = aynı kare",
+  "metric": "IG erişim + ig_reels_avg_watch_time @~7,8 sa (06.12 07:24 UTC ölçümü); B lehine eşik: erişim ≥ 262 VE ort. izlenme ≥ 9,0 sn",
+  "guards": "süre 19–22 sn; yayın 02:47 ±15 dk; erişim ≥ 120 değilse geçersiz; ≥ 1 beğeni",
+  "confounders": "yeni konu (cook/cooker); L34 kişisel kapanış sorusu; L26 kopya kâğıdı kartı (B'de ilk kez); L15 tek mekân (mutfak)"
+ },
+ "captions": {
+  "instagram": "Cook or cooker? 🍳 Which one is YOU?\nTom says \"I'm a great cooker!\"… and turns into an oven 😂\n\n📌 Save this cheat sheet:\n• I'm a good cook ✅ = a person who cooks\n• I'm a good cooker ❌ = I'm a machine with an oven (!)\n• My mum is a great cook ✅\n• a gas cooker · an electric cooker = the machine\n• cook (verb): I cook dinner every night ✅\n\nWho's the best cook in your home: 1) you or 2) your mum? 👇\n💬 Comment COOK and we'll DM you the free cheat sheet.\nSend this to a friend who's a \"great cooker\" 😅\n\n#learnenglish #englishvocabulary #speakenglish #englishtips #esl",
+  "tiktok": "cook vs cooker — which one is right? 🍳 Tom says he's a great cooker… and becomes an oven 😂\ncook = a person · cooker = the machine (oven + hob)\nbest cook in your home: 1) you 2) your mum? 👇 #learnenglish #englishtips #esl #englishquiz #speakenglish",
+  "youtube": {
+   "title": "Good cook or good cooker? ❌ A cooker is a machine! #shorts",
+   "description": "Cook or cooker? 🍳 If you mean a person, say \"I'm a good cook\". A cooker is a machine — the oven and hob you cook on!\n\nIn this Ellie & Tom quiz, Tom proudly says \"I'm a great cooker!\" — and turns into an oven 😂\n\n✅ The rule\n• cook (noun) = a person who cooks: My dad is a great cook.\n• cooker (British English) = the machine with an oven and hobs: a gas cooker.\n• cook (verb): I cook dinner every night.\n\n✅ Examples\n• She's an amazing cook!\n• Don't touch the cooker — it's hot.\n• Who cooks in your house?\n\n📝 Free cheat sheet: COOK\n1) I'm a good cook ✅\n2) I'm a good cooker ❌ (= I'm an oven)\n3) a gas cooker = the machine\n\n🤔 Your turn: who's the best cook in your home — you or your mum? Tell us in the comments!\n\n🎮 Practise everyday English with free games: https://dilgames.app/en/?ref=ellietom\n\nEllie & Tom · Everyday English Mistakes — short sitcom episodes and quick quizzes every day.\nCharacters and voices are AI-generated.\n\n#shorts #learnenglish #englishquiz",
+   "tags": [
+    "cook or cooker",
+    "cook vs cooker",
+    "good cook",
+    "I'm a good cooker",
+    "cooker meaning",
+    "english quiz",
+    "english mistakes",
+    "learn english",
+    "english vocabulary",
+    "ellie and tom"
+   ]
+  }
+ },
+ "ig_thumb_offset_ms": 300,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "playlist": "Ellie & Tom · Everyday English Mistakes",
+ "voices": {
+  "Tom": "Killian",
+  "Ellie": "Beth"
+ },
+ "tts": {
+  "engine": "ElevenLabs web, Eleven v4, multi-speaker tek parça (3 blok), 2 üretimden gen1 seçildi",
+  "note": "Tam kalite MP3 tarayıcıdan data URI olarak alındı; satır sesleri Renderforest'e 8 kHz/8 kbps enjekte edildi (dudak senkronu)."
+ },
+ "renderforest_credits_spent": 0,
+ "status": "approved",
+ "timeline": {
+  "TS": {
+   "S01a_E": [
+    1.5,
+    6.01
+   ],
+   "S01b_E": [
+    6.28,
+    8.41
+   ],
+   "S02_T": [
+    8.46,
+    10.69
+   ],
+   "S03_E": [
+    11.44,
+    14.07
+   ],
+   "S04_E": [
+    14.36,
+    17.35
+   ],
+   "S05_E": [
+    17.6,
+    21.27
+   ]
+  },
+  "DUR": 21.57,
+  "CB": [
+   10.75,
+   11.38
+  ],
+  "SHEET": [
+   14.22,
+   18.3
+  ]
+ },
+ "kaizen": {
+  "benchmark_episode": "2026-11-30-ep001-open-the-light",
+  "benchmark_score": 3.8,
+  "benchmark_preview_total": 44,
+  "how_we_beat_it": "Şampiyon EP1'in kazandıran unsuru (iki sütunlu, nesne listeli kopya kâğıdı → %1,09 kaydetme) B'ye taşındı: ✅'den hemen sonra 14,2–18,3 sn (4,1 sn) 'COOK = a person / COOKER = the oven' + 6 örnek + 📌 SAVE THIS. q001'in iskeleti korundu: yazısız okunan iki kişilik absürt ilk kare (Tom'un gövdesi fırın, Ellie şokta; iki yüz ~%28), 3-2-1, yanlış tahmin → absürt kare geri çağırma, ✅ 11,4 sn, ~21,6 sn. q002'nin ilk gerçek yorumunu getiren kişisel kapanış sorusu tek talimatla: 'Best cook in your home? 1) ME 2) MY MUM 👇' (Ellie sesli sorar, ≥3 sn). Tek mekân (mutfak), deadpan repliği ayrı yakın plan, döngü ilk kareye (hook kartıyla).",
+  "previous_episode": "2026-12-05-ep004-win-money",
+  "previous_score": 53,
+  "applied_lessons": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L24",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L33",
+   "L34",
+   "L35"
+  ],
+  "improvement_note": "Şampiyon EP1 (ön izleme 44) → q003 ön izleme 46 (+2). EP1'e göre: sessiz anlaşılırlık +1, tempo +1, bitiş/CTA/döngü +1; İngilizce −1 (tanım basitleştirmesi, metinlerde düzeltildi); diğerleri eşit. Sonraki için: deadpan repliğine karşı plan (Tom'un tepkisi), tek mutfak plakasından kareler (L15).",
+  "preview_score": 46,
+  "preview_rounds": [
+   {
+    "round": 1,
+    "score": 46,
+    "decision": "yayınla-düzeltmeyle",
+    "fixes_applied": [
+     "Kapak: rozet y 300–360, kart y 372–640 (3:4 kırpımında tam görünür)",
+     "Stem kırpması giderildi (st_dia/st_bg/mix alimiter, sert kırpılan örnek 0)",
+     "Kopya kâğıdı 'COOKER = a machine'; YT başlığı 'Good cook or good cooker? ❌ A cooker is a machine! #shorts', YT/TikTok/IG metinlerinde tanım 'machine (oven + hob)'",
+     "Kopya kâğıdı sırasında S04/S05 altyazıları gizlenmiyor, y 1560'ta tek satır"
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "C0_gag": "rf 6635066 (cand_3 başlangıç karesi; 0,0–1,50 + 0,25–0,88)",
+  "S01a": "rf 6635647",
+  "S01b": "rf 6635844",
+  "S02": "rf 6635983",
+  "S03": "rf 6636289",
+  "S04": "rf 6636498",
+  "S05": "rf 6636653"
+ },
+ "frames": {
+  "gag": "rf img 14721305 (cand_3)",
+  "E_med": "rf img 14721713",
+  "T_med": "rf img 14721911"
+ },
+ "cover_note": "cover_q3.py: rozet 'Ellie & Tom · QUIZ 3' + 'a good COOK / or a good COOKER?' 3:4 alanında (y 212–610), altında absürt kare (iki yüz 3:4 içinde); cevap kapakta yok."
+}
