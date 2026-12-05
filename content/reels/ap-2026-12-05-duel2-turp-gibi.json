@@ -4,7 +4,7 @@
   "format": "D1",
   "pillar": "deyim düellosu",
   "episode": 17,
-  "status": "approved",
+  "status": "published",
   "publish_at": "2026-12-05T18:47:00+03:00",
   "autopilot": {
     "date": "2026-12-05",
@@ -281,5 +281,16 @@
   "duration": 18.3,
   "cover": "media/covers/ap-2026-12-05-duel2-turp-gibi.jpg",
   "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-05-duel2-turp-gibi.mp4",
-  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-05-duel2-turp-gibi.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-05-duel2-turp-gibi.jpg",
+  "media_id": "18019026764970027",
+  "permalink": "https://www.instagram.com/reel/Dgko0edtcxK/",
+  "published_at": "2026-12-05T15:49:26+0000",
+  "story_id": "17887662363522841",
+  "youtube": {
+    "video_id": "vnLKw3r_mNA",
+    "url": "https://youtube.com/shorts/vnLKw3r_mNA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-05T15:50:07+00:00",
+    "thumbnail": "custom"
+  }
 }
