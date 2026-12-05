@@ -1,18 +1,101 @@
 {
- "model": ["eleven_v4", "eleven_v3"],
+ "model": [
+  "eleven_v4",
+  "eleven_v3"
+ ],
  "timestamps": true,
  "lines": [
-  {"id": "a1", "voice": "5RqXmIU9ikjifeWoXHMG", "text": "[proudly, beaming] Maşallah, oğlum turp gibi! [pause] My son is... like a radish!", "settings": {"stability": 0.4}},
-  {"id": "e1", "voice": "pFZP5JQG7iQjIQuC4Bku", "text": "[British accent] [puzzled] A radish? [pause] [warmly] Oh! You mean he's fit as a fiddle!", "settings": {"stability": 0.45}},
-  {"id": "a2", "voice": "5RqXmIU9ikjifeWoXHMG", "text": "[confused] Fiddle? Keman mı? [pause] [stubborn] No, no... radish!", "settings": {"stability": 0.4}},
-  {"id": "p1", "voice": "Xb7hH8MSUJpSbSDYk0k2", "text": "Fit as a fiddle.", "settings": {"stability": 0.6}},
-  {"id": "n1", "voice": "5RqXmIU9ikjifeWoXHMG", "language": "tr", "text": "[playfully] Bilmeyen arkadaşına gönder!", "settings": {"stability": 0.5}}
+  {
+   "id": "k1",
+   "voice": "sqN4QwtcnanCCWx6TTYj",
+   "text": "[proudly, flexing] Turp gibiyim! [pause] I mean... I am like a radish!",
+   "settings": {
+    "stability": 0.4
+   }
+  },
+  {
+   "id": "k2",
+   "voice": "sqN4QwtcnanCCWx6TTYj",
+   "text": "[confused] Fiddle? Keman mı? [pause] [stubborn] No, no... radish!",
+   "settings": {
+    "stability": 0.4
+   }
+  },
+  {
+   "id": "e2",
+   "voice": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "[British accent] [puzzled] A radish? [pause] [warmly] Oh! You mean you're fit as a fiddle!",
+   "settings": {
+    "stability": 0.45
+   }
+  },
+  {
+   "id": "a1",
+   "voice": "5RqXmIU9ikjifeWoXHMG",
+   "text": "[proudly, beaming] Maşallah, oğlum turp gibi! [pause] My son is... like a radish!",
+   "settings": {
+    "stability": 0.4
+   }
+  },
+  {
+   "id": "e1",
+   "voice": "pFZP5JQG7iQjIQuC4Bku",
+   "text": "[British accent] [puzzled] A radish? [pause] [warmly] Oh! You mean he's fit as a fiddle!",
+   "settings": {
+    "stability": 0.45
+   }
+  },
+  {
+   "id": "a2",
+   "voice": "5RqXmIU9ikjifeWoXHMG",
+   "text": "[confused] Fiddle? Keman mı? [pause] [stubborn] No, no... radish!",
+   "settings": {
+    "stability": 0.4
+   }
+  },
+  {
+   "id": "p1",
+   "voice": "Xb7hH8MSUJpSbSDYk0k2",
+   "text": "Fit as a fiddle.",
+   "settings": {
+    "stability": 0.6
+   }
+  },
+  {
+   "id": "n1",
+   "voice": "5RqXmIU9ikjifeWoXHMG",
+   "language": "tr",
+   "text": "[playfully] Bilmeyen arkadaşına gönder!",
+   "settings": {
+    "stability": 0.5
+   }
+  }
  ],
  "sfx": [
-  {"id": "whoosh", "text": "soft quick whoosh transition", "seconds": 0.6},
-  {"id": "pop", "text": "cartoon pop, bright and short", "seconds": 0.5},
-  {"id": "sting", "text": "short comedic cartoon confused sting, violin pluck", "seconds": 1.0},
-  {"id": "ding", "text": "bright short bell ding", "seconds": 0.8},
-  {"id": "music", "text": "light playful pizzicato strings comedy background music, warm kitchen mood, cheerful, no vocals, loopable", "seconds": 20}
+  {
+   "id": "whoosh",
+   "text": "soft quick whoosh transition",
+   "seconds": 0.6
+  },
+  {
+   "id": "pop",
+   "text": "cartoon pop, bright and short",
+   "seconds": 0.5
+  },
+  {
+   "id": "sting",
+   "text": "short comedic cartoon confused sting, violin pluck",
+   "seconds": 1.0
+  },
+  {
+   "id": "ding",
+   "text": "bright short bell ding",
+   "seconds": 0.8
+  },
+  {
+   "id": "music",
+   "text": "light playful pizzicato strings comedy background music, warm kitchen mood, cheerful, no vocals, loopable",
+   "seconds": 20
+  }
  ]
 }
