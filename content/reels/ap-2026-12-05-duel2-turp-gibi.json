@@ -1,0 +1,285 @@
+{
+  "id": "ap-2026-12-05-duel2-turp-gibi",
+  "type": "duel2",
+  "format": "D1",
+  "pillar": "deyim düellosu",
+  "episode": 17,
+  "status": "approved",
+  "publish_at": "2026-12-05T18:47:00+03:00",
+  "autopilot": {
+    "date": "2026-12-05",
+    "topic": "turp gibi / fit as a fiddle (12-03 kartının vaadi; yemek: turp)",
+    "skills": [
+      "anthropic-skills:dilgames-otopilot-uretici",
+      "social-media-skills:short-form-video-script",
+      "social-media-skills:hook-writer",
+      "social-media-skills:instagram-seo",
+      "social-media-skills:instagram-reels-publishing",
+      "social-media-skills:ai-voiceover",
+      "social-media-skills:thumbnail-design",
+      "anthropic-skills:built-in-browser"
+    ],
+    "lessons_applied": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L6",
+      "L8",
+      "L9",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20",
+      "L21",
+      "L22",
+      "L24"
+    ],
+    "lipsync": "web",
+    "credits_used": 0,
+    "renderforest_images": [
+      14699545,
+      14699565,
+      14699580,
+      14699614,
+      14700494
+    ],
+    "cover_checked": true,
+    "critic_model": "fable",
+    "critic_verdict": "yayınla",
+    "critic_score": 4.0,
+    "critic_notes": "2. denetçi (yeni ajan, fable): K1–K5 geçti; kanca 4, anlaşılırlık 4, mizah 3, İngilizce 5, dudak 3, tutarlılık 4, ritim 4, ses 5, kapak 3, tempo 5, CTA 4 (ort. 4,0). 1. denetçi (fable) 'yayınla-düzeltmeyle' 3,91 dedi; istediği bitiş zemini değişikliği yeniden kurgu sayıldı → kart ve bitiş zemini yüzsüz turp yakın planı, 'yarın' satırı somut ('To go' deyince Tom gitti!), Ellie başlığı 'A radish?!' → 'Fit as a fiddle!' repliğe hizalandı; ses/zamanlama değişmedi, yeni denetçiye sunuldu. 2. denetçinin kapak notu sonrası sahne 80 px aşağı (alın açıldı).",
+    "renderforest_projects": [
+      2320749,
+      2320780,
+      2320811
+    ],
+    "renderforest_clips": [
+      6612826,
+      6612988,
+      6613072
+    ],
+    "gate": "geçti (21/21)"
+  },
+  "voice_dir": "tts/audio/ap-2026-12-05-duel2-turp-gibi",
+  "music": "tts/audio/ap-2026-12-05-duel2-turp-gibi/music.mp3",
+  "lufs": -15,
+  "beats": [
+    {
+      "clip": "media/ap/ap-2026-12-05-duel2-turp-gibi/k1.mp4",
+      "start": 0.0,
+      "dur": 1.4,
+      "zoom": 0.03,
+      "chip": "DEYİM DÜELLOSU #17",
+      "label": "TÜRKÇE",
+      "title": [
+        "TURP GİBİYİM!",
+        "İngilizcesi “radish” mi?"
+      ],
+      "on_screen": [
+        "Kerem"
+      ],
+      "say": [
+        [
+          "k1",
+          0.0
+        ]
+      ],
+      "sfx": [
+        [
+          "pop",
+          0.0
+        ]
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-05-duel2-turp-gibi/k1.mp4",
+      "start": 1.4,
+      "zoom": 0.12,
+      "chip": "DEYİM DÜELLOSU #17",
+      "label": "TÜRKÇE",
+      "title": [
+        "“Turp gibi” =",
+        "“like a radish”?"
+      ],
+      "sub": "Kerem kelimesi kelimesine çevirdi!",
+      "on_screen": [
+        "Kerem"
+      ],
+      "dur": 2.96
+    },
+    {
+      "clip": "media/ap/ap-2026-12-05-duel2-turp-gibi/e2.mp4",
+      "start": 0.0,
+      "zoom": 0.08,
+      "chip": "DEYİM DÜELLOSU #17",
+      "label": "İNGİLİZCE",
+      "label_color": [
+        76,
+        132,
+        232
+      ],
+      "title": [
+        "A radish?!"
+      ],
+      "sub": "Ellie anlamadı: turp mu?",
+      "on_screen": [
+        "Ellie"
+      ],
+      "say": [
+        [
+          "e2",
+          0.0
+        ]
+      ],
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "dur": 2.9
+    },
+    {
+      "clip": "media/ap/ap-2026-12-05-duel2-turp-gibi/e2.mp4",
+      "start": 2.9,
+      "zoom": 0.06,
+      "chip": "DEYİM DÜELLOSU #17",
+      "label": "İNGİLİZCE",
+      "label_color": [
+        76,
+        132,
+        232
+      ],
+      "title": [
+        "Fit as a fiddle!"
+      ],
+      "sub": "Kelimesi kelimesine: “Keman gibi formda”",
+      "on_screen": [
+        "Ellie"
+      ],
+      "dur": 1.94
+    },
+    {
+      "clip": "media/ap/ap-2026-12-05-duel2-turp-gibi/k2.mp4",
+      "start": 0.0,
+      "zoom": 0.1,
+      "chip": "DEYİM DÜELLOSU #17",
+      "title": [
+        "Keman mı?",
+        "Kerem turptan vazgeçmiyor!"
+      ],
+      "accent": [
+        120,
+        230,
+        190
+      ],
+      "on_screen": [
+        "Kerem"
+      ],
+      "say": [
+        [
+          "k2",
+          0.0
+        ]
+      ],
+      "tail": 0.65
+    },
+    {
+      "clip": "media/ap/ap-2026-12-05-duel2-turp-gibi/turp.mp4",
+      "start": 0.0,
+      "dur": 2.15,
+      "zoom": 0.1,
+      "blur": true,
+      "chip": "DEYİM DÜELLOSU #17",
+      "on_screen": [],
+      "card": {
+        "a": "Turp gibi",
+        "b": "Fit as a fiddle",
+        "meaning": "Sapasağlam, formu yerinde.",
+        "ex_en": "Grandpa is ninety and fit as a fiddle!",
+        "ex_tr": "Dedem doksan yaşında, turp gibi!"
+      },
+      "say": [
+        [
+          "p1",
+          0.1
+        ]
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          0.0
+        ],
+        [
+          "ding",
+          1.45
+        ]
+      ],
+      "card_push": 0.04
+    },
+    {
+      "clip": "media/ap/ap-2026-12-05-duel2-turp-gibi/turp.mp4",
+      "start": 2.15,
+      "zoom": 0.05,
+      "blur": false,
+      "chip": "TURP = KEMAN · YARIN ELLIE & TOM",
+      "on_screen": [],
+      "title": [
+        "Bilmeyen arkadaşına gönder!",
+        "Yarın 18:47: “To go” deyince Tom gitti!"
+      ],
+      "say": [
+        [
+          "n1",
+          0.05
+        ]
+      ],
+      "tail": 0.1
+    }
+  ],
+  "cover_hook": [
+    "TURP GİBİYİM!",
+    "İngilizcesi “radish” mi?"
+  ],
+  "seo_story": "Kerem “turp gibiyim” dedi ve İngilizceye harfiyen çevirdi: “I am like a radish!” 😅 İngilizler ise kemanı seçiyor 🎻",
+  "seo_question": "Sence hangisi daha komik: turp mu, keman mı? Yorumlara yaz 👇",
+  "cover_t": 0.4,
+  "cover_scale": 0.8,
+  "cover_shift": 340,
+  "cover_text_y": 455,
+  "caption": "“Turp gibi” İngilizcede nasıl denir? 🇬🇧\n\nKerem “turp gibiyim” dedi ve İngilizceye harfiyen çevirdi: “I am like a radish!” 😅 İngilizler ise kemanı seçiyor 🎻\n\n🇹🇷 Turp gibi\n🇬🇧 Fit as a fiddle\nAnlamı: Sapasağlam, formu yerinde.\n\n“Grandpa is ninety and fit as a fiddle!”\nDedem doksan yaşında, turp gibi!\n\nSence hangisi daha komik: turp mu, keman mı? Yorumlara yaz 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 18:47'de yeni bölüm: @dilgamesapp'i takip et",
+  "hashtags": [
+    "#ingilizce",
+    "#ingilizceöğren",
+    "#ingilizcedeyimler",
+    "#deyimler",
+    "#englishidioms"
+  ],
+  "yt_title": "Turp gibi İngilizcede nasıl denir? “Fit as a fiddle”",
+  "yt_description": "“Turp gibi” deyiminin İngilizcesi: “Fit as a fiddle”. Anlamı: sapasağlam, formu yerinde. Telaffuzu ve örnek cümlesi bu videoda.\n\nKerem “turp gibiyim” dedi ve İngilizceye harfiyen çevirdi: “I am like a radish!” 😅 İngilizler ise kemanı seçiyor 🎻\n\n🇹🇷 Turp gibi\n🇬🇧 Fit as a fiddle\nAnlamı: Sapasağlam, formu yerinde.\n\n“Grandpa is ninety and fit as a fiddle!”\nDedem doksan yaşında, turp gibi!\n\n🔔 Her gün 18:47'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcedeyimler #shorts",
+  "yt_tags": [
+    "ingilizce",
+    "ingilizce öğren",
+    "ingilizce shorts",
+    "kolay ingilizce",
+    "dilgames",
+    "ingilizce deyimler",
+    "türkçe deyimlerin ingilizcesi",
+    "turp gibi",
+    "fit as a fiddle",
+    "turp gibi ingilizcesi",
+    "deyim düellosu",
+    "english idioms"
+  ],
+  "video": "media/ap/ap-2026-12-05-duel2-turp-gibi.mp4",
+  "duration": 18.3,
+  "cover": "media/covers/ap-2026-12-05-duel2-turp-gibi.jpg",
+  "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-05-duel2-turp-gibi.mp4",
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-05-duel2-turp-gibi.jpg"
+}
