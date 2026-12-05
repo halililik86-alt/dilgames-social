@@ -1,0 +1,257 @@
+{
+ "episode_no": 4,
+ "slot": "A",
+ "date": "2026-12-05",
+ "slug": "win-money",
+ "title": "Win money? Earn money!",
+ "duration_s": 25.3,
+ "dm": {
+  "keyword": "MONEY",
+  "message": "Hi! 👋 Here's your free Ellie & Tom cheat sheet: MONEY\n1) EARN = money you get for work: earn money, earn a salary, earn a living ✅\n2) WIN = luck or a competition: win a game, win a prize, win the lottery, win a match ✅\n3) I earn money at my job ✅ (not: I win money at my job ❌)\n4) I won the lottery ✅ (not: I earned the lottery ❌)\n5) bonus: you can also earn respect ✅\nPractise everyday English with free games 🎮 https://dilgames.app/en/?ref=ellietom"
+ },
+ "absurd": {
+  "used": false,
+  "brief": "Tom says 'I win money at my job' and a casino jackpot of gold coins and confetti bursts out of his work laptop; Ellie stunned and deadpan. Two characters, big faces, readable without text.",
+  "wrong_option": "I win money at my job",
+  "right_option": "I earn money at my job",
+  "rounds": 3,
+  "result": "vazgeç: tur 1 (cand_1-3) ve tur 2 (cand_4-6) kare testinde 'yeniden üret'; tur 3'te cand_12 kare testini geçti, ancak cand_12'den üretilen klip testinde (absurd_qa_r3_clip.json) gag okunurluğu/harfiyen bağ/şaşırtma/Tom kimliği/hareket 3 → ABSURD_QA kuralı gereği absürt ilk kare kullanılmadı; normal kanca (Tom'un kendi planı + t=0 'WIN money or EARN money?' kartı)",
+  "files": [
+   "absurd_qa_r1.json",
+   "absurd_qa_r2.json",
+   "absurd_qa_r3.json",
+   "absurd_qa_r3_clip.json"
+  ]
+ },
+ "lines": [
+  {
+   "id": "S01_T",
+   "speaker": "Tom",
+   "emotion": "excited",
+   "text": "I win money at my job!",
+   "t0": 0.19,
+   "t1": 1.88,
+   "wrong_words": [
+    "win"
+   ],
+   "note": "ElevenLabs çekimindeki 'Ellie!' hitabı kurguda kesildi (ön izleme tur 1 düzeltmesi: kanca doğrudan hatayla başlar)"
+  },
+  {
+   "id": "S02_E",
+   "speaker": "Ellie",
+   "emotion": "deadpan, serious neutral face, no smile",
+   "text": "You win? Is your job a game show?",
+   "t0": 2.25,
+   "t1": 4.61
+  },
+  {
+   "id": "S03_T",
+   "speaker": "Tom",
+   "emotion": "confused",
+   "text": "No! It's my salary!",
+   "t0": 5.03,
+   "t1": 6.88
+  },
+  {
+   "id": "S04_E",
+   "speaker": "Ellie",
+   "emotion": "giggles, then explains",
+   "text": "Ah! You earn money. For work.",
+   "t0": 7.17,
+   "t1": 10.51
+  },
+  {
+   "id": "S05_E",
+   "speaker": "Ellie",
+   "emotion": "friendly teacher",
+   "text": "You win a prize. Or a game.",
+   "t0": 11.05,
+   "t1": 12.81
+  },
+  {
+   "id": "S06_T",
+   "speaker": "Tom",
+   "emotion": "confident",
+   "text": "Got it! I earn money!",
+   "t0": 13.21,
+   "t1": 14.92
+  },
+  {
+   "id": "S07_T",
+   "speaker": "Tom",
+   "emotion": "proud",
+   "text": "And last week, I earned the lottery!",
+   "t0": 15.29,
+   "t1": 17.35,
+   "wrong_words": [
+    "earned"
+   ]
+  },
+  {
+   "id": "S08_E",
+   "speaker": "Ellie",
+   "emotion": "deadpan, serious neutral face, no smile",
+   "text": "You won the lottery?",
+   "t0": 17.74,
+   "t1": 18.88
+  },
+  {
+   "id": "S09_T",
+   "speaker": "Tom",
+   "emotion": "sheepish",
+   "text": "Five pounds.",
+   "t0": 19.46,
+   "t1": 20.66
+  },
+  {
+   "id": "S10_E",
+   "speaker": "Ellie",
+   "emotion": "curious, talking to the camera",
+   "text": "Your turn! The last money you got. Did you win it, or earn it?",
+   "t0": 21.01,
+   "t1": 24.85
+  }
+ ],
+ "hook": "0,0 sn: tam opak 'WIN money or EARN money?' kartı (üst bant) + Tom yakın plan 'I win money at my job!' (hata 0,19 sn'de başlıyor, altyazıda WIN kırmızı/üstü çizili); 2,25 sn Ellie deadpan 'You win? Is your job a game show?'; 2,30 sn ❌ WIN / ✅ EARN money (for work) kartı; 3,85–5,45 'Wait… Tom makes it WORSE 👀'",
+ "hook_frame": {
+  "t0": 0.0,
+  "t1": 2.25,
+  "both_characters": false,
+  "face_width_pct": [
+   null
+  ],
+  "gag": null,
+  "needs_knowledge": false,
+  "note": "L30 absürt iki kişilik ilk kare 3 turda bağımsız testten geçmedi (klip aşaması) → vazgeçildi; ilk kare Tom'un tek kişilik konuşma planı"
+ },
+ "rule": "earn = çalışarak para kazanmak (earn money / a salary / a living); win = şans ya da yarışma ile kazanmak (win a prize / a game / the lottery / a match)",
+ "trap": "Kişisel kapanış sorusu (L27+L34): 'The last money you got: 1) WON it 2) EARNED it? 👇' — Ellie sesli sorar ('The last money you got. Did you win it, or earn it?')",
+ "sources": [
+  "https://dictionary.cambridge.org/dictionary/english/earn",
+  "https://dictionary.cambridge.org/dictionary/english/win",
+  "https://www.merriam-webster.com/dictionary/earn",
+  "https://www.learnersdictionary.com/definition/earn"
+ ],
+ "experiment": {
+  "variable": "kaydettiren kopya kâğıdı kartı (L26, tek değişken; planlanan L30 absürt ilk kare bağımsız testte 3. turda klip aşamasında 'vazgeç' aldığı için uygulanamadı)",
+  "A": "EP3 make-a-photo (aynı A slotu 19:47): kural kartı 8,0–13,7 sn, tek panel, 'SAVE' etiketi yok; saved/reach %0,49 (1 kaydetme / 206 erişim)",
+  "B": "EP4: 10,50–16,60 sn (6,1 sn) iki karşıt sütunlu kopya kâğıdı 'EARN 💼 money · a salary · a living · respect | WIN 🏆 a game · a prize · the lottery · a match', köşede '📌 SAVE THIS'",
+  "metric": "IG saved/reach ve kaydetme sayısı aynı yaşta (~14,6 sa, L28). B lehine eşik: ≥ 2 kaydetme VE saved/reach ≥ %1,1; ayrıca erişim ≥ 215 ve ort. izlenme ≥ 8,5 sn raporlanır (L30 için konulan eşik, bilgi amaçlı)",
+  "guards": "süre 23,5–29,5 sn (25,3); erişim ≥ 120 değilse geçersiz; yayın 19:47 ±15 dk",
+  "confounders": "yeni konu (#16 win/earn); L34 kişisel kapanış sorusu (yorumu hedefler); L15 tek mekân; L23 'Wait… Tom makes it WORSE 👀' kartı sabit tutuldu (2. tekrar); absürt ilk kare denendi ama kullanılmadı"
+ },
+ "kaizen": {
+  "benchmark_episode": "2026-11-30-ep001-open-the-light",
+  "benchmark_score": 3.8,
+  "benchmark_preview": 44,
+  "previous_episode": "2026-12-02-ep003-make-a-photo",
+  "previous_score": 51,
+  "applied_lessons": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L21",
+   "L22",
+   "L23",
+   "L24",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30 (denendi, bağımsız testte vazgeçildi)",
+   "L33",
+   "L34",
+   "L35"
+  ],
+  "how_we_beat_it": "Şampiyon EP1'in kazandıranı (kaydettiren iki sütunlu kopya kâğıdı) daha erken ve 'SAVE THIS' etiketiyle (10,5 sn, 6,1 sn); q002'nin ilk gerçek yorumu getiren kişisel kapanış sorusu tek talimatla ('Your last money: 1) WON it 2) EARNED it? 👇', Ellie sesli sorar, 3,8 sn tek başına); ✅ 2,30 sn'de; ikinci hata (earned the lottery) + 'Five pounds.' sürprizi; hitapsız kanca (hata 0,19 sn), döngü 0,2 sn.",
+  "improvement_note": "EP3'e göre: tek mekân (tüm planlar aynı oturma odası, L15), deadpan repliklerde gülme yok (S02/S08 'serious neutral face', L29), kart–yüz kesişimi her plan için kontrol edildi (S05 planı yukarı kaydırıldı), ışık sıçraması gamma eşlemeyle giderildi (S02 %13→1, S03 %16→1, S10 %12→<2, L4), son 0,5 sn ilk kareye dönüyor (loop SSIM 0,92), son kartta Comment/Send yok (açıklamada). Ön izleme tur 1 (50/60, yayınla-düzeltmeyle) düzeltmeleri: 'Ellie!' hitabı kesildi (Ellie tepkisi 2,87→2,25 sn), kapak/YT başlığı 'at work' ile daraltıldı, 'Your turn!' Tom'un mahcup planı üzerine J-cut (donuk ağız giderildi), kopya kâğıdı sırasında S06/S07 altyazısı kartın üstünde tek satır (y 925; S06/S07 planları yukarı kaydırıldı), döngü eki 0,5→0,2 sn. Ön izleme tur 2 (53/60, yayınla-düzeltmeyle) düzeltmeleri uygulandı: kapanış kartı ve metinler 'The last money you got:' kalıbına çevrildi; kancada 0,43–0,80 sn kapalı ağızlı kısım çıkarıldı (S01 kaynağı 0,43'ten itibaren +0,37 sn, 'WIN' sözcüğünde ağız açık); J-cut 22,05 sn'ye uzatıldı; altyazı genişliği ≤ 900 px.",
+  "preview_score": 53,
+  "preview_rounds": [
+   {
+    "round": 1,
+    "score": 50,
+    "decision": "yayınla-düzeltmeyle",
+    "file": "critic_preview_r1.md"
+   },
+   {
+    "round": 2,
+    "score": 53,
+    "decision": "yayınla-düzeltmeyle",
+    "file": "critic_preview.md"
+   }
+  ],
+  "preview_items": {
+   "kanca": 4,
+   "sessiz": 5,
+   "mizah": 4,
+   "ingilizce": 4,
+   "dudak": 3,
+   "karakter": 5,
+   "ses": 5,
+   "gorsel": 4,
+   "tempo": 5,
+   "bitis": 4,
+   "platform": 5,
+   "kapak": 5
+  },
+  "preview_vs": {
+   "EP1_44": "+9 (hiçbir kalem EP1'den 1'den fazla düşük değil; İngilizce 4 vs 5)",
+   "EP3_51": "+2"
+  }
+ },
+ "captions": {
+  "instagram": "Win money or earn money? 💰\nTom says he \"wins\" money at his job… so Ellie asks if his job is a game show 😂\n\n📌 Save this cheat sheet:\n• earn money / a salary / a living ✅ (you work for it)\n• win a game / a prize / the lottery / a match ✅ (luck or competition)\n• I earn money at my job ✅ (not \"I win money at my job\" ❌)\n• I won the lottery ✅ (not \"I earned the lottery\" ❌)\n• bonus: you can earn respect ✅\n\n👇 The last money you got: did you WIN it or EARN it? Tell us in the comments!\n💬 Comment MONEY and we'll DM you the free cheat sheet.\nSend this to a friend who says \"I win money at my job\" 💸\nNew Ellie & Tom episode every day.\n\n#learnenglish #englishvocabulary #speakenglish #englishtips #esl",
+  "tiktok": "win money vs earn money 💰 which one is correct english? Tom \"wins\" money at his job… Ellie isn't convinced 😂\nearn = you work for it (earn money, a salary, a living) · win = luck or competition (win a prize, a game, the lottery)\nthe last money you got: did you win it or earn it? 👇 #learnenglish #englishtips #esl #speakenglish #englishteacher",
+  "youtube": {
+   "title": "Win money at work? ❌ Earn money ✅ | English #shorts",
+   "description": "Do you say \"I win money at my job\"? In English we EARN money for work — and we WIN things with luck or in a competition 💰🏆\n\nIn this Ellie & Tom episode, Tom says he wins money at his job… so Ellie asks if his job is a game show 😂\n\n📌 Free cheat sheet: earn money ✅ · earn a salary ✅ · earn a living ✅ · win a prize ✅ · win a game ✅ · win the lottery ✅\n\n✅ The rule\n• earn = get money as payment for work: I earn money at my job.\n• win = get a prize in a game or competition: She won first prize.\n• and you WIN the lottery (not \"earn the lottery\")\n\n✅ Examples\n• How much do you earn a month?\n• Nurses earn every penny.\n• My brother won £50 in a raffle.\n\n👇 The last money you got: did you win it or earn it? Tell us in the comments!\n\n🎮 Practise everyday English with free games: https://dilgames.app/en/?ref=ellietom\n\nEllie & Tom · Everyday English Mistakes — a new short sitcom episode every day.\nCharacters and voices are AI-generated.\n\n#shorts #learnenglish #englishmistakes",
+   "tags": [
+    "win money",
+    "earn money",
+    "win or earn",
+    "win vs earn",
+    "earn money english",
+    "english mistakes",
+    "learn english",
+    "common english mistakes",
+    "english vocabulary",
+    "ellie and tom"
+   ]
+  }
+ },
+ "ig_thumb_offset_ms": 0,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "playlist": "Ellie & Tom · Everyday English Mistakes",
+ "voices": {
+  "Tom": "Killian",
+  "Ellie": "Beth"
+ },
+ "tts_model": "Eleven v4 (web)",
+ "renderforest_credits_spent": 0,
+ "renderforest_note": "Renderforest 2 kareleri ve Renderforest Fast (forest-1.0, 720p, standart kuyruk, Power Mode kapalı) dudak senkronlu klipler; bakiye her üretimden sonra 1584",
+ "status": "approved",
+ "cover_note": "Kapak: ❌ ~~WIN money at work~~ / ✅ ??? money (cevap kapakta yok), Tom (1,0 sn, yumruk) | Ellie deadpan (19,25 sn)"
+}
