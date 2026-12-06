@@ -1,0 +1,260 @@
+{
+ "episode_no": 4,
+ "quiz_no": 4,
+ "slot": "B",
+ "date": "2026-12-07",
+ "slug": "strong-or-heavy-rain",
+ "title": "Strong rain or heavy rain?",
+ "format": "B quiz (15–22 sn)",
+ "duration_s": 20.92,
+ "dm": {
+  "keyword": "RAIN",
+  "message": "Hi! 👋 Here's your free Ellie & Tom cheat sheet: RAIN 🌧️\n1) heavy rain ✅ · strong rain ❌ (rain doesn't go to the gym!)\n2) It's raining heavily ✅\n3) HEAVY: rain, snow, traffic ✅\n4) STRONG: wind, coffee, tea ✅\n5) light rain ✅ = a little rain\nPractise everyday English with free games 🎮 https://dilgames.app/en/?ref=ellietom"
+ },
+ "absurd": {
+  "used": true,
+  "brief": "Tom says 'strong rain' — taken literally: three huge cartoon raindrops with bodybuilder arms flex their biceps on top of Tom's umbrella while Ellie stares in shock, hands on her cheeks.",
+  "wrong_option": "strong rain",
+  "right_option": "heavy rain",
+  "qa": "absurd_qa.json (kare turu 1: cand_1 geçti — cand_2/3 Tom'da çift kulaklık; klip turu 1: geçti, temiz 0,0–2,25 sn; kullanılan 0,0–1,25 + geri çağırma 1,50–2,25)"
+ },
+ "hook_frame": {
+  "t0": 0.0,
+  "t1": 1.25,
+  "both_characters": true,
+  "face_width_pct": [
+   26,
+   24
+  ],
+  "gag": "Şemsiyenin üstünde pazı kası gösteren 3 kaslı yağmur damlası, Ellie şokta",
+  "needs_knowledge": false
+ },
+ "lines": [
+  {
+   "id": "S01_E",
+   "speaker": "Ellie",
+   "emotion": "[playful] quiz host to camera / [excited] countdown",
+   "text": "Quick quiz! Is it strong rain... or heavy rain? Three, two, one!",
+   "t0": 1.2,
+   "t1": 6.69
+  },
+  {
+   "id": "S02_T",
+   "speaker": "Tom",
+   "emotion": "[confident]",
+   "text": "Easy! Strong rain!",
+   "t0": 7.21,
+   "t1": 8.98,
+   "wrong_words": [
+    "strong"
+   ]
+  },
+  {
+   "id": "S03_E",
+   "speaker": "Ellie",
+   "emotion": "[deadpan]",
+   "text": "Strong? Does it lift weights?",
+   "t0": 9.75,
+   "t1": 11.74
+  },
+  {
+   "id": "S04_E",
+   "speaker": "Ellie",
+   "emotion": "[warm] teacher",
+   "text": "It's heavy rain. Heavy rain, strong wind.",
+   "t0": 12.11,
+   "t1": 15.26
+  },
+  {
+   "id": "S05_E",
+   "speaker": "Ellie",
+   "emotion": "[curious] to camera",
+   "text": "Your turn! Where you are now... one, sunny, or two, heavy rain?",
+   "t0": 15.58,
+   "t1": 20.55
+  }
+ ],
+ "hook": "0–1,25 sn absürt iki kişilik kare (Tom'un şemsiyesinin üstünde pazı kası gösteren 3 kaslı yağmur damlası, Ellie elleri yanaklarında şokta) + üstte 'STRONG rain or HEAVY rain?' t=0'dan ✅'ye (12,36 sn) kadar tam opak; 1,25 sn'de Ellie kameraya sorar, 3-2-1 rozeti; Tom'un yanlış cevabı 7,26 sn; kaslı damlalar 8,95–9,70 sn'de geri döner (buzzer boşlukta); Ellie deadpan 'Strong? Does it lift weights?' yakın plan; ✅ 'HEAVY rain' 12,36 sn; kopya kâğıdı 12,66–17,18 sn (HEAVY | STRONG, 8 örnek, 📌 SAVE THIS); kişisel kapanış sorusu 15,53 sn'den sona; son 0,2 sn ilk kareye döner.",
+ "wrong_words": [
+  "strong"
+ ],
+ "rule": "Yağmur, kar, trafik için 'heavy' kullanılır (heavy rain = çok/şiddetli yağmur); 'strong' rüzgâr, kahve, çay için (strong wind). 'Strong rain' doğal İngilizce değil.",
+ "trap": "\"Weather where YOU are? 1) SUNNY or 2) HEAVY RAIN 👇\" — kişisel durum sorusu (L34), izleyici cevabında 'heavy rain'i kullanır.",
+ "sources": [
+  "https://www.oxfordlearnersdictionaries.com/definition/english/rain_1",
+  "https://www.merriam-webster.com/dictionary/heavy"
+ ],
+ "captions": {
+  "instagram": "Strong rain or heavy rain? 🌧️ Which one do YOU say?\nTom says \"strong rain\"… and the raindrops start flexing 💪😂\n\n📌 Save this cheat sheet:\n• heavy rain ✅ = a lot of rain\n• strong rain ❌ — rain doesn't go to the gym!\n• heavy snow · heavy traffic ✅\n• strong wind · strong coffee ✅\n• It's raining heavily ✅\n\nWeather where you are right now: 1) sunny or 2) heavy rain? 👇\n💬 Comment RAIN and we'll DM you the free cheat sheet.\nSend this to a friend who always says \"strong rain\" 😅\n\n#learnenglish #englishvocabulary #speakenglish #englishtips #esl",
+  "tiktok": "strong rain vs heavy rain — which one is correct english? 🌧️ Tom says strong rain… and the raindrops start flexing 💪😂\nheavy rain ✅ · strong wind ✅ · strong rain ❌\nweather where you are: 1) sunny 2) heavy rain? 👇 #learnenglish #englishtips #esl #englishquiz #speakenglish",
+  "youtube": {
+   "title": "Strong rain or heavy rain? ❌ Say HEAVY rain ✅ #shorts",
+   "description": "Strong rain or heavy rain? 🌧️ In English we say \"heavy rain\" — not \"strong rain\". \"Strong\" is for wind, coffee and tea!\n\nIn this Ellie & Tom quiz, Tom proudly says \"strong rain\" — and the raindrops start lifting weights 💪😂\n\n✅ The rule\n• heavy rain / heavy snow / heavy traffic = a lot of it\n• strong wind / strong coffee / strong tea ✅\n• It's raining heavily. ✅\n\n✅ Examples\n• There was heavy rain all night.\n• Take an umbrella — the forecast says heavy rain.\n• The wind is really strong today.\n\n📝 Free cheat sheet: RAIN\n1) heavy rain ✅\n2) strong rain ❌\n3) strong wind ✅\n\n🤔 Your turn: what's the weather like where you are — 1) sunny or 2) heavy rain? Tell us in the comments!\n\n🎮 Practise everyday English with free games: https://dilgames.app/en/?ref=ellietom\n\nEllie & Tom · Everyday English Mistakes — short sitcom episodes and quick quizzes every day.\nCharacters and voices are AI-generated.\n\n#shorts #learnenglish #englishquiz",
+   "tags": [
+    "strong rain or heavy rain",
+    "heavy rain",
+    "strong rain",
+    "heavy rain meaning",
+    "strong wind",
+    "english collocations",
+    "english quiz",
+    "english mistakes",
+    "learn english",
+    "ellie and tom"
+   ]
+  }
+ },
+ "ig_thumb_offset_ms": 300,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "playlist": "Ellie & Tom · Everyday English Mistakes",
+ "voices": {
+  "Tom": "Killian",
+  "Ellie": "Beth"
+ },
+ "tts": {
+  "engine": "ElevenLabs web, Eleven v4, multi-speaker tek parça (4 blok), 2 üretimden gen1 seçildi",
+  "note": "Tam kalite MP3 (192 kbps) Renderforest My music üzerinden buluta alındı; satır pencereleri tarayıcıda 16 kHz WAV olarak kesilip Renderforest'e yüklendi (dudak senkronu)."
+ },
+ "renderforest_credits_spent": 0,
+ "status": "approved",
+ "open_loop": {
+  "header_t0": 0.0,
+  "header_t1": 12.36,
+  "first_correct_reveal_t": 12.36
+ },
+ "timeline": {
+  "TS": {
+   "S01_E": [
+    1.2,
+    6.69
+   ],
+   "S02_T": [
+    7.21,
+    8.98
+   ],
+   "S03_E": [
+    9.75,
+    11.74
+   ],
+   "S04_E": [
+    12.11,
+    15.26
+   ],
+   "S05_E": [
+    15.58,
+    20.55
+   ]
+  },
+  "DUR": 20.92,
+  "CB": [
+   8.95,
+   9.7
+  ],
+  "SHEET": [
+   12.66,
+   17.18
+  ],
+  "WR": [
+   12.36,
+   15.53
+  ]
+ },
+ "clips": {
+  "C0_gag": "rf 6676672 (cand_1 başlangıç karesi; 0,0–1,25 + geri çağırma 1,50–2,25)",
+  "E1": "rf 6676960",
+  "T2": "rf 6677033",
+  "E3": "rf 6677151",
+  "E4": "rf 6677240",
+  "E5": "rf 6677299"
+ },
+ "frames": {
+  "gag": "rf img 14763845 (cand_1)",
+  "cand_2": "rf img 14764041",
+  "cand_3": "rf img 14764078",
+  "E_umbrella": "rf img 14764359",
+  "T_umbrella": "rf img 14764439"
+ },
+ "cover_note": "cover_q4.py: rozet 'Ellie & Tom · QUIZ 4' + 'STRONG rain / or HEAVY rain?' 3:4 alanında (y 262–628), altında absürt kare %71 (iki yüz 3:4 içinde); cevap kapakta yok.",
+ "experiment": {
+  "variable": "L36 — açık döngü: 'X or Y?' başlığı t=0'dan ✅'ye kadar tam opak (12,36 sn), doğru kalıp 8,0 sn'den önce yok",
+  "A": "q003 cook-or-cooker (başlık ~1,7 sn'de kayboluyor; 146 erişim / 6,31 sn @7,6 sa)",
+  "B": "q004 strong-or-heavy-rain: başlık 0,0–12,36 sn, ilk doğru gösterim 12,36 sn",
+  "metric": "IG erişim + ig_reels_avg_watch_time @~7,6 sa; B lehine eşik: ort. izlenme ≥ 7,6 sn VE erişim ≥ 175",
+  "guards": "süre 19–22 sn (20,9); yayın 02:47 ±15 dk; erişim ≥ 120 değilse geçersiz; ≥ 1 beğeni",
+  "confounders": "yeni konu (heavy/strong rain, evrensel collocation hatası); dış mekân (yağmurlu sokak); kopya kâğıdı ✅'den 0,3 sn sonra; L37 göz kırpma onarımı"
+ },
+ "kaizen": {
+  "benchmark_episode": "2026-11-30-ep001-open-the-light",
+  "benchmark_score": 3.8,
+  "benchmark_preview_total": 44,
+  "how_we_beat_it": "İki şampiyonun (EP1 3,80 + mutlak lider q001) ortak unsurları korundu ve aşma hamleleri uygulandı: (1) L36 açık döngü — 'STRONG rain or HEAVY rain?' başlığı 0'dan ✅ anına (12,36 sn) kadar tam opak, doğru kalıp ne yazıyla ne sesle 8 sn'den önce yok (q003'te başlık 1,7 sn'de kayboluyordu); (2) EP1'in kaydettiren kartı ✅'den 0,3 sn sonra: HEAVY | STRONG iki sütun, 8 örnek, 📌 SAVE THIS, 4,5 sn; (3) konu evrensel ve gag bilgi gerektirmiyor (needs_knowledge=false: pazı kası herkesin bildiği 'güçlü' işareti; q003'teki BrE 'cooker' sorununun tersi); q001 iskeleti: iki kişilik yazısız absürt ilk kare = kapak, 3-2-1, yanlış tahmin → absürt kare geri çağırma, deadpan yakın plan; q002'nin ilk yorumunu getiren kişisel numaralı kapanış sorusu tek talimatla, Ellie sesli sorar.",
+  "previous_episode": "2026-12-06-q003-cook-or-cooker",
+  "previous_score": 46,
+  "applied_lessons": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L24",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L37"
+  ],
+  "improvement_note": "Şampiyon EP1 (ön izleme 44) → q004 ön izleme 51 (+7). Kalem farkı: kanca, sessiz anlaşılırlık, mizah, karakter, ses, tempo, bitiş, platform metinleri +1; İngilizce, dudak, kapak 0; görsel −1 (sınır içinde). Sonraki için: her replik tek kesintisiz klip (yüz sıçraması 'scene' < 0,10), deadpan yüzü sabit klipten; dış mekân prompt'unda masa/lamba/kitaplık yasak; gag karesi 9:16'yı tam doldursun; videoya 'Send this to a friend who says …' satırı.",
+  "preview_score": 51,
+  "preview_rounds": [
+   {
+    "round": 1,
+    "score": 48,
+    "decision": "yayınla-düzeltmeyle",
+    "blocker": "görsel kalite 2 (şampiyon 4, fark −2 > 1): göz kırpma onarımındaki 2 karelik blend 18 noktada çift yüz üretti",
+    "fixes_applied": [
+     "deblink blend kaldırıldı (sert kare tutma) — 18 çift yüz karesi giderildi",
+     "başlık 12,36 sn'de sert kesmeyle kalkıyor, ✅ kartı aynı karede tam opak",
+     "S05 altyazısı 'WHERE YOU ARE NOW…' + 'ONE, SUNNY, OR TWO, HEAVY RAIN?'",
+     "kapanış kartı 'What's the weather like where YOU are?'"
+    ]
+   },
+   {
+    "round": 2,
+    "score": 51,
+    "decision": "yayınla-düzeltmeyle",
+    "fixes_applied": [
+     "döngü: son 0,2 sn'de kapanış kartı/altyazı yerine 0,0 sn başlığı (loop SSIM 0,967)",
+     "✅ kartı 30 px uzatıldı (alt boşluk)",
+     "3-2-1 rozeti 200 px, sağ üst (x 818–1018, y 420–620)"
+    ]
+   }
+  ]
+ }
+}

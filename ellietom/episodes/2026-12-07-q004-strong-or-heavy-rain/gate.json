@@ -1,0 +1,108 @@
+{
+ "pass": true,
+ "checks": {
+  "format_1080x1920": {
+   "pass": true,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 20.933333,
+   "audio": true
+  },
+  "length": {
+   "pass": true,
+   "dur": 20.933333,
+   "limits": [
+    18,
+    55
+   ]
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.2,
+   "true_peak": -2.2
+  },
+  "no_long_gaps": {
+   "pass": true,
+   "max_gap": 0.823021
+  },
+  "line_snr": {
+   "pass": true,
+   "worst_three": [
+    [
+     26.9,
+     "S01_E"
+    ],
+    [
+     27.7,
+     "S05_E"
+    ],
+    [
+     28.1,
+     "S03_E"
+    ]
+   ]
+  },
+  "transcript_match": {
+   "pass": true,
+   "ratio": 0.933,
+   "heard": " Quick quiz! Is it strong rain or heavy rain?  3, 2, 1!  Easy! Strong rain!  Strong? Does it lift weight?  It's heavy rain. Heavy rain, strong wind.  Your turn! Where you are now?  One sunny or two heavy rain?"
+  },
+  "cover": {
+   "pass": true,
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  "dm_cta": {
+   "pass": true,
+   "keyword": "RAIN"
+  },
+  "captions": {
+   "pass": true,
+   "ig_hashtags": 5,
+   "yt_title_len": 53
+  },
+  "absurd_qa": {
+   "pass": true,
+   "decision": "geçti",
+   "round": 1
+  },
+  "kaizen_delta": {
+   "pass": true,
+   "applied": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L7",
+    "L8",
+    "L9",
+    "L10",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "L17",
+    "L18",
+    "L19",
+    "L20",
+    "L21",
+    "L22",
+    "L24",
+    "L26",
+    "L27",
+    "L28",
+    "L29",
+    "L30",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37"
+   ]
+  }
+ }
+}
