@@ -50,6 +50,8 @@ def main():
         s = json.load(open(path, encoding='utf-8'))
         if s.get('autopilot') and not autopilot_on():
             continue  # kapatma anahtarı
+        if 'instagram' not in s.get('platforms', ['instagram']):
+            continue  # yalnızca YouTube'a giden onaylı video (ör. oyun tanıtımı); youtube_due.py yükler
         if s.get('status') == 'approved' and dt.datetime.fromisoformat(s['publish_at']) <= now:
             due.append((s['publish_at'], path, s))
     due.sort()
