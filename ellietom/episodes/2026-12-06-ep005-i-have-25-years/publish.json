@@ -1,8 +1,10 @@
 {
  "instagram": {
-  "status": "error",
-  "error": "IG upload: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
-  "at_utc": "2026-12-06T17:30:35Z",
+  "status": "published",
+  "media_id": "18135686638758861",
+  "permalink": "https://www.instagram.com/reel/DgnZaySSj0w/",
+  "timestamp": "2026-12-06T17:32:11+0000",
+  "at_utc": "2026-12-06T17:32:17Z",
   "by": "github"
  },
  "facebook": {
