@@ -1,0 +1,258 @@
+{
+  "id": "ap-2026-12-06-ellietom-to-go",
+  "type": "ellietom",
+  "format": "E-AP",
+  "pillar": "mizah",
+  "series": "ELLIE & TOM",
+  "episode": 14,
+  "status": "approved",
+  "autopilot": {
+    "date": "2026-12-06",
+    "topic": "yemek/sipariş (kahve, paket servis)",
+    "skills": [
+      "anthropic-skills:dilgames-otopilot-uretici",
+      "social-media-skills:short-form-video-script",
+      "social-media-skills:hook-writer",
+      "social-media-skills:instagram-seo",
+      "social-media-skills:instagram-reels-publishing",
+      "social-media-skills:ai-voiceover",
+      "social-media-skills:thumbnail-design",
+      "anthropic-skills:built-in-browser"
+    ],
+    "lessons_applied": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L6",
+      "L8",
+      "L9",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L20",
+      "L21",
+      "L22",
+      "L24",
+      "L25"
+    ],
+    "lipsync": "web",
+    "renderforest_images": [
+      14739643,
+      14739652,
+      14739667,
+      14739678,
+      14739688
+    ],
+    "renderforest_projects": [
+      2328846,
+      2328857,
+      2328863,
+      2328881
+    ],
+    "credits_used": 0,
+    "renderforest_clips": [
+      6652550,
+      6652691,
+      6652622
+    ],
+    "renderforest_clips_rejected": [
+      6652579
+    ],
+    "cover_checked": true,
+    "critic_model": "fable",
+    "critic_verdict": "yayınla",
+    "critic_score": 3.91,
+    "critic_notes": "2. denetçi (yeni ajan, fable): K1–K5 geçti; kanca 4, anlaşılırlık 4, mizah 3, İngilizce 5, dudak 3, tutarlılık 4, ritim 4, ses 4, kapak 4, tempo 4, CTA 4. 1. denetçi 'yayınlama' (3,73) dedi: ses dengesi 2 (t2 kısık, whoosh ve korna yüksek) → t2 +7,6 dB, korna 0,28, whoosh 0,2, ambiyans 0,55, kart örnek satırı tek satır; zamanlama değişmedi. Kalan notlar (engellemez): t1 0,5–1,0 ve t2 11,37–11,71 sn'de sabit sırıtış (L11), ilk punch 1,6 sn (L16 sınırı 1,5), altyazı kutusu alçak, kart 7 satır/~2,9 sn dar, müzik duyulmuyor, Ellie'nin siparişi görüntüde yok.",
+    "gate": "geçti (21/21)"
+  },
+  "voice_dir": "tts/audio/ap-2026-12-06-ellietom-to-go",
+  "music": "music",
+  "ambience": "cafe",
+  "lufs": -15,
+  "hook": [
+    "PAKET İSTEDİ. TOM GİTTİ!"
+  ],
+  "scenes": [
+    {
+      "clip": "media/ap/ap-2026-12-06-ellietom-to-go/s1.mp4",
+      "start": 0,
+      "dur": 3.95,
+      "hook_until": 3.95,
+      "on_screen": [
+        "Tom"
+      ],
+      "punch": [
+        [
+          1.6,
+          1.12,
+          0.4
+        ]
+      ],
+      "say": [
+        [
+          "t1",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "door",
+          0.0
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 3.95,
+          "speaker": "Tom",
+          "en": "Two coffees, to go? OK, going!",
+          "tr": "İki kahve, gitmek için? Tamam, gidiyorum!"
+        }
+      ]
+    },
+    {
+      "clip": "media/ap/ap-2026-12-06-ellietom-to-go/s2.mp4",
+      "start": 0,
+      "dur": 4.2,
+      "on_screen": [
+        "Ellie"
+      ],
+      "say": [
+        [
+          "e1",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "sting",
+          0.0
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 4.2,
+          "speaker": "Ellie",
+          "en": "Tom! “To go” means TAKEAWAY!",
+          "tr": "Tom! “To go” = paket demek!"
+        }
+      ],
+      "hold": 0.2
+    },
+    {
+      "clip": "media/ap/ap-2026-12-06-ellietom-to-go/s3.mp4",
+      "start": 0,
+      "dur": 4.1,
+      "on_screen": [
+        "Tom"
+      ],
+      "say": [
+        [
+          "t2",
+          0
+        ]
+      ],
+      "sfx": [
+        [
+          "horn",
+          3.62
+        ]
+      ],
+      "subs": [
+        {
+          "at": 0.0,
+          "end": 4.1,
+          "speaker": "Tom",
+          "en": "Oh. But I've already called a taxi!",
+          "tr": "Ha. Ama taksi çağırdım bile!"
+        }
+      ]
+    }
+  ],
+  "card": {
+    "phrase": "To go",
+    "kicker": "BUGÜNÜN İFADESİ",
+    "wrong": "Gitmek için",
+    "wrong_note": "kelimesi kelimesine (Tom böyle anladı)",
+    "right": "Paket! (götürmek üzere)",
+    "alt": "For here or to go? = Burada mı, paket mi?",
+    "use": "“Two coffees to go!” = İki kahve, paket!",
+    "next": "Yarın 18:47: Tom sandviçi ısırdı!",
+    "cta": "Bilmeyen arkadaşına gönder!",
+    "dur": 3.3,
+    "on_screen": [],
+    "say": [
+      [
+        "p1",
+        0.5
+      ]
+    ],
+    "sfx": [
+      [
+        "whoosh",
+        0.0
+      ]
+    ]
+  },
+  "cover_scene": 0,
+  "cover_t": 0.4,
+  "cover_y": 230,
+  "seo": {
+    "phrase": "To go",
+    "literal": "Gitmek için",
+    "meaning": "Paket (götürmek üzere).",
+    "use": "Kafede ya da restoranda siparişi alıp götüreceğini söylerken. Garson sorar: “For here or to go?”",
+    "ex_en": "Two coffees to go, please.",
+    "ex_tr": "İki kahve, paket lütfen.",
+    "cover_q": "PAKET İSTEDİ. TOM GİTTİ!"
+  },
+  "seo_story": "Ellie “two coffees to go” dedi... Tom kahveleri alıp gerçekten gitti ☕🚕",
+  "seo_question": "Sen kahveni “for here” mı içersin, “to go” mu? 👇",
+  "publish_at": "2026-12-06T18:47:00+03:00",
+  "fx": {
+    "t2": "volume=2.4",
+    "horn": "volume=0.28",
+    "whoosh": "volume=0.2"
+  },
+  "ambience_vol": 0.55,
+  "music_vol": 0.22,
+  "caption": "İngilizcede “To go” ne demek? “Gitmek için” değil! 😅\n\nEllie “two coffees to go” dedi... Tom kahveleri alıp gerçekten gitti ☕🚕\n\n🇬🇧 To go!\n❌ Gitmek için (kelimesi kelimesine)\n✅ Paket (götürmek üzere).\n💡 Kafede ya da restoranda siparişi alıp götüreceğini söylerken. Garson sorar: “For here or to go?”\n\n“Two coffees to go, please.”\nİki kahve, paket lütfen.\n\nSen kahveni “for here” mı içersin, “to go” mu? 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 18:47'de yeni bölüm: @dilgamesapp'i takip et",
+  "hashtags": [
+    "#ingilizce",
+    "#ingilizceöğren",
+    "#ingilizcekalıplar",
+    "#ingilizcedeyimler",
+    "#englishidioms"
+  ],
+  "yt_title": "“To go” ne demek? Gitmek için değil! 😅 İngilizce kalıplar",
+  "yt_description": "İngilizcede “To go” ne demek? Kelimesi kelimesine “gitmek için” ama anlamı: paket (götürmek üzere). Ne zaman söylendiği ve örnek cümlesi bu videoda.\n\nEllie “two coffees to go” dedi... Tom kahveleri alıp gerçekten gitti ☕🚕\n\n🇬🇧 To go!\n❌ Gitmek için (kelimesi kelimesine)\n✅ Paket (götürmek üzere).\n💡 Kafede ya da restoranda siparişi alıp götüreceğini söylerken. Garson sorar: “For here or to go?”\n\n“Two coffees to go, please.”\nİki kahve, paket lütfen.\n\n🔔 Her gün 18:47'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcekalıplar #shorts",
+  "yt_tags": [
+    "ingilizce",
+    "ingilizce öğren",
+    "ingilizce shorts",
+    "kolay ingilizce",
+    "dilgames",
+    "ingilizce kalıplar",
+    "ingilizce deyimler",
+    "to go",
+    "to go ne demek",
+    "to go anlamı",
+    "paket (götürmek üzere) ingilizce",
+    "english idioms",
+    "bugünün ifadesi",
+    "ellie ve tom"
+  ],
+  "video": "media/ap/ap-2026-12-06-ellietom-to-go.mp4",
+  "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-06-ellietom-to-go.mp4",
+  "duration": 15.55,
+  "cover": "media/covers/ap-2026-12-06-ellietom-to-go.jpg",
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-06-ellietom-to-go.jpg"
+}
