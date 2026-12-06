@@ -5,7 +5,7 @@
   "pillar": "mizah",
   "series": "ELLIE & TOM",
   "episode": 14,
-  "status": "approved",
+  "status": "published",
   "autopilot": {
     "date": "2026-12-06",
     "topic": "yemek/sipariş (kahve, paket servis)",
@@ -254,5 +254,16 @@
   "video_url": "https://halililik86-alt.github.io/reels/ap-2026-12-06-ellietom-to-go.mp4",
   "duration": 15.55,
   "cover": "media/covers/ap-2026-12-06-ellietom-to-go.jpg",
-  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-06-ellietom-to-go.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ap-2026-12-06-ellietom-to-go.jpg",
+  "media_id": "17918391102517270",
+  "permalink": "https://www.instagram.com/reel/DgnNyKcv8C5/",
+  "published_at": "2026-12-06T15:50:38+0000",
+  "story_id": "18122697491099721",
+  "youtube": {
+    "video_id": "cqJYbR_l2ws",
+    "url": "https://youtube.com/shorts/cqJYbR_l2ws",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T15:51:27+00:00",
+    "thumbnail": "custom"
+  }
 }
