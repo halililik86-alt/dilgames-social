@@ -1,0 +1,139 @@
+{
+ "pass": true,
+ "checks": {
+  "format_1080x1920": {
+   "pass": true,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 28.0,
+   "audio": true
+  },
+  "length": {
+   "pass": true,
+   "dur": 28.0,
+   "limits": [
+    18,
+    55
+   ]
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.1,
+   "true_peak": -2.0
+  },
+  "no_long_gaps": {
+   "pass": true,
+   "max_gap": 0.386313
+  },
+  "line_snr": {
+   "pass": true,
+   "worst_three": [
+    [
+     27.3,
+     "S08_E"
+    ],
+    [
+     28.6,
+     "S04_E"
+    ],
+    [
+     28.6,
+     "S09_T"
+    ]
+   ]
+  },
+  "transcript_match": {
+   "pass": true,
+   "ratio": 0.929,
+   "heard": " It's my birthday! I have 25 years!  25 years? Lucky you! Can I have one?  What? No! They're my years!  Tom, you don't have years. You are 25.  I'm 25. My mum is 50.  Got it. I'm 25. And my grandma has 90 years.  Your grandma is 90.  Okay. She is 90. And she has a boyfriend.  Your turn. How old are you? Write it the right way!"
+  },
+  "cover": {
+   "pass": true,
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  "dm_cta": {
+   "pass": true,
+   "keyword": "AGE"
+  },
+  "captions": {
+   "pass": true,
+   "ig_hashtags": 5,
+   "yt_title_len": 49
+  },
+  "kaizen_delta": {
+   "pass": true,
+   "applied": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L7",
+    "L8",
+    "L9",
+    "L10",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "L17",
+    "L18",
+    "L19",
+    "L21",
+    "L22",
+    "L24",
+    "L26",
+    "L27",
+    "L28",
+    "L29",
+    "L33",
+    "L34",
+    "L35",
+    "L36",
+    "L37"
+   ]
+  },
+  "loop_ssim": {
+   "pass": true,
+   "ssim_first_last": 0.901985,
+   "loop_tail_s": 0.2
+  },
+  "open_loop_L36": {
+   "pass": true,
+   "header_t1": 11.81,
+   "first_correct_reveal_t": 11.81
+  }
+ },
+ "extras": {
+  "light_jump_fix_L4": {
+   "S01_T": "15.5% -> 5.0%",
+   "S03_T(6660439)": "2.0%",
+   "S04_E": "11.9% -> 3.6%",
+   "S08_E": "8.3% -> 3.7%",
+   "S10_E": "11.4% -> 3.8%",
+   "S02_E": "7.0% -> 3.3%"
+  },
+  "eyes_closed_L37": "göz kırpma/kapalı göz kareleri S01, S03, S05, S06, S10'da komşu açık kareyle değiştirildi (2 karelik yumuşak geçiş); 16'lık paftada 0",
+  "clip_tail_trim": "her klibin son 0,1 sn'si kullanılmaz (klip sonu sıçraması)",
+  "card_face_overlap": "0 (üst bant kartları y<=400, kopya kâğıdı y>=1030)",
+  "countdown_badge": [
+   8.81,
+   11.81
+  ],
+  "cheat_sheet": [
+   12.11,
+   16.94
+  ],
+  "caption_colors": "Ellie etkin kelime mavisi (90,170,255); yeşil yalnız doğru kalıpta",
+  "preview_rounds": "r1 52/60, r2 51/60 (ikisi de yayınla-düzeltmeyle; EP4 53'ün altında) -> düzeltmeler uygulandı, r3 bekleniyor",
+  "renderforest_credits_before_after": [
+   1584,
+   1584
+  ]
+ }
+}

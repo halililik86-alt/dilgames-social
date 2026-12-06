@@ -1,0 +1,261 @@
+{
+ "episode_no": 5,
+ "slot": "A",
+ "date": "2026-12-06",
+ "slug": "i-have-25-years",
+ "title": "I have 25 years? I'm 25!",
+ "duration_s": 28.0,
+ "dm": {
+  "keyword": "AGE",
+  "message": "Hi! 👋 Here's your free Ellie & Tom cheat sheet: AGE\n1) Age = BE + number: I'm 25 ✅ (not: I have 25 years ❌)\n2) I'm 25 years old ✅ (not: I have 25 years old ❌)\n3) Ask with BE: How old are you? How old is your sister? ✅\n4) My grandma is 90. The house is 100 years old. ✅\n5) HAVE is for things and people: I have a cake, she has a boyfriend ✅\nPractise everyday English with free games 🎮 https://dilgames.app/en/?ref=ellietom"
+ },
+ "absurd": {
+  "used": false,
+  "note": "A hattında bu bölümde absürt ilk kare denenmedi: deney değişkeni L36 (açık döngü) tek tutuldu; EP4'te 3 tur ABSURD_QA başarısız olmuştu. Kanca: Tom elinde mumlu doğum günü pastası (konu tek karede okunuyor)."
+ },
+ "lines": [
+  {
+   "id": "S01_T",
+   "speaker": "Tom",
+   "emotion": "excited",
+   "text": "It's my birthday! I have twenty-five years!",
+   "t0": 0.21,
+   "t1": 3.41,
+   "wrong_words": [
+    "have"
+   ]
+  },
+  {
+   "id": "S02_E",
+   "speaker": "Ellie",
+   "emotion": "deadpan, serious neutral face, no smile",
+   "text": "Twenty-five years? Lucky you. Can I have one?",
+   "t0": 3.66,
+   "t1": 6.4
+  },
+  {
+   "id": "S03_T",
+   "speaker": "Tom",
+   "emotion": "confused, hugs the cake",
+   "text": "What? No! They're MY years!",
+   "t0": 6.65,
+   "t1": 9.18
+  },
+  {
+   "id": "S04_E",
+   "speaker": "Ellie",
+   "emotion": "laughs, then warm",
+   "text": "Tom. You don't HAVE years. You ARE twenty-five.",
+   "t0": 9.43,
+   "t1": 12.52
+  },
+  {
+   "id": "S05_E",
+   "speaker": "Ellie",
+   "emotion": "friendly teacher",
+   "text": "I'm twenty-five. My mum is fifty.",
+   "t0": 12.77,
+   "t1": 14.91
+  },
+  {
+   "id": "S06_T",
+   "speaker": "Tom",
+   "emotion": "confident",
+   "text": "Got it! I'm twenty-five!",
+   "t0": 15.16,
+   "t1": 16.74
+  },
+  {
+   "id": "S07_T",
+   "speaker": "Tom",
+   "emotion": "proud",
+   "text": "And my grandma has ninety years!",
+   "t0": 16.99,
+   "t1": 19.34,
+   "wrong_words": [
+    "has"
+   ]
+  },
+  {
+   "id": "S08_E",
+   "speaker": "Ellie",
+   "emotion": "deadpan, serious neutral face, no smile",
+   "text": "Your grandma IS ninety.",
+   "t0": 19.59,
+   "t1": 20.96
+  },
+  {
+   "id": "S09_T",
+   "speaker": "Tom",
+   "emotion": "playful",
+   "text": "Okay! She IS ninety. And she HAS a boyfriend!",
+   "t0": 21.21,
+   "t1": 25.04
+  },
+  {
+   "id": "S10_E",
+   "speaker": "Ellie",
+   "emotion": "curious, talking to the camera",
+   "text": "Your turn! How old are you? Write it the right way!",
+   "t0": 25.29,
+   "t1": 27.82
+  }
+ ],
+ "hook": "0,0–11.81 sn tam opak 'I HAVE 25 years or I AM 25?' başlığı (L36); 0,21 sn Tom pastayla 'It's my birthday! I have twenty-five years!' (HAVE kırmızı/üstü çizili); 3,69 sn Ellie deadpan 'Twenty-five years? Lucky you. Can I have one?'; 8.8–11.81 sn başlıkta 3-2-1 geri sayım rozeti (1 = ✅ anı), Tom pastayı göğsüne bastırır ('They're MY years!')",
+ "hook_frame": {
+  "t0": 0.0,
+  "t1": 3.41,
+  "both_characters": false,
+  "gag": "Tom mumlu doğum günü pastasıyla, yazısız 'doğum günü/yaş' okunuyor",
+  "needs_knowledge": false
+ },
+ "open_loop": {
+  "header_t0": 0.0,
+  "header_t1": 11.81,
+  "first_correct_reveal_t": 11.81,
+  "cheat_sheet": [
+   12.11,
+   16.94
+  ],
+  "countdown": [
+   8.81,
+   11.81
+  ]
+ },
+ "rule": "Yaş BE ile söylenir: I'm 25 / I'm 25 years old (I have 25 years ❌). HAVE sahip olunan şeyler/kişiler içindir: I have a cake, she has a boyfriend.",
+ "trap": "Kişisel kapanış sorusu (L27+L34): 'How old are you? Write: I'm __ 👇' — Ellie sesli sorar ('Your turn! How old are you? Write it the right way!')",
+ "sources": [
+  "https://www.oxfordlearnersdictionaries.com/us/definition/english/age",
+  "https://dictionary.cambridge.org/dictionary/english/old",
+  "https://learnercraft.github.io/docugrammar/english-grammar/peu/peu_entries/vocabulary/vocabulary-areas/talking-about-age"
+ ],
+ "experiment": {
+  "variable": "L36 açık döngü: 'X or Y?' başlığı t=0'dan ilk doğru gösterime kadar tam opak (≥4,5 sn), doğru kalıp 8,0 sn'den önce yok",
+  "A": "A slotunda cevabı erken veren bölümler: EP2 ✅2,7 sn → 5,79 sn @13,8 sa; EP3 ✅2,65 → 7,05 @14,6 sa; EP4 ✅2,3 → 3,93 @14,6 sa",
+  "B": "EP5: başlık 0,0–11.81 sn tam opak, son 3 sn'de 3-2-1 rozeti, ilk doğru gösterim 11.81 sn ('You ARE 25', yeşil + ✅ kartı), kopya kâğıdı 12.11–16.94 sn",
+  "metric": "IG ort. izlenme sn + erişim aynı yaşta (~14,6 sa, 07.12 07:24 UTC). B lehine eşik: ort. izlenme ≥ 7,0 sn VE erişim ≥ 120",
+  "guards": "süre 23–28 sn (28,0); yayın 19:47 ±15 dk; erişim ≥ 120 değilse geçersiz; ≥ 1 beğeni",
+  "confounders": "yeni konu (#7 I have 25 years, evrensel); absürt ilk kare yok; 3-2-1 geri sayım rozeti başlıkta; L15/L37 kalite düzeltmeleri; süre EP4'ten +2,7 sn"
+ },
+ "kaizen": {
+  "benchmark_episode": "2026-11-30-ep001-open-the-light",
+  "benchmark_score": 3.8,
+  "benchmark_preview": 44,
+  "previous_episode": "2026-12-05-ep004-win-money",
+  "previous_score": 53,
+  "applied_lessons": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "L17",
+   "L18",
+   "L19",
+   "L21",
+   "L22",
+   "L24",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L37"
+  ],
+  "how_we_beat_it": "Şampiyon EP1 ve q001'in ortak unsuru korunarak: soru ✅'ye kadar açık (başlık 11,9 sn tam opak, ✅ 11,89 sn; EP4'te 2,3 sn), her dil grubunun yaptığı evrensel hata (#7 I have 25 years), cevabın hemen ardından iki sütunlu 'AGE = BE | HAVE = things' kopya kâğıdı (8 örnek, 📌 SAVE THIS), ikinci hata + sürpriz ('grandma has 90 years' → 'she HAS a boyfriend' doğru kullanım), tek talimatlı kişisel kapanış ('How old are you? Write: I'm __').",
+  "improvement_note": "EP4'e göre: L36 açık döngü (cevap 2,3 → 11,9 sn); başlıkta 3-2-1 geri sayım rozeti (yüzü örtmez); L15 tüm planlar tek oturma odası plakasından (aynı pencere/lamba); L37 S03'te göz kısma anı (sözcük arası duraklama) dondurularak giderildi, 16'lık paftada kapalı göz ≤ 1; L4 ışık sapması S01/S03/S04/S08/S10 %15/%17/%12/%8/%11 → ≤ %5,6 (gamma eşleme); Tom'un pastası bütün Tom planlarında süreklilik nesnesi; kapak ✅ 'I ??? 25' ile merak korunur (vaat–video uyumu: video da cevabı 11,9 sn'de verir).",
+  "preview_rounds": [
+   {
+    "round": 1,
+    "score": 52,
+    "decision": "yayınla-düzeltmeyle",
+    "file": "critic_preview_r1.md"
+   },
+   {
+    "round": 2,
+    "score": 51,
+    "decision": "yayınla-düzeltmeyle",
+    "file": "critic_preview_r2.md"
+   },
+   {
+    "round": 3,
+    "score": 51,
+    "decision": "yayınla-düzeltmeyle",
+    "file": "critic_preview.md"
+   }
+  ],
+  "preview_score": 51,
+  "preview_items": {
+   "kanca": 4,
+   "sessiz": 5,
+   "mizah": 4,
+   "ingilizce": 5,
+   "dudak": 3,
+   "karakter": 4,
+   "ses": 5,
+   "gorsel": 3,
+   "tempo": 4,
+   "bitis": 4,
+   "platform": 5,
+   "kapak": 5
+  },
+  "preview_vs": {
+   "EP1_44": "+7 (hiçbir kalem EP1'den 1'den fazla düşük değil)",
+   "EP4_53": "-2 -> A hattı yayın koşulu (önceki bölümden düşük olmamak) sağlanmadı; 2 düzeltme turu doldu"
+  }
+ },
+ "captions": {
+  "instagram": "I have 25 years or I'm 25? 🎂\nTom says he \"has\" 25 years… so Ellie asks if she can have one 😂\n\n📌 Save this cheat sheet:\n• I'm 25 ✅ (not \"I have 25 years\" ❌)\n• I'm 25 years old ✅ (not \"I have 25 years old\" ❌)\n• How old ARE you? ✅\n• She's 90 ✅ (BE for age)\n• HAVE is for things: I have a cake, she has a boyfriend ✅\n\n👇 How old are you? Write it the right way in the comments: I'm __\n💬 Comment AGE and we'll DM you the free cheat sheet.\nSend this to a friend who says \"I have 25 years\" 🎉\nNew Ellie & Tom episode every day.\n\n#learnenglish #englishvocabulary #speakenglish #englishtips #esl",
+  "tiktok": "i have 25 years vs i'm 25 🎂 which one is correct english? It's Tom's birthday… and Ellie wants one of his years 😂\nage = BE (I'm 25, she's 90) · have = things (I have a cake)\nhow old are you? write it the right way 👇 #learnenglish #englishtips #esl #speakenglish #englishteacher",
+  "youtube": {
+   "title": "I have 25 years? ❌ Say I'm 25 ✅ | English #shorts",
+   "description": "Do you say \"I have 25 years\"? In English we use BE for age: I'm 25 (or I'm 25 years old) — not \"I have 25 years\" 🎂\n\nIn this Ellie & Tom episode, it's Tom's birthday. He says he \"has\" 25 years… so Ellie asks if she can have one 😂\n\n📌 Free cheat sheet: I'm 25 ✅ · She's 30 ✅ · He's 8 years old ✅ · How old are you? ✅ · I have a cake ✅ (have = things)\n\n✅ The rule\n• Age = BE + number: I'm 25. My mum is 50.\n• You can add \"years old\": I'm 25 years old (never \"I have 25 years old\").\n• Ask with BE too: How old are you? How old is your sister?\n\n✅ Examples\n• My grandma is 90.\n• The house is a hundred years old.\n• How old is your dog?\n\n👇 How old are you? Write it the right way in the comments!\n\n🎮 Practise everyday English with free games: https://dilgames.app/en/?ref=ellietom\n\nEllie & Tom · Everyday English Mistakes — a new short sitcom episode every day.\nCharacters and voices are AI-generated.\n\n#shorts #learnenglish #englishmistakes",
+   "tags": [
+    "i have 25 years",
+    "i'm 25",
+    "how old are you",
+    "age in english",
+    "english mistakes",
+    "learn english",
+    "common english mistakes",
+    "be vs have",
+    "english for beginners",
+    "ellie and tom"
+   ]
+  }
+ },
+ "ig_thumb_offset_ms": 0,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "playlist": "Ellie & Tom · Everyday English Mistakes",
+ "voices": {
+  "Tom": "Killian",
+  "Ellie": "Beth"
+ },
+ "tts_model": "Eleven v4 (web, çok konuşmacılı tek parça; 2 üretimden 1.)",
+ "renderforest_credits_spent": 0,
+ "renderforest_note": "Renderforest 2 kareleri (T_A1 14744754, E_A2 14744786, E_B1 14744796, T_B2 14744922) + Renderforest Fast lip sync (720p, Power Mode kapalı) klipler 6657637, 6657849, 6658052, 6658187, 6658306, 6658492, 6658597, 6658676, 6658734, 6658816; S03 yeniden üretimi 6660439 kullanıldı (S08/S09 yeniden üretimleri 6659566/6659730 daha iyi olmadığı için kullanılmadı); bakiye baştan sona 1584",
+ "cover_note": "Kapak: ❌ ~~I HAVE 25 years~~ / ✅ I ??? 25 (cevap kapakta yok), Tom pastayla (1,2 sn) | Ellie deadpan (5,3 sn)",
+ "status": "approved",
+ "publish_block": "Yayın yok: bağımsız ön izleme 3 turda 52/51/51, EP4'ün 53'ünün altında (görev kuralı: önceki A bölümünden düşük olamaz; en çok 2 düzeltme turu). Kullanıcı kararı bekleniyor.",
+ "approval_note": "2026-12-06 20:05 TR kullanıcı kararı: \"bu haliyle yayınla\" (ön izleme 51/60, yayınla-düzeltmeyle; kapı pass)."
+}
