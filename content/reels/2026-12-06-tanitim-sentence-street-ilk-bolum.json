@@ -6,7 +6,6 @@
   ],
   "status": "approved",
   "publish_at": "2026-12-06T20:30:00+03:00",
-  "release": "promo-sentence-street-0.25.2",
   "duration": 106.5,
   "note": "Sentence Street 0.25.2: ilk bölümü oyun kendisi oynuyor (gerçek oyun kaydı, oyunun kendi müziği ve cümle seslendirmeleri). Google Play mağaza sayfasının tanıtım videosu olacak. Instagram'a gitmez.",
   "yt_title": "Sentence Street: İngilizce cümle kurmayı oynayarak öğren | İlk bölüm",
@@ -30,5 +29,6 @@
     "#dilgames",
     "#sentencestreet"
   ],
-  "caption": "Sentence Street: İngilizce cümle kurmayı oynayarak öğren"
+  "caption": "Sentence Street: İngilizce cümle kurmayı oynayarak öğren",
+  "video": "media/reels/2026-12-06-tanitim-sentence-street-ilk-bolum.mp4"
 }
