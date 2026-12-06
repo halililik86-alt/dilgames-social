@@ -1,0 +1,33 @@
+{
+ "instagram": {
+  "status": "error",
+  "error": "IG upload: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+  "at_utc": "2026-12-06T17:06:23Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1473510117610434",
+  "url": "https://www.facebook.com/reel/1473510117610434",
+  "at_utc": "2026-12-06T17:06:32Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7716238456401217544",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "i have 25 years vs i'm 25 🎂 which one is correct english? It's Tom's birthday… and Ellie wants one of his years 😂\nage = BE (I'm 25, she's 90) · have = things (I have a cake)\nhow old are you? write it the right way 👇 #learnenglish #englishtips #esl #speakenglish #englishteacher",
+  "at_utc": "2026-12-06T17:06:40Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "HvKbjz01Ljk",
+  "url": "https://youtube.com/shorts/HvKbjz01Ljk",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-06T17:06:47Z",
+  "by": "github"
+ }
+}
