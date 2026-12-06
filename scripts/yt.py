@@ -59,9 +59,9 @@ def whoami():
             'abone': c.get('statistics', {}).get('subscriberCount'), 'video': c.get('statistics', {}).get('videoCount')}
 
 
-def upload(video, title, description, tags=(), dry=False, synthetic=False):
+def upload(video, title, description, tags=(), dry=False, synthetic=False, lang='tr', audio_lang=None):
     meta = {'snippet': {'title': title[:100], 'description': description[:4900], 'tags': [t.lstrip('#') for t in tags][:15],
-                        'categoryId': '27', 'defaultLanguage': 'tr', 'defaultAudioLanguage': 'tr'},
+                        'categoryId': '27', 'defaultLanguage': lang, 'defaultAudioLanguage': audio_lang or lang},
             'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'embeddable': True,
                        'containsSyntheticMedia': bool(synthetic)}}  # YouTube kuralı: gerçekçi AI görüntü bildirilir
     if dry:
