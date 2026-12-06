@@ -1,8 +1,8 @@
 {
- "at": "2026-12-06T16:47:26+00:00",
+ "at": "2026-12-06T22:47:17+00:00",
  "account": {
   "id": "17841416860945444",
-  "followers_count": 99,
+  "followers_count": 100,
   "media_count": 73,
   "username": "dilgamesapp"
  },
@@ -11,21 +11,21 @@
    "id": "17918391102517270",
    "caption": "İngilizcede “To go” ne demek? “Gitmek için” değil! 😅",
    "comments_count": 0,
-   "like_count": 0,
+   "like_count": 1,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/DgnNyKcv8C5/",
    "timestamp": "2026-12-06T15:50:38+0000",
    "insights": {
-    "views": 140,
-    "reach": 103,
-    "likes": 0,
+    "views": 198,
+    "reach": 171,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
-    "saved": 0,
-    "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4252,
-    "ig_reels_video_view_total_time": 429460
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4154,
+    "ig_reels_video_view_total_time": 698037
    }
   },
   {
@@ -38,15 +38,15 @@
    "permalink": "https://www.instagram.com/reel/Dgko0edtcxK/",
    "timestamp": "2026-12-05T15:49:26+0000",
    "insights": {
-    "views": 2242,
-    "reach": 1865,
+    "views": 2261,
+    "reach": 1877,
     "likes": 10,
     "comments": 0,
     "shares": 1,
     "saved": 12,
     "total_interactions": 25,
-    "ig_reels_avg_watch_time": 8804,
-    "ig_reels_video_view_total_time": 16385785
+    "ig_reels_avg_watch_time": 8837,
+    "ig_reels_video_view_total_time": 16570239
    }
   },
   {
@@ -59,7 +59,7 @@
    "permalink": "https://www.instagram.com/reel/DgfgvGBhtSQ/",
    "timestamp": "2026-12-03T16:02:20+0000",
    "insights": {
-    "views": 512,
+    "views": 513,
     "reach": 412,
     "likes": 3,
     "comments": 0,
@@ -80,15 +80,15 @@
    "permalink": "https://www.instagram.com/reel/Dgc6naRhk6B/",
    "timestamp": "2026-12-02T15:50:55+0000",
    "insights": {
-    "views": 2519,
+    "views": 2523,
     "reach": 2210,
     "likes": 16,
     "comments": 0,
     "shares": 1,
     "saved": 7,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 9284,
-    "ig_reels_video_view_total_time": 20759416
+    "ig_reels_avg_watch_time": 9280,
+    "ig_reels_video_view_total_time": 20761228
    }
   },
   {
@@ -158,21 +158,21 @@
    "id": "18094485287216441",
    "caption": "İngilizcede “Let's call it a day” ne demek? “Günü arayalım” değil! 😅",
    "comments_count": 0,
-   "like_count": 15,
+   "like_count": 16,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/DgS8K2zADpu/",
    "timestamp": "2026-11-28T18:51:58+0000",
    "insights": {
-    "views": 1568,
-    "reach": 1247,
-    "likes": 15,
+    "views": 1569,
+    "reach": 1249,
+    "likes": 16,
     "comments": 0,
     "shares": 7,
     "saved": 18,
-    "total_interactions": 40,
-    "ig_reels_avg_watch_time": 4667,
-    "ig_reels_video_view_total_time": 6053924
+    "total_interactions": 41,
+    "ig_reels_avg_watch_time": 4665,
+    "ig_reels_video_view_total_time": 6056242
    }
   },
   {
@@ -1645,10 +1645,198 @@
   }
  ],
  "online_followers": {
-  "data": [],
+  "data": [
+   {
+    "id": "17841416860945444/insights/online_followers/lifetime",
+    "name": "online_followers",
+    "period": "lifetime",
+    "values": [
+     {
+      "value": {
+       "0": 42,
+       "1": 43,
+       "2": 43,
+       "3": 40,
+       "4": 44,
+       "5": 51,
+       "6": 53,
+       "7": 51,
+       "8": 64,
+       "9": 51,
+       "10": 62,
+       "11": 61,
+       "12": 59,
+       "13": 41,
+       "14": 27,
+       "15": 15,
+       "16": 10,
+       "17": 7,
+       "18": 6,
+       "19": 8,
+       "20": 32,
+       "21": 36,
+       "22": 37,
+       "23": 35
+      },
+      "end_time": "2026-11-30T08:00:00+0000"
+     },
+     {
+      "value": {
+       "0": 38,
+       "1": 47,
+       "2": 37,
+       "3": 47,
+       "4": 47,
+       "5": 55,
+       "6": 53,
+       "7": 56,
+       "8": 60,
+       "9": 52,
+       "10": 60,
+       "11": 62,
+       "12": 53,
+       "13": 43,
+       "14": 22,
+       "15": 12,
+       "16": 11,
+       "17": 6,
+       "18": 9,
+       "19": 14,
+       "20": 25,
+       "21": 35,
+       "22": 33,
+       "23": 34
+      },
+      "end_time": "2026-12-01T08:00:00+0000"
+     },
+     {
+      "value": {
+       "0": 45,
+       "1": 35,
+       "2": 40,
+       "3": 39,
+       "4": 49,
+       "5": 49,
+       "6": 57,
+       "7": 58,
+       "8": 62,
+       "9": 55,
+       "10": 65,
+       "11": 64,
+       "12": 59,
+       "13": 35,
+       "14": 29,
+       "15": 17,
+       "16": 10,
+       "17": 10,
+       "18": 11,
+       "19": 14,
+       "20": 27,
+       "21": 36,
+       "22": 36,
+       "23": 46
+      },
+      "end_time": "2026-12-02T08:00:00+0000"
+     },
+     {
+      "value": {
+       "0": 38,
+       "1": 42,
+       "2": 40,
+       "3": 43,
+       "4": 41,
+       "5": 48,
+       "6": 58,
+       "7": 54,
+       "8": 58,
+       "9": 57,
+       "10": 59,
+       "11": 58,
+       "12": 60,
+       "13": 40,
+       "14": 32,
+       "15": 15,
+       "16": 13,
+       "17": 9,
+       "18": 10,
+       "19": 11,
+       "20": 27,
+       "21": 35,
+       "22": 34,
+       "23": 35
+      },
+      "end_time": "2026-12-03T08:00:00+0000"
+     },
+     {
+      "value": {
+       "0": 40,
+       "1": 37,
+       "2": 38,
+       "3": 38,
+       "4": 41,
+       "5": 49,
+       "6": 51,
+       "7": 55,
+       "8": 57,
+       "9": 57,
+       "10": 62,
+       "11": 62,
+       "12": 54,
+       "13": 50,
+       "14": 37,
+       "15": 20,
+       "16": 12,
+       "17": 9,
+       "18": 6,
+       "19": 13,
+       "20": 20,
+       "21": 25,
+       "22": 32,
+       "23": 35
+      },
+      "end_time": "2026-12-04T08:00:00+0000"
+     },
+     {
+      "value": {
+       "0": 45,
+       "1": 47,
+       "2": 38,
+       "3": 44,
+       "4": 45,
+       "5": 51,
+       "6": 49,
+       "7": 51,
+       "8": 56,
+       "9": 52,
+       "10": 58,
+       "11": 59,
+       "12": 56,
+       "13": 49,
+       "14": 39,
+       "15": 26,
+       "16": 13,
+       "17": 9,
+       "18": 5,
+       "19": 8,
+       "20": 16,
+       "21": 18,
+       "22": 29,
+       "23": 41
+      },
+      "end_time": "2026-12-05T08:00:00+0000"
+     },
+     {
+      "value": {},
+      "end_time": "2026-12-06T08:00:00+0000"
+     }
+    ],
+    "title": "Çevrimiçi Takipçiler",
+    "description": "Belirtilen süre boyunca bu profilin çevrimiçi olan takipçilerinin toplam sayısı"
+   }
+  ],
   "paging": {
-   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1795366171&until=1795970971",
-   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1796575773&until=1797180573"
+   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1795387899&until=1795992699",
+   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1796597501&until=1797202301"
   }
  },
  "daily": {
@@ -1771,20 +1959,434 @@
       "end_time": "2026-12-05T08:00:00+0000"
      },
      {
-      "value": 141,
+      "value": 213,
       "end_time": "2026-12-06T08:00:00+0000"
      }
     ],
     "title": "Erişim",
     "description": "İşletme Hesabının medya objelerinin tekil olarak toplam kaç kez görüntülendiği"
+   },
+   {
+    "id": "17841416860945444/insights/follower_count/day",
+    "name": "follower_count",
+    "period": "day",
+    "values": [
+     {
+      "value": 1,
+      "end_time": "2026-11-08T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-09T08:00:00+0000"
+     },
+     {
+      "value": 1,
+      "end_time": "2026-11-10T08:00:00+0000"
+     },
+     {
+      "value": 2,
+      "end_time": "2026-11-11T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-12T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-13T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-14T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-15T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-16T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-17T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-18T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-19T08:00:00+0000"
+     },
+     {
+      "value": 3,
+      "end_time": "2026-11-20T08:00:00+0000"
+     },
+     {
+      "value": 14,
+      "end_time": "2026-11-21T08:00:00+0000"
+     },
+     {
+      "value": 2,
+      "end_time": "2026-11-22T08:00:00+0000"
+     },
+     {
+      "value": 4,
+      "end_time": "2026-11-23T08:00:00+0000"
+     },
+     {
+      "value": 2,
+      "end_time": "2026-11-24T08:00:00+0000"
+     },
+     {
+      "value": 4,
+      "end_time": "2026-11-25T08:00:00+0000"
+     },
+     {
+      "value": 1,
+      "end_time": "2026-11-26T08:00:00+0000"
+     },
+     {
+      "value": 1,
+      "end_time": "2026-11-27T08:00:00+0000"
+     },
+     {
+      "value": 12,
+      "end_time": "2026-11-28T08:00:00+0000"
+     },
+     {
+      "value": 5,
+      "end_time": "2026-11-29T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-11-30T08:00:00+0000"
+     },
+     {
+      "value": 1,
+      "end_time": "2026-12-01T08:00:00+0000"
+     },
+     {
+      "value": 1,
+      "end_time": "2026-12-02T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-03T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-04T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-05T08:00:00+0000"
+     },
+     {
+      "value": 0,
+      "end_time": "2026-12-06T08:00:00+0000"
+     }
+    ],
+    "title": "Takipçi Sayısı",
+    "description": "Bu profili takip eden toplam tekil hesap sayısı"
    }
   ],
   "paging": {
-   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1791564571&until=1794070171",
-   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1796575773&until=1799081373"
+   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1791586299&until=1794091899",
+   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1796597501&until=1799103101"
   }
  },
  "demographics": {
-  "data": []
+  "data": [
+   {
+    "id": "17841416860945444/insights/follower_demographics/lifetime",
+    "name": "follower_demographics",
+    "period": "lifetime",
+    "title": "Takipçilerin demografik özellikleri",
+    "description": "Ülke, şehir ve cinsiyet dağılımı dahil olmak üzere takipçilerin demografik özellikleri.",
+    "total_value": {
+     "breakdowns": [
+      {
+       "dimension_keys": [
+        "city"
+       ],
+       "results": [
+        {
+         "dimension_values": [
+          "Webster, Texas"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Potsdam, Brandenburg"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Erdemli, Mersin Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Eskisehir, Eskişehir Province"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Adana, Adana Province"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Incili, Sakarya Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Izmir, İzmir Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Sogutlu, Trabzon Province"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Izmit, Kocaeli Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Yalıkavak, Muğla Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Turunçova, Antalya Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Malatya, Malatya Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Mersin, Mersin Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Kalkancı, Samsun Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Iskenderun, Hatay Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Kars, Kars Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Cizre, Şırnak Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Denizli, Denizli Province"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Melbourne, Victoria"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Kahramanmaras, Kahramanmaraş Province"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Baku, Baku"
+         ],
+         "value": 3
+        },
+        {
+         "dimension_values": [
+          "Kesan, Edirne Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Diyarbakır, Diyarbakır Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Karadenizereglisi, Zonguldak Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Manisa, Manisa Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Nevshehr, Nevşehir Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Konya, Konya Province"
+         ],
+         "value": 2
+        },
+        {
+         "dimension_values": [
+          "Istanbul, Istanbul Province"
+         ],
+         "value": 17
+        },
+        {
+         "dimension_values": [
+          "Tekirdag, Tekirdağ Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Antalya, Antalya Province"
+         ],
+         "value": 3
+        },
+        {
+         "dimension_values": [
+          "Ankara, Ankara Province"
+         ],
+         "value": 13
+        },
+        {
+         "dimension_values": [
+          "Igdır, Iğdır Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Bursa, Bursa Province"
+         ],
+         "value": 3
+        },
+        {
+         "dimension_values": [
+          "Bayat, Afyonkarahisar Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Serdivan, Sakarya Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Çaycuma, Zonguldak Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Akyurt, Ankara Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Tehran, Tehran Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "New York, New York"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Sivas, Sivas Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Tarsus, Mersin Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Erzurum, Erzurum Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Bremen, Bremen"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Imroz, Çanakkale Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Bismil, Diyarbakır Province"
+         ],
+         "value": 1
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ]
  }
 }
