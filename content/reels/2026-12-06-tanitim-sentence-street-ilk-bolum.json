@@ -30,5 +30,11 @@
     "#sentencestreet"
   ],
   "caption": "Sentence Street: İngilizce cümle kurmayı oynayarak öğren",
-  "video": "media/reels/2026-12-06-tanitim-sentence-street-ilk-bolum.mp4"
+  "video": "media/reels/2026-12-06-tanitim-sentence-street-ilk-bolum.mp4",
+  "youtube": {
+    "video_id": "b75dHePMTxs",
+    "url": "https://youtube.com/shorts/b75dHePMTxs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T17:59:31+00:00"
+  }
 }
