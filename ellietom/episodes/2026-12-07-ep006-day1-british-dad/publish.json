@@ -1,0 +1,34 @@
+{
+ "instagram": {
+  "status": "error",
+  "error": "IG container: {\"error\": {\"message\": \"Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"error_subcode\": 2207081, \"is_transient\": false, \"error_user_msg\": \"Instagram hesabı, deneme Reels videoları oluşturmak için deneme Reels videosu takipçi koşulunu karşılamıyor.\", \"error_user_title\": \"Deneme Reels Videosu İçin Yeterince Takipçi Yok\", \"fbtrace_id\": \"Ascmc",
+  "at_utc": "2026-12-07T17:10:31Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "3247983098723820",
+  "url": "https://www.facebook.com/reel/3247983098723820",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-07T17:10:42Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7716610566208030772",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "\"You alright?\" means HI in British English 🇬🇧 he answered it… to her dad 😭 Day 1/30 in London. \"I'm fine\" or \"Yes, I'm good\"? (neither 😅) what do you say back? 👇 #britishenglish #learnenglish #englishphrases #ukslang #londonlife",
+  "at_utc": "2026-12-07T17:10:46Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "EYMPEmpjDIo",
+  "url": "https://youtube.com/shorts/EYMPEmpjDIo",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "{\"error\": {\"code\": 409, \"message\": \"The operation was aborted.\", \"errors\": [{\"domain\": \"youtube.CoreErrorDomain\", \"reason\": \"SERVICE_UNAVAILABLE\"}], \"status\": \"",
+  "at_utc": "2026-12-07T17:10:52Z",
+  "by": "github"
+ }
+}
