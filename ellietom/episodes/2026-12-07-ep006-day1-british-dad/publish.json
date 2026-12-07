@@ -1,8 +1,11 @@
 {
  "instagram": {
-  "status": "error",
-  "error": "IG container: {\"error\": {\"message\": \"Application does not have permission for this action\", \"code\": 10, \"type\": \"OAuthException\", \"error_subcode\": 2207081, \"is_transient\": false, \"error_user_msg\": \"Instagram hesabı, deneme Reels videoları oluşturmak için deneme Reels videosu takipçi koşulunu karşılamıyor.\", \"error_user_title\": \"Deneme Reels Videosu İçin Yeterince Takipçi Yok\", \"fbtrace_id\": \"Ascmc",
-  "at_utc": "2026-12-07T17:10:31Z",
+  "status": "published",
+  "media_id": "18146121412612232",
+  "permalink": "https://www.instagram.com/reel/Dgp8KeShyeH/",
+  "timestamp": "2026-12-07T17:14:17+0000",
+  "trial": null,
+  "at_utc": "2026-12-07T17:14:24Z",
   "by": "github"
  },
  "facebook": {
