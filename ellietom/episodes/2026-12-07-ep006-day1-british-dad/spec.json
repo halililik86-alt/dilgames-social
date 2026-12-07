@@ -1,0 +1,182 @@
+{
+ "episode_no": 6,
+ "series": "Day 1/30 · London",
+ "slot": "A",
+ "date": "2026-12-07 19:47 TR (A hattı)",
+ "slug": "day1-british-parents",
+ "title": "Day 1 — Meeting My British Girlfriend's Parents",
+ "format": "romantic culture-shock comedy (ESL + native), British English codes, 1.6 s save flash",
+ "dm": {
+  "keyword": "BRIT",
+  "message": "Your British English Decoder 🇬🇧\n• \"You alright?\" = Hi (say: \"Yeah, you?\")\n• \"Quite bold\" = I hate it\n• \"Very interesting\" = Worst idea\n• \"We must do this again sometime\" = Never\nTest yourself with a free English game: https://dilgames.app/en/?ref=ellietom"
+ },
+ "absurd": {
+  "used": false
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Dad",
+   "text": "You alright?",
+   "t0": 0.06,
+   "t1": 0.73
+  },
+  {
+   "id": "L02",
+   "speaker": "Tom",
+   "text": "Honestly? My flight was delayed, my back hurts, and—",
+   "t0": 1.09,
+   "t1": 4.54
+  },
+  {
+   "id": "L03",
+   "speaker": "Ellie",
+   "text": "\"You alright?\" just means \"Hi\"! Don't answer it!",
+   "t0": 4.7,
+   "t1": 7.48
+  },
+  {
+   "id": "L04",
+   "speaker": "Tom",
+   "text": "At least he likes me. He said my jacket is \"quite bold\"… and my idea is \"very interesting\"!",
+   "t0": 7.8,
+   "t1": 13.49
+  },
+  {
+   "id": "L05",
+   "speaker": "Ellie",
+   "text": "Oh no. \"Quite bold\"? He hates it. \"Very interesting\"? Worst idea ever.",
+   "t0": 13.94,
+   "t1": 18.06
+  },
+  {
+   "id": "L06",
+   "speaker": "Dad",
+   "text": "Lovely meeting you, Tom. We must do this again sometime.",
+   "t0": 18.42,
+   "t1": 21.65
+  },
+  {
+   "id": "L07",
+   "speaker": "Tom",
+   "text": "Yes! He wants to see me again!",
+   "t0": 21.97,
+   "t1": 24.01
+  },
+  {
+   "id": "L08",
+   "speaker": "Ellie",
+   "text": "Sweetheart… \"sometime\" means never.",
+   "t0": 24.33,
+   "t1": 27.05
+  },
+  {
+   "id": "L09",
+   "speaker": "Tom",
+   "text": "So what do I say? \"I'm fine\"? Or \"Yes, I'm good\"?",
+   "t0": 27.41,
+   "t1": 31.19
+  },
+  {
+   "id": "L10",
+   "speaker": "Ellie",
+   "text": "Neither. Survive till Day 2.",
+   "t0": 31.49,
+   "t1": 33.29
+  }
+ ],
+ "hook": "Tom answers \"You alright?\" with his whole life story — in front of her dad.",
+ "rule": "In British English \"You alright?\" is a greeting (= Hi). Answer: \"Yeah, you?\"",
+ "trap": "\"You alright?\" — \"I'm fine\" or \"Yes, I'm good\"? (Ellie: Neither.) What do YOU say back?",
+ "experiment": {
+  "variable": "format",
+  "A": "teacher-corrects-student sitcom / quiz",
+  "B": "story comedy with stakes + cumulative decoder card",
+  "metric": "shares/reach, saves/reach, avg watch time"
+ },
+ "kaizen": {
+  "benchmark_episode": "2026-12-02-q001-im-boring",
+  "applied_lessons": [
+   "L1 dialogue -20 dBFS",
+   "L12 cards never cover faces",
+   "L26 save-worthy cheat sheet (decoder)",
+   "L27 one-tap personal comment question",
+   "no teacher role (user feedback 2026-12-07)"
+  ],
+  "how_we_beat_it": "Story with stakes and a punchline instead of a correction; dual audience (learners save the decoder, Brits comment the right answer)."
+ },
+ "captions": {
+  "instagram": "What does \"You alright?\" mean in British English? 🇬🇧 (Spoiler: it's not a question.)\nDay 1 in London: Tom meets Ellie's dad… and answers it. Honestly. 😭\n\nSave this British English decoder 📌\n• \"You alright?\" = Hi → reply \"Yeah, you?\"\n• \"Quite bold\" = I hate it\n• \"Very interesting\" = worst idea ever\n• \"We must do this again sometime\" = never\n\n\"I'm fine\" or \"Yes, I'm good\"? Ellie says neither 😅 What do YOU say back?\nComment BRIT + your answer and I'll DM you the full decoder + a free English game 👇\n\nEllie & Tom · Day 1/30 in London — follow for Day 2.\n\n#britishenglish #learnenglish #englishphrases #ukculture #englishcomedy",
+  "facebook": "\"You alright?\" is NOT a question in Britain 🇬🇧😭\nTom's first day with Ellie's British dad… and he answered it with his whole life story.\n\nBritish English phrases & what they really mean:\n• \"You alright?\" = Hi → reply \"Yeah, you?\"\n• \"Quite bold\" = I hate it\n• \"Very interesting\" = worst idea ever\n• \"We must do this again sometime\" = never\n\nBe honest: what would YOU say back to \"You alright?\" 👇\nTag a friend who would answer it honestly 😂\n\nNew episode of Ellie & Tom every day — Day 1/30 in London.\nPractise real English free: https://dilgames.app/en/?ref=ellietom_fb\n\n#BritishEnglish #LearnEnglish #EnglishComedy",
+  "youtube": {
+   "title": "What \"You alright?\" Really Means in British English #shorts",
+   "description": "What does \"You alright?\" mean in British English? It's a greeting, not a question — it just means \"Hi\". The polite reply is \"Yeah, you?\". In this animated comedy short, Tom meets his girlfriend Ellie's British dad on Day 1 in London… and answers it honestly.\n\nBritish English phrases and what they really mean:\n• \"You alright?\" = Hi — reply \"Yeah, you?\"\n• \"Quite bold\" = I hate it\n• \"Very interesting\" = worst idea ever\n• \"We must do this again sometime\" = never\n\nWhich reply would you use: \"I'm fine\", \"Yes, I'm good\" or \"Yeah, you?\" Tell us in the comments.\n\nAbout the series: Ellie & Tom is an animated English-learning comedy. Tom moves to London with textbook English; Ellie, a Londoner, decodes real British English — polite phrases, idioms and the things British people say but don't mean. Day 1/30 in London. New episode every day.\n\nCharacters and video are AI-generated (animated, fictional).\nPractise free: https://dilgames.app/en/?ref=ellietom_yt\n\n#shorts #britishenglish #learnenglish",
+   "tags": [
+    "you alright meaning",
+    "what does you alright mean",
+    "british english",
+    "british phrases",
+    "british english phrases",
+    "learn english",
+    "english comedy",
+    "british slang",
+    "what british people really mean",
+    "english speaking practice",
+    "esl",
+    "english phrases",
+    "uk culture",
+    "ellie and tom",
+    "meeting british parents"
+   ]
+  },
+  "tiktok": "\"You alright?\" means HI in British English 🇬🇧 he answered it… to her dad 😭 Day 1/30 in London. \"I'm fine\" or \"Yes, I'm good\"? (neither 😅) what do you say back? 👇 #britishenglish #learnenglish #englishphrases #ukslang #londonlife"
+ },
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "playlist": "Ellie & Tom · Day 1–30 in London",
+ "renderforest_credits_spent": 0,
+ "status": "approved",
+ "duration_s": 34.29,
+ "ig_thumb_offset_ms": 300,
+ "pinned_comment": {
+  "instagram": "\"I'm fine\" or \"Yes, I'm good\"? Ellie says neither 😅 What do YOU reply to \"You alright?\" Comment BRIT + your answer and I'll DM you the British decoder 🇬🇧",
+  "facebook": "Brits, settle this 👇 What do you ACTUALLY reply to \"You alright?\"",
+  "youtube": "Brits, settle this 👇 What do you actually reply to \"You alright?\" Best answer gets pinned for Day 2!",
+  "tiktok": "brits settle this 👇 what do you ACTUALLY say back to \"you alright?\""
+ },
+ "preview": {
+  "r1": "39/55 yayınlama",
+  "r2": "44/60 yayınlama",
+  "r3": "47/60 yayınla-düzeltmeyle (şampiyon 45/60); r3 düzeltmeleri uygulandı: Ellie +4 dB, açılış 1,48 sn kırpıldı, decoder notu, sabit yorum, altyazı kesimleri, nefes payları",
+  "r4": "bekliyor (yeni sahneleme)",
+  "v4": "rapor (10 ajan, v3=6.9/10) uygulandı: kanca kutusu/zil yok, decoder kartı yerine 1,6 sn SAVE flaşı, \"very interesting\" kurulumu, fısıltı yakın planda (baba kadraj dışı), \"Oh no\" punch-in, iki yanlış şıklı tuzak, CTA yalnız açıklama/sabit yorumda, takip rozeti, yumuşak foley + stereo oda, bozuk son kare kesildi, kapak yazısı ~190 px yukarı",
+  "v4_report": "8.8/10 · Yayına hazır (Trial). v4.1 rötuşları: son kare göz açık kurnaz gülümsemede biter, SAVE kartı 30 px yukarı + altyazı boşluğu, rozet platformdan bağımsız \"Ellie & Tom · Follow\" (IG ellieandtom.english, YT ellie.and.tom.english, TikTok ellie.tom.english farklı)"
+ },
+ "assets": {
+  "frames": {
+   "M_master": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/et-audio-day1/g_M_master.jpg",
+   "S_DAD3": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/et-audio-day1/g_S_DAD3.jpg",
+   "S_COUPLE2": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/et-audio-day1/g_S_COUPLE2.jpg",
+   "E_WHISPER": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/et-audio-day1/g_E_WHISPER.jpg",
+   "E_EMPTY2": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/et-audio-day1/g_E_EMPTY2.jpg",
+   "E_TOMCAM": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/et-audio-day1/g_E_TOMCAM.jpg",
+   "E_ELLIECAM": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/et-audio-day1/g_E_ELLIECAM.jpg"
+  },
+  "dad_voice": "ElevenLabs George (JBFqnCBsd6RMkjVDRZzb)",
+  "ellie_voice": "Beth (zH7TN9vEZAsEway9xWev)",
+  "tom_voice": "Killian (Whez8hBysHW6IVGRgjGA)",
+  "image_model": "Gemini API gemini-3.1-flash-image-preview (Nano Banana 2), all reverse angles derived from one master frame"
+ },
+ "ig_trial": "SS_PERFORMANCE",
+ "approved_by": "kullanıcı 2026-12-07 15:27 (\"bu videoyu … planla\")",
+ "ig_cover_url": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/main/ellietom/episodes/2026-12-07-ep006-day1-british-dad/cover.jpg"
+}

@@ -1,0 +1,78 @@
+{
+ "pass": true,
+ "checks": {
+  "format_1080x1920": {
+   "pass": true,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 34.3,
+   "audio": true
+  },
+  "length": {
+   "pass": true,
+   "dur": 34.3,
+   "limits": [
+    18,
+    55
+   ]
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.1,
+   "true_peak": -2.2
+  },
+  "no_long_gaps": {
+   "pass": true,
+   "max_gap": 0.451146
+  },
+  "line_snr": {
+   "pass": true,
+   "worst_three": [
+    [
+     31.4,
+     "L09"
+    ],
+    [
+     32.5,
+     "L02"
+    ],
+    [
+     32.6,
+     "L06"
+    ]
+   ]
+  },
+  "transcript_match": {
+   "pass": true,
+   "ratio": 0.936,
+   "heard": " You all right?  Honestly, my flight was delayed, my back hurts, and...  You're right! It just means high! Don't answer it!  At least he likes me. He said my jacket is quite bold, and my idea is very interesting.  Oh no, quite bold? He hates it. Very interesting. Worst idea ever.  Lovely meeting you, Tom. We must do this again sometime.  Yes! He wants to see me again!  Sweetheart, sometime means n"
+  },
+  "cover": {
+   "pass": true,
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  "dm_cta": {
+   "pass": true,
+   "keyword": "BRIT"
+  },
+  "captions": {
+   "pass": true,
+   "ig_hashtags": 5,
+   "yt_title_len": 59
+  },
+  "kaizen_delta": {
+   "pass": true,
+   "applied": [
+    "L1 dialogue -20 dBFS",
+    "L12 cards never cover faces",
+    "L26 save-worthy cheat sheet (decoder)",
+    "L27 one-tap personal comment question",
+    "no teacher role (user feedback 2026-12-07)"
+   ]
+  }
+ }
+}
