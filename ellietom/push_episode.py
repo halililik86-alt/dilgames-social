@@ -18,7 +18,7 @@ import argparse, json, os, pathlib, shutil, subprocess, sys, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent
 REPO = ROOT.parent
-SMALL = ("spec.json", "gate.json", "publish.json", "cover.jpg")
+SMALL = ("spec.json", "gate.json", "publish.json", "cover.jpg", "cover_yt.jpg", "cover_fb.jpg", "cover_tt.jpg")
 
 
 def run(*a, cwd=REPO, check=True):

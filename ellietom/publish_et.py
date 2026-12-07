@@ -69,6 +69,8 @@ def ig_publish(ep, spec, dry):
             "access_token": tok}
     if spec.get("ig_thumb_offset_ms") is not None:
         form["thumb_offset"] = str(int(spec["ig_thumb_offset_ms"]))
+    if spec.get("ig_cover_url"):   # Reels cover image (public URL); overrides thumb_offset on Instagram
+        form["cover_url"] = spec["ig_cover_url"]
     trial = spec.get("ig_trial")   # Trial Reel: shown to non-followers first; "MANUAL" or "SS_PERFORMANCE"
     if trial:
         if trial not in ("MANUAL", "SS_PERFORMANCE"):
@@ -124,7 +126,22 @@ def fb_publish(ep, spec, dry):
                                                                "description": cap, "access_token": tok})
     if st != 200 or not js3.get("success", True):
         raise RuntimeError("FB finish: " + scrub(js3))
-    return {"status": "published", "video_id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
+    out = {"status": "published", "video_id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
+    cover = spec["files"].get("cover_fb") or spec["files"].get("cover")
+    if cover and (ep / cover).exists():
+        try:
+            bnd = "etb" + str(int(time.time() * 1000))
+            parts = [f'--{bnd}\r\nContent-Disposition: form-data; name="is_preferred"\r\n\r\ntrue\r\n'.encode(),
+                     f'--{bnd}\r\nContent-Disposition: form-data; name="access_token"\r\n\r\n{tok}\r\n'.encode(),
+                     f'--{bnd}\r\nContent-Disposition: form-data; name="source"; filename="cover.jpg"\r\n'
+                     f'Content-Type: image/jpeg\r\n\r\n'.encode() + (ep / cover).read_bytes() + b"\r\n",
+                     f"--{bnd}--\r\n".encode()]
+            st, js4, _ = http("POST", f"{GRAPH}/{vid}/thumbnails", b"".join(parts),
+                              {"Content-Type": f"multipart/form-data; boundary={bnd}"})
+            out["thumbnail"] = "ok" if st == 200 else scrub(js4)[:160]
+        except Exception as e:
+            out["thumbnail"] = "hata: " + scrub(str(e))[:160]
+    return out
 
 
 # ---------------- YouTube ----------------
@@ -177,7 +194,7 @@ def yt_publish(ep, spec, dry, publish_at):
     vid = js["id"]
     out = {"status": "scheduled" if publish_at else "published", "video_id": vid,
            "url": f"https://youtube.com/shorts/{vid}", "publish_at": publish_at}
-    cover = spec["files"].get("cover")
+    cover = spec["files"].get("cover_yt") or spec["files"].get("cover")
     if cover and (ep / cover).exists():
         st, js, _ = http("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
                          (ep / cover).read_bytes(), {**h, "Content-Type": "image/jpeg"})
