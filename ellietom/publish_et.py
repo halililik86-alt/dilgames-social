@@ -69,6 +69,11 @@ def ig_publish(ep, spec, dry):
             "access_token": tok}
     if spec.get("ig_thumb_offset_ms") is not None:
         form["thumb_offset"] = str(int(spec["ig_thumb_offset_ms"]))
+    trial = spec.get("ig_trial")   # Trial Reel: shown to non-followers first; "MANUAL" or "SS_PERFORMANCE"
+    if trial:
+        if trial not in ("MANUAL", "SS_PERFORMANCE"):
+            raise ValueError("ig_trial must be MANUAL or SS_PERFORMANCE")
+        form["trial_params"] = json.dumps({"graduation_strategy": trial})
     st, js, _ = http("POST", f"{GRAPH}/{uid}/media", form)
     if st != 200:
         raise RuntimeError("IG container: " + scrub(js))
@@ -94,7 +99,8 @@ def ig_publish(ep, spec, dry):
         raise RuntimeError("IG publish: " + scrub(js4))
     mid = js4["id"]
     st, js5, _ = http("GET", f"{GRAPH}/{mid}?fields=permalink,timestamp&access_token={tok}")
-    return {"status": "published", "media_id": mid, "permalink": js5.get("permalink"), "timestamp": js5.get("timestamp")}
+    return {"status": "published", "media_id": mid, "permalink": js5.get("permalink"), "timestamp": js5.get("timestamp"),
+            "trial": trial or None}
 
 
 # ---------------- Facebook Page Reels ----------------
