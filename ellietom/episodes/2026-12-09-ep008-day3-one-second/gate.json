@@ -1,0 +1,79 @@
+{
+ "pass": true,
+ "checks": {
+  "format_1080x1920": {
+   "pass": true,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 37.44,
+   "audio": true
+  },
+  "length": {
+   "pass": true,
+   "dur": 37.44,
+   "limits": [
+    18,
+    55
+   ]
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.2,
+   "true_peak": -2.5
+  },
+  "no_long_gaps": {
+   "pass": true,
+   "max_gap": 1.05444
+  },
+  "line_snr": {
+   "pass": true,
+   "worst_three": [
+    [
+     29.4,
+     "L16"
+    ],
+    [
+     29.6,
+     "L10"
+    ],
+    [
+     30.2,
+     "L11"
+    ]
+   ]
+  },
+  "transcript_match": {
+   "pass": true,
+   "ratio": 1.0,
+   "heard": " Give me one second.  Time's up.  Tom, one second does not mean one second.  Then why did you say one second?  It's English.  One second means five minutes.  Okay, then what does five minutes mean?  Twenty minutes.  Your language is a scam.  Wait, Sarah just texted I'm on my way.  Oh, great. So she's in the shower.  She is on her way in the shower?  Yes. And when she says I'm outside,  she is putt"
+  },
+  "cover": {
+   "pass": true,
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  "dm_cta": {
+   "pass": true,
+   "keyword": null
+  },
+  "captions": {
+   "pass": true,
+   "ig_hashtags": 4,
+   "yt_title_len": 52
+  },
+  "kaizen_delta": {
+   "pass": true,
+   "applied": [
+    "Day 2 formülü: tek mekân + tırmanan replikler + son kelimede patlama",
+    "paylaşım hedefli açıklama (\"send this to…\")",
+    "L41 tek kısa çeviri kartı",
+    "L43 hardal sadece Ellie",
+    "L44 foley sadece görünen nesne (kapı, telefon)",
+    "Nano Banana 3 ile kareler (Nano Banana 2 yakın planı tutturamadı)"
+   ]
+  }
+ }
+}
