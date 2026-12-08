@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "18108594974008574",
+  "permalink": "https://www.instagram.com/reel/Dgsi07XvYrw/",
+  "timestamp": "2026-12-08T17:30:37+0000",
+  "trial": null,
+  "at_utc": "2026-12-08T17:30:44Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1197459922852447",
+  "url": "https://www.facebook.com/reel/1197459922852447",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-08T17:30:54Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7716986859557226504",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "he tried to be romantic in A1 english 😭 never say \"cheap\" or \"easy\" to your girlfriend… wait for the last word 💀 day 2/30 in london #learnenglish #englishmistakes #englishcomedy #englishvocabulary #esl",
+  "at_utc": "2026-12-08T17:30:58Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "sEoP8zwtSy0",
+  "url": "https://youtube.com/shorts/sEoP8zwtSy0",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-08T17:31:07Z",
+  "by": "github"
+ }
+}
