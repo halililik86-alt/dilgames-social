@@ -1,0 +1,77 @@
+{
+ "pass": true,
+ "checks": {
+  "format_1080x1920": {
+   "pass": true,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 32.11,
+   "audio": true
+  },
+  "length": {
+   "pass": true,
+   "dur": 32.11,
+   "limits": [
+    18,
+    55
+   ]
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.2,
+   "true_peak": -2.4
+  },
+  "no_long_gaps": {
+   "pass": true,
+   "max_gap": 1.1274
+  },
+  "line_snr": {
+   "pass": true,
+   "worst_three": [
+    [
+     28.8,
+     "L10"
+    ],
+    [
+     30.0,
+     "L04"
+    ],
+    [
+     30.1,
+     "L02"
+    ]
+   ]
+  },
+  "transcript_match": {
+   "pass": true,
+   "ratio": 0.979,
+   "heard": " Tom! It's beautiful! Was it expensive?  No! Very cheap!  Cheap?  Yes! Like you! Easy!  No, no, wait! I mean, you are not expensive! You are free!  Tom, stop talking. Every word is making you single.  Please, what is the good word?  Not cheap, good price. Not easy, easy going. Not free, priceless.  Okay, try again. How much was it?  It was a good price because I got it for free from my ex."
+  },
+  "cover": {
+   "pass": true,
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  "dm_cta": {
+   "pass": true,
+   "keyword": null
+  },
+  "captions": {
+   "pass": true,
+   "ig_hashtags": 4,
+   "yt_title_len": 58
+  },
+  "kaizen_delta": {
+   "pass": true,
+   "applied": [
+    "L41 video ilk replikle açılıyor, kalıcı kart yok, 1 kısa SAY THIS INSTEAD kartı",
+    "L42 panik anlarında NOT smiling promptu",
+    "L43 hardal sadece Ellie, sabit kafe aksesuarları",
+    "L44 sentetik whoosh yok; foley sadece görünen kutu (snap)"
+   ]
+  }
+ }
+}
