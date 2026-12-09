@@ -176,6 +176,7 @@
  "notes": "Senaryodan çıkarılanlar: \"And I'm ready?\"/\"I am still looking for my shoes\" (süre). Ping-pong replikleri 1,08x; espri replikleri (Time's up / scam / I'm on my way / too fast) doğal hızda.",
  "date": "2026-12-09 19:47 TR (A hattı)",
  "approved_by": "kullanıcı 2026-12-09 01:24 (\"tamam yayın planına al\")",
- "ig_cover_url": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/main/ellietom/episodes/2026-12-09-ep008-day3-one-second/cover.jpg",
- "ig_trial": null
+ "ig_trial": null,
+ "ig_cover_url_unused": "https://raw.githubusercontent.com/halililik86-alt/dilgames-social/main/ellietom/episodes/2026-12-09-ep008-day3-one-second/cover.jpg",
+ "ig_note": "IG yüklemesi cover_url ile 2 kez ProcessingFailedError verdi; kapak URL olmadan deneniyor (2026-12-09 20:20)"
 }
