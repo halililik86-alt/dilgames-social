@@ -1,0 +1,34 @@
+{
+ "instagram": {
+  "status": "error",
+  "error": "IG upload: {\"debug_info\": {\"retriable\": false, \"type\": \"ProcessingFailedError\", \"message\": \"Request processing failed\"}}",
+  "at_utc": "2026-12-09T17:11:28Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1852090459373291",
+  "url": "https://www.facebook.com/reel/1852090459373291",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-09T17:11:39Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7717352995054372916",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "\"one second\" does NOT mean one second 😭 \"i'm on my way\" = in the shower… wait till tom learns it 💀 day 3/30 in london #learnenglish #englishphrases #englishcomedy #couplecomedy #esl",
+  "at_utc": "2026-12-09T17:11:48Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "ODjPaUGBkrE",
+  "url": "https://youtube.com/shorts/ODjPaUGBkrE",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-09T17:11:53Z",
+  "by": "github"
+ }
+}
