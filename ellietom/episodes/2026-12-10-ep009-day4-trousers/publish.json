@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "17891247036691326",
+  "permalink": "https://www.instagram.com/reel/Dgxq7RwybFW/",
+  "timestamp": "2026-12-10T17:17:35+0000",
+  "trial": null,
+  "at_utc": "2026-12-10T17:17:43Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1483634843133381",
+  "url": "https://www.facebook.com/reel/1483634843133381",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-10T17:17:56Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7717725756515829780",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "\"i like this trouser\" 😭 english logic: two legs = plural… so tom tried it on a chair 💀 day 4/30 in london #learnenglish #englishgrammar #englishcomedy #couplecomedy #esl",
+  "at_utc": "2026-12-10T17:18:00Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "pzRCbuh77Nc",
+  "url": "https://youtube.com/shorts/pzRCbuh77Nc",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-10T17:18:06Z",
+  "by": "github"
+ }
+}
