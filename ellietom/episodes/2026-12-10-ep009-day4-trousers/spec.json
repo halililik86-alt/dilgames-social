@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-10-ep009-day4-trousers",
+ "title": "These trousers",
+ "series": "Day 4/30 in London",
+ "status": "approved",
+ "episode_no": 9,
+ "format": "couple comedy, plural-logic chain, reversal ending (chair)",
+ "duration_s": 27.28,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Tom",
+   "text": "I like this trouser!",
+   "t0": 0.06,
+   "t1": 1.5
+  },
+  {
+   "id": "L02",
+   "speaker": "Ellie",
+   "text": "No— \"these trousers.\" It's plural.",
+   "t0": 1.72,
+   "t1": 4.1
+  },
+  {
+   "id": "L03",
+   "speaker": "Tom",
+   "text": "Why? It's ONE thing!",
+   "t0": 4.3,
+   "t1": 5.89
+  },
+  {
+   "id": "L04",
+   "speaker": "Ellie",
+   "text": "Well… it has two legs.",
+   "t0": 6.11,
+   "t1": 8.0
+  },
+  {
+   "id": "L05",
+   "speaker": "Tom",
+   "text": "Aha! So… \"these glasses\"?",
+   "t0": 8.22,
+   "t1": 10.43
+  },
+  {
+   "id": "L06",
+   "speaker": "Ellie",
+   "text": "Yes! Two lenses!",
+   "t0": 10.63,
+   "t1": 11.97
+  },
+  {
+   "id": "L07",
+   "speaker": "Tom",
+   "text": "Got it! I love these shirts!",
+   "t0": 12.45,
+   "t1": 14.64
+  },
+  {
+   "id": "L08",
+   "speaker": "Ellie",
+   "text": "No. That's ONE shirt.",
+   "t0": 15.26,
+   "t1": 17.51
+  },
+  {
+   "id": "L09",
+   "speaker": "Tom",
+   "text": "Two arms. Same rule.",
+   "t0": 17.75,
+   "t1": 18.99
+  },
+  {
+   "id": "L10",
+   "speaker": "Ellie",
+   "text": "Arms don't count! Only legs!",
+   "t0": 19.17,
+   "t1": 21.17
+  },
+  {
+   "id": "L11",
+   "speaker": "Tom",
+   "text": "Okay. I love these chairs.",
+   "t0": 21.47,
+   "t1": 24.3
+  },
+  {
+   "id": "L12",
+   "speaker": "Ellie",
+   "text": "…I need tea.",
+   "t0": 25.15,
+   "t1": 26.73
+  }
+ ],
+ "captions": {
+  "instagram": "Send this to someone who still says \"a trouser\" 😭\nEnglish logic: two legs = plural. Two arms = …apparently not.\n\nAlways plural (save it 📌):\n• trousers · jeans · shorts\n• glasses\n• scissors\n✅ \"these trousers\" / \"a pair of trousers\"\n❌ \"a trouser\"\n\nCan YOU explain why shirts don't count? 👇\n\nEllie & Tom · Day 4/30 in London — follow for Day 5.\n\n#learnenglish #englishgrammar #englishcomedy #realenglish",
+  "facebook": "\"I like this trouser!\" 😂 Tom tries to understand English plurals… and wins with logic.\n\nAlways plural in English (two joined parts):\n• trousers · jeans · shorts\n• glasses\n• scissors\n✅ \"these trousers\" / \"a pair of jeans\"\n\nTag the friend who says \"a trouser\" 😂\nEllie & Tom · Day 4/30 in London.\nFree 60-second English games: https://dilgames.app/en/?ref=ellietom_fb\n\n#LearnEnglish #EnglishGrammar #EnglishComedy",
+  "youtube": {
+   "title": "Why \"Trousers\" and Not \"A Trouser\"? 😭 Day 4 #shorts",
+   "description": "Why do we say \"trousers\" and never \"a trouser\"? In this animated comedy short, Tom learns that trousers, jeans and glasses are always plural… then uses the same logic on his shirt — and the chair.\n\nThe rule: things made of two joined parts are plural.\n• trousers / jeans / shorts (two legs)\n• glasses (two lenses)\n• scissors (two blades)\nSay \"these trousers\" or \"a pair of trousers\" — not \"a trouser\".\n\nCan you explain why shirts don't count? Tell us in the comments.\n\nDay 4/30 in London.\n\nAbout the series: Ellie & Tom is an animated English-learning comedy. Tom speaks textbook A1 English; Ellie, a Londoner, shows what real English sounds like — and what it really means.\n\nCharacters and video are AI-generated (animated, fictional).\nPractise free: https://dilgames.app/en/?ref=ellietom_yt\n\n#shorts #learnenglish #englishgrammar",
+   "tags": [
+    "trousers or trouser",
+    "plural nouns english",
+    "always plural nouns",
+    "pair of trousers",
+    "english grammar",
+    "real english",
+    "learn english",
+    "english comedy",
+    "everyday english",
+    "english for beginners",
+    "esl",
+    "couple comedy",
+    "ellie and tom",
+    "british english",
+    "english speaking practice"
+   ]
+  },
+  "tiktok": "\"i like this trouser\" 😭 english logic: two legs = plural… so tom tried it on a chair 💀 day 4/30 in london #learnenglish #englishgrammar #englishcomedy #couplecomedy #esl"
+ },
+ "pinned_comment": {
+  "instagram": "Tom here. A chair has four legs. So: \"I love these chairs.\" I am right. Who agrees with me? 👇",
+  "facebook": "Tom here. A chair has four legs. So: \"these chairs\". I am right 😌",
+  "youtube": "Tom here. A chair has four legs. So: \"I love these chairs.\" I am right. Who agrees with me? 👇",
+  "tiktok": "tom here. a chair has four legs. so: \"these chairs\". i am right 😌"
+ },
+ "ig_thumb_offset_ms": 300,
+ "playlist": "Ellie & Tom · Day 1–30 in London",
+ "dm": {
+  "keyword": null
+ },
+ "kaizen": {
+  "benchmark_episode": "2026-12-09-ep008-day3-one-second (15 saatte 1.398 izlenme, 17,1 sn ort. izleme, atlama %40,4, 2 paylaşım)",
+  "applied_lessons": [
+   "ilk saniyede replik + 1,5 sn üst kanca yazısı (\"English logic is broken 😭\")",
+   "süre 27.28 sn (Day 3: 37,4) — tamamlanma oranı için",
+   "döngüsel bitiş: \"…I need tea.\" → \"I like this trouser!\"",
+   "açıklamanın ilk satırında paylaşım çağrısı (\"Send this to…\")",
+   "L45 kareların çoğu iki kişilik (8/12)",
+   "L41 tek kısa kart (TWO PARTS = ALWAYS PLURAL), yüzleri kapatmıyor",
+   "L44 foley yalnız görünen nesne (kumaş, sandalye)",
+   "L46 Nano Banana 3, L47 maliyet önce",
+   "ses tasarımı sahneye göre (ElevenLabs SFX): fikir 'ding', plak cızırtısıyla müzik kesilmesi + sessizlik, panik pizzicato, kurnaz zafer nağmesi"
+  ],
+  "how_we_beat_it": "Day 3'ten 11 sn kısa, ilk karede konuşma + kanca yazısı: atlama oranını %30'un altına çekmek; mantık zinciri + ters köşe (sandalye) paylaşım için."
+ },
+ "notes": "Senaryo seçeneği a: \"pants\" yerine \"trousers\". Kural düzeltmesi: iki parçalı nesneler (\"Two lenses!\"). Ping-pong replikleri 1,08x; espri replikleri (L08, L10–L12) doğal hızda. L12 klibi bir kez yeniden üretildi (havada süzülen efekt vardı). Son sahne Tom'u arka planda (sandalyede kollarını kavuşturmuş) gösterecek şekilde yeniden üretildi (8 kredi).",
+ "date": "2026-12-10 19:47 TR (A hattı)",
+ "ig_cover_url": null,
+ "ig_trial": null,
+ "approved_by": "kullanıcı 2026-12-10 12:17 (\"tamam yayın planına al\")"
+}
