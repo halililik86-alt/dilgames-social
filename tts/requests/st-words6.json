@@ -1,0 +1,18 @@
+{
+  "lines": [
+    {
+      "id": "words-6",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[clear, friendly teacher voice] Full.\n\nTruth.\n\nLet.\n\nMake.\n\nQuick.\n\nQuestions.\n\nTest.\n\nLittle.\n\nHim.\n\nLend.\n\nBorrow.\n\nBored.\n\nTalk.\n\nInteresting.\n\nPlayer.\n\nTeam.\n\nGetting.\n\nTaking.\n\nOpening.",
+      "timestamps": true,
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    }
+  ]
+}

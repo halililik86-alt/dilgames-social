@@ -1,0 +1,264 @@
+{
+  "lines": [
+    {
+      "id": "L12-01",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] They were late for the last train.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-02",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] How much money do you need?",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-03",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] He said that the train was full.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-04",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] She told me the truth about it.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-05",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] Let me make a quick phone call.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-06",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] I need to do some work tonight.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-07",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] I have a few questions about the test.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-08",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] She has lived here since last summer.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-09",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] I have known him for ten years.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-10",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] Can you lend me your phone?",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-11",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] We have already bought the tickets.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-12",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] This is the station where we met.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-13",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] The film was so boring that I left.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-14",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] I was very interested in the talk.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-15",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] She is the best player on the team.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-16",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] If I were you, I would wait.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-17",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] I am used to getting up early.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-18",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] I would rather take the early train.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-19",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] Do you mind if I open the window?",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    },
+    {
+      "id": "L12-20",
+      "voice": "hpp4J3VqNfWAUOO0d1Us",
+      "text": "[warm, clear] You should have told me earlier.",
+      "model": [
+        "eleven_v4",
+        "eleven_v3"
+      ],
+      "language": "en",
+      "settings": {
+        "stability": 0.5
+      }
+    }
+  ]
+}
