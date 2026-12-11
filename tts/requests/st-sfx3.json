@@ -1,0 +1,19 @@
+{
+ "sfx": [
+  {
+   "id": "whistle-deep",
+   "text": "deep low-pitched steam locomotive horn, one long mellow blast from a big heavy engine, realistic, distant, not cartoonish",
+   "seconds": 1.6
+  },
+  {
+   "id": "whistle-bright",
+   "text": "high-pitched bright steam whistle of a small fast locomotive, one short sharp clean blast, realistic, not cartoonish",
+   "seconds": 1.0
+  },
+  {
+   "id": "whistle-double",
+   "text": "steam locomotive whistle, two short clean blasts in quick succession, realistic, distant, not cartoonish",
+   "seconds": 1.5
+  }
+ ]
+}
