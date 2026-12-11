@@ -14,6 +14,11 @@
    "id": "whistle-double",
    "text": "steam locomotive whistle, two short clean blasts in quick succession, realistic, distant, not cartoonish",
    "seconds": 1.5
+  },
+  {
+   "id": "whistle-double-b",
+   "text": "steam train whistle signal: two separate short toots with a clear moment of silence between them, toot... toot, realistic, distant, not cartoonish",
+   "seconds": 1.8
   }
  ]
 }
