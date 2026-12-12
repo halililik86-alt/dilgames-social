@@ -5,7 +5,7 @@
   "pillar": "mizah",
   "series": "ELLIE & KEREM",
   "episode": 3,
-  "status": "approved",
+  "status": "published",
   "voice_dir": "media/ap/taslak-2026-12-12-kac-dil/voice",
   "music": "music",
   "lufs": -15,
@@ -297,5 +297,16 @@
   ],
   "seo_story": "Kaç dil biliyorsun? 🇹🇷🇬🇧 Kerem'in cevabı: Türkçe, İngilizce… ve Türk İngilizcesi 😅",
   "cover_shift": 360,
-  "cover_checked": true
+  "cover_checked": true,
+  "media_id": "18123509182985829",
+  "permalink": "https://www.instagram.com/reel/Dg3EIzKqx6e/",
+  "published_at": "2026-12-12T19:34:09+0000",
+  "story_id": "17868131472693560",
+  "youtube": {
+    "video_id": "5635TN8PzVs",
+    "url": "https://youtube.com/shorts/5635TN8PzVs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-12T19:34:56+00:00",
+    "thumbnail": "custom"
+  }
 }
