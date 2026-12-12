@@ -1,0 +1,155 @@
+{
+ "total": 24.6,
+ "items": [
+  {
+   "name": "e1",
+   "kind": "say",
+   "start": 0.0,
+   "end": 1.802,
+   "speech": [
+    0.0,
+    1.802
+   ],
+   "beat": 0,
+   "on_screen": [
+    "Ellie"
+   ],
+   "blur": false
+  },
+  {
+   "name": "whoosh",
+   "kind": "sfx",
+   "start": 0.0,
+   "end": 0.627,
+   "speech": [
+    0.0,
+    0.627
+   ],
+   "beat": 0,
+   "on_screen": [
+    "Ellie"
+   ],
+   "blur": false
+  },
+  {
+   "name": "k1",
+   "kind": "say",
+   "start": 2.4,
+   "end": 6.371,
+   "speech": [
+    2.4,
+    6.371
+   ],
+   "beat": 1,
+   "on_screen": [
+    "Kerem"
+   ],
+   "blur": false
+  },
+  {
+   "name": "snap",
+   "kind": "sfx",
+   "start": 5.4,
+   "end": 5.922,
+   "speech": [
+    5.4,
+    5.922
+   ],
+   "beat": 1,
+   "on_screen": [
+    "Kerem"
+   ],
+   "blur": false
+  },
+  {
+   "name": "k2",
+   "kind": "say",
+   "start": 7.0,
+   "end": 8.567,
+   "speech": [
+    7.0,
+    8.567
+   ],
+   "beat": 2,
+   "on_screen": [
+    "Kerem"
+   ],
+   "blur": false
+  },
+  {
+   "name": "k3",
+   "kind": "say",
+   "start": 9.2,
+   "end": 11.159,
+   "speech": [
+    9.2,
+    11.159
+   ],
+   "beat": 3,
+   "on_screen": [
+    "Kerem"
+   ],
+   "blur": false
+  },
+  {
+   "name": "k4",
+   "kind": "say",
+   "start": 11.8,
+   "end": 13.759,
+   "speech": [
+    11.8,
+    13.759
+   ],
+   "beat": 4,
+   "on_screen": [
+    "Kerem"
+   ],
+   "blur": false
+  },
+  {
+   "name": "k5",
+   "kind": "say",
+   "start": 14.4,
+   "end": 16.986,
+   "speech": [
+    14.4,
+    16.986
+   ],
+   "beat": 5,
+   "on_screen": [
+    "Kerem"
+   ],
+   "blur": false
+  },
+  {
+   "name": "e2",
+   "kind": "say",
+   "start": 17.6,
+   "end": 19.977,
+   "speech": [
+    17.6,
+    19.977
+   ],
+   "beat": 6,
+   "on_screen": [
+    "Ellie"
+   ],
+   "blur": false
+  },
+  {
+   "name": "sting",
+   "kind": "sfx",
+   "start": 17.6,
+   "end": 18.645,
+   "speech": [
+    17.6,
+    18.645
+   ],
+   "beat": 6,
+   "on_screen": [
+    "Ellie"
+   ],
+   "blur": false
+  }
+ ]
+}
