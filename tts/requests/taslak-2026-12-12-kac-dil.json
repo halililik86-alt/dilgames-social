@@ -1,0 +1,19 @@
+{
+ "model": ["eleven_v4", "eleven_v3"],
+ "timestamps": true,
+ "lines": [
+  {"id": "e1", "voice": "pFZP5JQG7iQjIQuC4Bku", "text": "[British accent] [curious] So, Kerem... what languages do you speak?", "settings": {"stability": 0.45}},
+  {"id": "k1", "voice": "sqN4QwtcnanCCWx6TTYj", "text": "[proud] Turkish, English... [pause] and Turkish English!", "settings": {"stability": 0.4}},
+  {"id": "k2", "voice": "sqN4QwtcnanCCWx6TTYj", "text": "[warm, cheerful] Let it come easy!", "settings": {"stability": 0.4}},
+  {"id": "k3", "voice": "sqN4QwtcnanCCWx6TTYj", "text": "[satisfied, grateful] Health to your hands!", "settings": {"stability": 0.4}},
+  {"id": "k4", "voice": "sqN4QwtcnanCCWx6TTYj", "text": "[delighted] Your eye is bright!", "settings": {"stability": 0.4}},
+  {"id": "k5", "voice": "sqN4QwtcnanCCWx6TTYj", "text": "[exhausted] My head... burned!", "settings": {"stability": 0.4}},
+  {"id": "e2", "voice": "pFZP5JQG7iQjIQuC4Bku", "text": "[British accent] [deadpan] That's... not a language.", "settings": {"stability": 0.45}}
+ ],
+ "sfx": [
+  {"id": "whoosh", "text": "soft quick whoosh transition", "seconds": 0.6},
+  {"id": "snap", "text": "single crisp finger snap", "seconds": 0.5},
+  {"id": "sting", "text": "short comedic cartoon surprise sting", "seconds": 1.0},
+  {"id": "music", "text": "upbeat playful club house beat, bouncy synth, comedic, no vocals, loopable", "seconds": 20}
+ ]
+}
