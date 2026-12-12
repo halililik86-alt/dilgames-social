@@ -1,44 +1,11 @@
 {
-  "id": "taslak-2026-12-12-kac-dil",
-  "type": "ellietom",
-  "format": "E-AP",
+  "id": "sitkom-003-kac-dil",
+  "type": "sitkom",
+  "format": "sitkom",
   "pillar": "mizah",
-  "series": "DILGAMES",
-  "episode": 1,
-  "status": "planned",
-  "draft": true,
-  "draft_note": "Taslak: Halil onaylamadan yayınlanmaz. Klipler Renderforest kısa videoları 6941438, 6941516, 6941567, 6941614, 6941679, 6941717, 6941764 (sırayla s1..s7).",
-  "autopilot": {
-    "date": "2026-12-12",
-    "renderforest_images": [
-      15011127,
-      15011128,
-      15011129,
-      15011130,
-      15011131
-    ],
-    "renderforest_clips": [
-      6941438,
-      6941516,
-      6941567,
-      6941614,
-      6941679,
-      6941717,
-      6941764
-    ],
-    "credits_used": 113,
-    "lessons_applied": [
-      "L3",
-      "L12",
-      "L15",
-      "L20",
-      "L21",
-      "L22",
-      "L24",
-      "L25",
-      "L26"
-    ]
-  },
+  "series": "ELLIE & KEREM",
+  "episode": 3,
+  "status": "approved",
   "voice_dir": "media/ap/taslak-2026-12-12-kac-dil/voice",
   "music": "music",
   "lufs": -15,
@@ -235,15 +202,15 @@
     }
   ],
   "card": {
-    "kicker": "TÜRK İNGİLİZCESİ ÇEVİRİSİ",
+    "kicker": "KEREM'İN İNGİLİZCESİ",
     "phrase": "Kolay gelsin",
     "wrong": "Let it come easy",
     "wrong_note": "kelimesi kelimesine",
     "right": "Have a good one!",
     "alt": "Elinize sağlık → That was delicious, thanks!",
     "use": "Gözün aydın → Congratulations! · Kafam yandı → My brain is fried.",
-    "next": "Yorumda yaz: hangisini söyledin?",
-    "cta": "Bunu yapan arkadaşına gönder!",
+    "next": "“My eye is on you!”",
+    "cta": "Kaçırmamak için takip et",
     "dur": 4.0,
     "on_screen": [],
     "say": [],
@@ -254,24 +221,81 @@
       ]
     ]
   },
-  "cover_scene": 0,
-  "cover_t": 0.4,
-  "cover_y": 230,
+  "cover_scene": 2,
+  "cover_t": 1.5,
   "seo": {
-    "phrase": "Kolay gelsin",
-    "literal": "Let it come easy",
-    "meaning": "Have a good one!",
-    "use": "Çalışan birine iyi dilek olarak.",
-    "ex_en": "Have a good one!",
-    "ex_tr": "Kolay gelsin!",
-    "cover_q": "KAÇ DİL BİLİYORSUN?"
+    "tr_phrase": "Kolay gelsin",
+    "wrong": "Let it come easy",
+    "right": "Have a good one!",
+    "alt": null,
+    "ex_en": "Have a good one! See you tomorrow.",
+    "ex_tr": "Kolay gelsin! Yarın görüşürüz.",
+    "next_note": "Bonus: Elinize sağlık → That was delicious, thanks! · Gözün aydın → Congratulations! · Kafam yandı → My brain is fried.",
+    "cover_chip": "TÜRKÇE DÜŞÜNDÜ",
+    "cover_q": "Kaç dil biliyorsun?"
   },
-  "caption": "Kaç dil biliyorsun? 🇹🇷🇬🇧 Kerem'in cevabı: Türkçe, İngilizce… ve Türk İngilizcesi 😅\n\n❌ Let it come easy → ✅ Have a good one!\n❌ Health to your hands → ✅ That was delicious, thanks!\n❌ Your eye is bright → ✅ Congratulations!\n❌ My head burned → ✅ My brain is fried.\n\nSen hangisini söyledin? 👇\n\n📌 Kaydet · 📩 Bunu yapan arkadaşına gönder",
+  "caption": "“Kolay gelsin” İngilizcede nasıl denir? “Let it come easy” DEĞİL! 😂\n\nKaç dil biliyorsun? 🇹🇷🇬🇧 Kerem'in cevabı: Türkçe, İngilizce… ve Türk İngilizcesi 😅\n\n❌ Let it come easy\n✅ Have a good one!\n\n“Have a good one! See you tomorrow.”\nKolay gelsin! Yarın görüşürüz.\n\n🎬 Ellie & Kerem · Bölüm 3 · Bonus: Elinize sağlık → That was delicious, thanks! · Gözün aydın → Congratulations! · Kafam yandı → My brain is fried.\n\nSen hangisini söyledin? Yorumlara yaz 👇\n\n📌 Kaydet, sonra tekrar bak · 📩 Bilmeyen arkadaşına gönder\n🔔 Her gün 18:47'de yeni bölüm: @dilgamesapp'i takip et",
   "hashtags": [
     "#ingilizce",
     "#ingilizceöğren",
-    "#türkingilizcesi",
     "#ingilizcekalıplar",
-    "#dilgames"
-  ]
+    "#komikvideolar",
+    "#englishlearning"
+  ],
+  "renderforest": {
+    "date": "2026-12-12",
+    "renderforest_images": [
+      15011127,
+      15011128,
+      15011129,
+      15011130,
+      15011131
+    ],
+    "renderforest_clips": [
+      6941438,
+      6941516,
+      6941567,
+      6941614,
+      6941679,
+      6941717,
+      6941764
+    ],
+    "credits_used": 113,
+    "lessons_applied": [
+      "L3",
+      "L12",
+      "L15",
+      "L20",
+      "L21",
+      "L22",
+      "L24",
+      "L25",
+      "L26"
+    ]
+  },
+  "publish_at": "2026-12-12T22:15:00+03:00",
+  "video": "media/sitkom/sitkom-003-kac-dil.mp4",
+  "cover": "media/covers/sitkom-003-kac-dil.jpg",
+  "seo_question": "Sen hangisini söyledin? Yorumlara yaz 👇",
+  "yt_title": "“Kolay gelsin” İngilizcesi ne? 😂 “Let it come easy” deme! | Ellie & Kerem #3",
+  "yt_description": "“Kolay gelsin” İngilizcede “Let it come easy” diye çevrilmez; doğrusu: “Have a good one!”. Ellie & Kerem sitkomu, bölüm 3.\n\nKaç dil biliyorsun? 🇹🇷🇬🇧 Kerem'in cevabı: Türkçe, İngilizce… ve Türk İngilizcesi 😅\n\n❌ Let it come easy\n✅ Have a good one!\n\n“Have a good one! See you tomorrow.”\nKolay gelsin! Yarın görüşürüz.\n\n🎬 Ellie & Kerem · Bölüm 3 · Bonus: Elinize sağlık → That was delicious, thanks! · Gözün aydın → Congratulations! · Kafam yandı → My brain is fried.\n\n🔔 Her gün 18:47'de yeni İngilizce Shorts. Abone ol, bildirimleri aç!\n\n#ingilizce #ingilizcekalıplar #shorts",
+  "yt_tags": [
+    "ingilizce",
+    "ingilizce öğren",
+    "ingilizce shorts",
+    "kolay ingilizce",
+    "dilgames",
+    "ingilizce kalıplar",
+    "komik ingilizce",
+    "ingilizce sitkom",
+    "kolay gelsin",
+    "kolay gelsin ingilizcesi",
+    "let it come easy",
+    "have a good one",
+    "ellie ve kerem",
+    "türk ingilizcesi"
+  ],
+  "seo_story": "Kaç dil biliyorsun? 🇹🇷🇬🇧 Kerem'in cevabı: Türkçe, İngilizce… ve Türk İngilizcesi 😅",
+  "cover_shift": 360,
+  "cover_checked": true
 }
