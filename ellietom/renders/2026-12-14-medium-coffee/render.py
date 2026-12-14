@@ -108,7 +108,9 @@ def main(story, scene2, OUT, WK):
     fc.append("".join(vl) + f"concat=n={len(SEGS)}:v=1:a=0[vb]")
     # ses: Ellie'nin repliği yeni sahnede yoktu; ses baştan sona orijinal hikâyeden, kesintisiz (video kare süreleri aynı)
     fc.append(f"[0:a]atrim=0:{444/30:.4f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,afade=t=out:st={444/30-0.15:.4f}:d=0.15[a0]")
-    fc.append(f"[a0]apad=whole_dur={end:.3f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[ab]")
+    # son kartta sessizlik kalmasın: yeni sahnenin kafe sesi, yumuşak giriş/çıkış
+    fc.append(f"[1:a]atrim=2.9:5.0,asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,volume=0.8,afade=t=in:d=0.15,afade=t=out:st=1.5:d=0.6,adelay={int(444/30*1000)-100}|{int(444/30*1000)-100}[amb]")
+    fc.append(f"[a0][amb]amix=inputs=2:normalize=0:duration=longest,apad=whole_dur={end:.3f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[ab]")
     base = WK / "base.mp4"
     run(["ffmpeg", "-y", "-hide_banner", "-i", str(story), "-i", str(scene2), "-filter_complex", ";".join(fc),
          "-map", "[vb]", "-map", "[ab]", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "aac", "-b:a", "192k",
