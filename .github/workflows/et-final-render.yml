@@ -1,0 +1,39 @@
+name: Ellie & Tom tek seferlik final kurgu
+
+# Yalnız et-render/** dallarında çalışır; main'e dokunmaz, hiçbir şey yayınlamaz.
+# Çıktılar şifreli olarak aynı dala yazılır (repo herkese açık).
+on:
+  push:
+    branches: ['et-render/**']
+    paths: ['ellietom/renders/**/job.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: et-final-render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            ellietom/renders
+            .github
+      - name: Araçlar
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-inter fonts-dejavu-core python3-pil
+      - name: Kurgu
+        run: python3 ellietom/renders/2026-12-14-medium-coffee/run.py
+      - name: Şifreli çıktıları dala yaz
+        run: |
+          git config user.name "dilgames-bot"; git config user.email "dilgames-bot@users.noreply.github.com"
+          git add ellietom/renders/*/results
+          git commit -m "ET final kurgu çıktısı (şifreli)" || exit 0
+          git push origin HEAD:${GITHUB_REF_NAME}
