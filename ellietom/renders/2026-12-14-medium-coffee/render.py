@@ -27,7 +27,8 @@ def font(sz, bold=True):
 SEGS = [  # (kaynak, başlangıç, bitiş, zoom: (w,h,x,y) ya da None)
     ("story", 0.0, 1.0, None),
     ("story", 1.0, 92/30, (590, 1049, 65, 35)),
-    ("scene2", 0.0, 5.0, None),
+    ("scene2", 0.0, 86/30, None),
+    ("story", 178/30, 230/30, None),
     ("story", 230/30, 312/30, None),
     ("story", 312/30, 357/30, (480, 853, 136, 230)),
     ("story", 357/30, 444/30, None),
@@ -79,11 +80,12 @@ def overlays(ts, end):
         (0.0, K(0)[1], [((195, 335), "HE ORDERED A *“MEDIUM”*…", 50), ((850, 975), "I asked for a *MEDIUM* Turkish coffee!", 40)]),
         (K(1)[0], K(1)[1], [((185, 375), "*MEDIUM* = SIZE", 64), ((985, 1155), "I asked for a *MEDIUM* Turkish coffee!", 44)]),
         (K(2)[0], K(2)[1], [((110, 250), "*MEDIUM SWEET* = HOW MUCH SUGAR", 46), ((1060, 1185), "Medium is the *SIZE*, Tom! Say medium *SWEET*.", 40)]),
-        (K(3)[0], K(3)[1], [((195, 335), "NO SUGAR · *MEDIUM SWEET* · SWEET", 46), ((850, 975), "No sugar, *medium sweet*, or sweet.", 40)]),
-        (K(4)[0], K(4)[1], [((110, 220), "*UNESCO* HERITAGE SINCE 2013", 44), ((920, 1125), "Fun fact: it's *UNESCO* heritage!", 46)]),
-        (K(5)[0], K(5)[1] - (444 - 400) / 30, [((850, 975), "Fun fact: it's *UNESCO* heritage!", 40)]),
-        (K(5)[1] - (444 - 400) / 30, K(5)[1], [((150, 350), "HOW DO YOU TAKE *YOURS*?", 52), ((850, 975), "Of course it is.", 40)]),
-        (K(5)[1], end + 0.1, [((150, 360), "HOW DO YOU TAKE *YOURS*?\nNo sugar · Medium sweet · Sweet", 52), ((850, 975), "*COMMENT* BELOW", 50)]),
+        (K(3)[0], K(3)[1], [((195, 335), "*MEDIUM SWEET* = HOW MUCH SUGAR", 46), ((850, 975), "Medium is the *SIZE*, Tom! Say medium *SWEET*.", 40)]),
+        (K(4)[0], K(4)[1], [((195, 335), "NO SUGAR · *MEDIUM SWEET* · SWEET", 46), ((850, 975), "No sugar, *medium sweet*, or sweet.", 40)]),
+        (K(5)[0], K(5)[1], [((110, 220), "*UNESCO* HERITAGE SINCE 2013", 44), ((920, 1125), "Fun fact: it's *UNESCO* heritage!", 46)]),
+        (K(6)[0], K(6)[1] - (444 - 400) / 30, [((850, 975), "Fun fact: it's *UNESCO* heritage!", 40)]),
+        (K(6)[1] - (444 - 400) / 30, K(6)[1], [((150, 350), "HOW DO YOU TAKE *YOURS*?", 52), ((850, 975), "Of course it is.", 40)]),
+        (K(6)[1], end + 0.1, [((150, 360), "HOW DO YOU TAKE *YOURS*?\nNo sugar · Medium sweet · Sweet", 52), ((850, 975), "*COMMENT* BELOW", 50)]),
     ]
     return S
 
@@ -102,11 +104,9 @@ def main(story, scene2, OUT, WK):
         if i == len(SEGS) - 1: f += f",tpad=stop_mode=clone:stop_duration={FREEZE}"
         fc.append(f + f"[v{i}]"); vl.append(f"[v{i}]")
     fc.append("".join(vl) + f"concat=n={len(SEGS)}:v=1:a=0[vb]")
-    # ses: story 0–3.0667 | yeni sahne 0–5 | story 7.6667–14.8 | sessizlik
-    fc.append(f"[0:a]atrim=0:{92/30:.4f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,afade=t=out:st={92/30-0.02:.4f}:d=0.02[a0]")
-    fc.append("[1:a]atrim=0:5,asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,afade=t=in:d=0.02,afade=t=out:st=4.98:d=0.02[a1]")
-    fc.append(f"[0:a]atrim={230/30:.4f}:{444/30:.4f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,afade=t=in:d=0.02,afade=t=out:st={(444-230)/30-0.15:.4f}:d=0.15[a2]")
-    fc.append(f"[a0][a1][a2]concat=n=3:v=0:a=1,apad=whole_dur={end:.3f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[ab]")
+    # ses: Ellie'nin repliği yeni sahnede yoktu; ses baştan sona orijinal hikâyeden, kesintisiz (video kare süreleri aynı)
+    fc.append(f"[0:a]atrim=0:{444/30:.4f},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,afade=t=out:st={444/30-0.15:.4f}:d=0.15[a0]")
+    fc.append(f"[a0]apad=whole_dur={end:.3f},loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[ab]")
     base = WK / "base.mp4"
     run(["ffmpeg", "-y", "-hide_banner", "-i", str(story), "-i", str(scene2), "-filter_complex", ";".join(fc),
          "-map", "[vb]", "-map", "[ab]", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-c:a", "aac", "-b:a", "192k",
@@ -131,7 +131,7 @@ def main(story, scene2, OUT, WK):
     for i, f in enumerate(fs):
         x, y = (i % cols) * w, (i // cols) * (h + 18); S.paste(Image.open(f).convert("RGB"), (x, y + 18)); dr.text((x + 4, y + 3), f"{i/4:.2f}s", fill="black")
     S.save(OUT / "sheet_final.jpg", quality=85)
-    for t in (0.5, 1.5, 4.5, 9.0, 11.5, 13.0, 14.5, 16.5):
+    for t in (0.5, 1.5, 4.0, 6.5, 9.0, 11.0, 12.5, 14.2, 16.0):
         run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", str(t), "-i", str(final), "-frames:v", "1", "-q:v", "3", str(OUT / f"final_{t:05.2f}.jpg")])
     rep = {"segments_out": ts, "duration": end}
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(final), "-af", "ebur128=peak=true", "-f", "null", "-"], text=True, capture_output=True)
@@ -141,7 +141,7 @@ def main(story, scene2, OUT, WK):
     r = run(["ffprobe", "-v", "error", "-print_format", "json", "-show_streams", "-show_format", str(final)]); rep["probe"] = json.loads(r.stdout)
     # 4) konuşma dökümü (replik zamanları ve aralar)
     try:
-        subprocess.run(["python3", "-m", "pip", "install", "-q", "faster-whisper==1.1.1"], check=True)
+        subprocess.run(["python3", "-m", "pip", "install", "-q", "--break-system-packages", "faster-whisper==1.1.1"], check=True)
         from faster_whisper import WhisperModel
         m = WhisperModel("small.en", device="cpu", compute_type="int8")
         segs, _ = m.transcribe(str(final), word_timestamps=True, vad_filter=False)
