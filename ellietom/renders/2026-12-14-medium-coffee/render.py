@@ -61,9 +61,11 @@ def draw_line(dr, y, line, fnt, color):
         x += dr.textlength(part, font=fnt)
 
 def plate(img, band, text, size, color=WHITE):
-    y0, y1 = band
+    y0, y1 = band[:2]
+    full = len(band) > 2
     dr = ImageDraw.Draw(img, "RGBA")
-    dr.rounded_rectangle((18, y0, W_ - 18, y1), radius=30, fill=(14, 14, 20, 238))
+    x0, x1 = (-40, W_ + 40) if full else (18, W_ - 18)
+    dr.rounded_rectangle((x0, y0, x1, y1), radius=30, fill=(14, 14, 20, 255))
     if not text: return
     for fsz in range(size, 22, -2):
         fnt = font(fsz); blocks = [wrap(dr, t, fnt, W_ - 90) for t in text.split("\n")]
@@ -82,7 +84,7 @@ def overlays(ts, end):
         (K(2)[0], K(2)[1], [((110, 250), "*MEDIUM SWEET* = HOW MUCH SUGAR", 46), ((1060, 1185), "Medium is the *SIZE*, Tom! Say medium *SWEET*.", 40)]),
         (K(3)[0], K(3)[1], [((195, 335), "*MEDIUM SWEET* = HOW MUCH SUGAR", 46), ((850, 975), "Medium is the *SIZE*, Tom! Say medium *SWEET*.", 40)]),
         (K(4)[0], K(4)[1], [((195, 335), "NO SUGAR · *MEDIUM SWEET* · SWEET", 46), ((850, 975), "No sugar, *medium sweet*, or sweet.", 40)]),
-        (K(5)[0], K(5)[1], [((110, 220), "*UNESCO* HERITAGE SINCE 2013", 44), ((920, 1125), "Fun fact: it's *UNESCO* heritage!", 46)]),
+        (K(5)[0], K(5)[1], [((110, 220), "*UNESCO* HERITAGE SINCE 2013", 44), ((915, 1130, "full"), "Fun fact: it's *UNESCO* heritage!", 46)]),
         (K(6)[0], K(6)[1] - (444 - 400) / 30, [((850, 975), "Fun fact: it's *UNESCO* heritage!", 40)]),
         (K(6)[1] - (444 - 400) / 30, K(6)[1], [((150, 350), "HOW DO YOU TAKE *YOURS*?", 52), ((850, 975), "Of course it is.", 40)]),
         (K(6)[1], end + 0.1, [((150, 360), "HOW DO YOU TAKE *YOURS*?\nNo sugar · Medium sweet · Sweet", 52), ((850, 975), "*COMMENT* BELOW", 50)]),
