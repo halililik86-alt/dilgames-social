@@ -308,5 +308,17 @@
     "privacy": "public",
     "uploaded_at": "2026-12-12T19:34:56+00:00",
     "thumbnail": "custom"
-  }
+  },
+  "insights": {
+    "views": 1732,
+    "reach": 1470,
+    "likes": 11,
+    "comments": 0,
+    "shares": 0,
+    "saved": 7,
+    "total_interactions": 18,
+    "ig_reels_avg_watch_time": 7974,
+    "ig_reels_video_view_total_time": 12104880
+  },
+  "insights_at": "2026-12-20T19:57:08+00:00"
 }
