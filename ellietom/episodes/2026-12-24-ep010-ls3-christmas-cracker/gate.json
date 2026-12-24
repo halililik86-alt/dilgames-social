@@ -1,0 +1,79 @@
+{
+ "pass": true,
+ "checks": {
+  "format_1080x1920": {
+   "pass": true,
+   "w": 1080,
+   "h": 1920,
+   "fps": 30.0,
+   "dur": 18.77,
+   "audio": true
+  },
+  "length": {
+   "pass": true,
+   "dur": 18.77,
+   "limits": [
+    18,
+    55
+   ]
+  },
+  "loudness": {
+   "pass": true,
+   "lufs": -14.2,
+   "true_peak": -2.5
+  },
+  "no_long_gaps": {
+   "pass": true,
+   "max_gap": 1.26715
+  },
+  "line_snr": {
+   "pass": true,
+   "worst_three": [
+    [
+     20.6,
+     "L03"
+    ],
+    [
+     20.8,
+     "L01"
+    ],
+    [
+     26.7,
+     "L04"
+    ]
+   ]
+  },
+  "transcript_match": {
+   "pass": true,
+   "ratio": 0.986,
+   "heard": " Mmm! A Christmas cracker!  Tom! Don't eat it!  Why? Crackers are food.  Not this one! You pull it!  So... no... no cheese?  No! But you get a hat and a joke!  I ate the joke."
+  },
+  "cover": {
+   "pass": true,
+   "size": [
+    1080,
+    1920
+   ]
+  },
+  "dm_cta": {
+   "pass": true,
+   "keyword": null
+  },
+  "captions": {
+   "pass": true,
+   "ig_hashtags": 5,
+   "yt_title_len": 49
+  },
+  "kaizen_delta": {
+   "pass": true,
+   "applied": [
+    "en iyi 2 video aynı seri: London Survival (8.389 ve 3.244) → serinin 3. bölümü",
+    "0. saniyede yazısız anlaşılan görsel hata + 'NEVER EAT THIS'",
+    "süre 18.77 sn (kapı alt sınırı 18), tüm planlar ikili (L45)",
+    "seri karakter görünümü: koyu saçlı Tom, hardal kazak Ellie",
+    "L49 sahneye özel ses, patlamada müzik kesilir",
+    "L48 son karede iki karakter de var"
+   ]
+  }
+ }
+}

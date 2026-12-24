@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-24-ep010-ls3-christmas-cracker",
+ "title": "Never eat this (Christmas cracker)",
+ "series": "London Survival #3",
+ "status": "approved",
+ "episode_no": 10,
+ "format": "London Survival: 0 sn görsel hata + İngiliz kuralı + ters köşe",
+ "duration_s": 18.77,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Tom",
+   "text": "Mmm! A Christmas cracker!",
+   "t0": 0.06,
+   "t1": 2.43
+  },
+  {
+   "id": "L02",
+   "speaker": "Ellie",
+   "text": "Tom! Don't eat it!",
+   "t0": 2.53,
+   "t1": 4.33
+  },
+  {
+   "id": "L03",
+   "speaker": "Tom",
+   "text": "Why? Crackers are food.",
+   "t0": 4.51,
+   "t1": 6.51
+  },
+  {
+   "id": "L04",
+   "speaker": "Ellie",
+   "text": "Not this one. You pull it!",
+   "t0": 6.67,
+   "t1": 8.77
+  },
+  {
+   "id": "L05",
+   "speaker": "Tom",
+   "text": "So… no cheese?",
+   "t0": 10.02,
+   "t1": 12.96
+  },
+  {
+   "id": "L06",
+   "speaker": "Ellie",
+   "text": "No! But you get a hat… and a joke!",
+   "t0": 13.18,
+   "t1": 16.01
+  },
+  {
+   "id": "L07",
+   "speaker": "Tom",
+   "text": "…I ate the joke.",
+   "t0": 16.56,
+   "t1": 18.12
+  }
+ ],
+ "captions": {
+  "instagram": "Tom bit into a Christmas cracker. In the UK, that is NOT food 😭💥\n\nSend this to a friend spending their first Christmas in London.\n\nSave it 📌\n🧀 a cracker = a thin, dry biscuit → you EAT it\n💥 a Christmas cracker = a paper tube with a small toy, a joke and a paper crown → you PULL it with a friend. BANG!\n\nDo you have Christmas crackers in your country? 👇\n\n#londonlife #britishculture #learnenglish #britishenglish #christmasinlondon",
+  "facebook": "Tom thought a Christmas cracker was food 😂💥\n\n🧀 a cracker = a thin, dry biscuit → you EAT it\n💥 a Christmas cracker = a paper tube with a small toy, a joke and a paper crown → you PULL it with a friend. BANG!\n\nTag the person who would take a bite 😂\nFree 60-second English games: https://dilgames.app/en/?ref=ellietom_fb\n\n#LondonLife #BritishCulture #LearnEnglish",
+  "youtube": {
+   "title": "NEVER Eat a Christmas Cracker in London 💥 #shorts",
+   "description": "What is a Christmas cracker, and why should you never eat one? In this animated comedy short, Tom bites into a British Christmas cracker… and Ellie shows him what it is really for.\n\n• a cracker = a thin, dry biscuit (you eat it, often with cheese)\n• a Christmas cracker = a paper tube with a small toy, a joke and a paper crown inside (two people pull it, and it goes bang)\n\nLondon Survival #3: small British rules that surprise every visitor.\n\nAbout the series: Ellie & Tom is an animated English-learning comedy. Ellie, a Londoner, shows Tom what real English and British life are like.\n\nCharacters and video are AI-generated (animated, fictional).\nPractise free: https://dilgames.app/en/?ref=ellietom_yt\n\n#shorts #learnenglish #britishculture",
+   "tags": [
+    "christmas cracker",
+    "what is a christmas cracker",
+    "british christmas",
+    "british culture",
+    "london christmas",
+    "london survival",
+    "british english",
+    "learn english",
+    "english vocabulary",
+    "christmas english",
+    "english comedy",
+    "uk traditions",
+    "esl",
+    "ellie and tom",
+    "real english"
+   ]
+  },
+  "tiktok": "he tried to EAT the christmas cracker 😭💥 wait for the bang… london survival #3 #londonlife #britishculture #learnenglish #christmasinlondon #englishcomedy"
+ },
+ "pinned_comment": {
+  "instagram": "Tom here. In my defence: it says CRACKER. Have you ever pulled one? 👇",
+  "facebook": "Tom here. In my defence: it says CRACKER 😌",
+  "youtube": "Tom here. In my defence: it says CRACKER. Have you ever pulled one? 👇",
+  "tiktok": "tom here. in my defence: it says CRACKER 😌"
+ },
+ "ig_thumb_offset_ms": 100,
+ "playlist": "Ellie & Tom · Day 1–30 in London",
+ "dm": {
+  "keyword": null
+ },
+ "kaizen": {
+  "benchmark_episode": "London Survival #1 (15.12): 8.389 izlenme, atlama %34,1, ort. 10,0 sn",
+  "applied_lessons": [
+   "en iyi 2 video aynı seri: London Survival (8.389 ve 3.244) → serinin 3. bölümü",
+   "0. saniyede yazısız anlaşılan görsel hata + 'NEVER EAT THIS'",
+   "süre 18.77 sn (kapı alt sınırı 18), tüm planlar ikili (L45)",
+   "seri karakter görünümü: koyu saçlı Tom, hardal kazak Ellie",
+   "L49 sahneye özel ses, patlamada müzik kesilir",
+   "L48 son karede iki karakter de var"
+  ],
+  "how_we_beat_it": "#1'deki şaşırtıcı İngiliz kuralı + fiziksel patlama + Noel arifesi güncelliği; paylaşım çağrısı 2. satırda"
+ },
+ "notes": "Kapak: ilk kare zaten kanca yazılı.",
+ "date": "2026-12-24 19:47 TR (A hattı)",
+ "ig_cover_url": null,
+ "ig_trial": null,
+ "approved_by": "kullanıcı 2026-12-24 15:52 (\"bu akşam için yapacağın yayını hazırla ve plana ekle\")"
+}
