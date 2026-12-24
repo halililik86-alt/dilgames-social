@@ -32,5 +32,11 @@
     "english shorts"
   ],
   "yt_lang": "en",
-  "yt_audio_lang": "en"
+  "yt_audio_lang": "en",
+  "youtube": {
+    "video_id": "Dmy8NtLZp7g",
+    "url": "https://youtube.com/shorts/Dmy8NtLZp7g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-24T16:00:41+00:00"
+  }
 }
