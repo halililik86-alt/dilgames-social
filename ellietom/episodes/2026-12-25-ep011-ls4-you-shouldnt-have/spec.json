@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-25-ep011-ls4-you-shouldnt-have",
+ "title": "You REALLY shouldn't have (Christmas gift)",
+ "series": "London Survival #4",
+ "status": "approved",
+ "episode_no": 11,
+ "format": "London Survival: 0 sn görsel hata + İngiliz kuralı + ters köşe",
+ "duration_s": 25.67,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Tom",
+   "text": "Open it! Open it! Open it!",
+   "t0": 0.06,
+   "t1": 1.97
+  },
+  {
+   "id": "L02",
+   "speaker": "Ellie",
+   "text": "Oh… Tom. You REALLY shouldn't have.",
+   "t0": 2.32,
+   "t1": 5.96
+  },
+  {
+   "id": "L03",
+   "speaker": "Tom",
+   "text": "Oh. Okay! I'll take it back!",
+   "t0": 6.11,
+   "t1": 7.94
+  },
+  {
+   "id": "L04",
+   "speaker": "Ellie",
+   "text": "NO! That's British for \"thank you!\"",
+   "t0": 9.18,
+   "t1": 11.9
+  },
+  {
+   "id": "L05",
+   "speaker": "Tom",
+   "text": "So… you love it?",
+   "t0": 12.25,
+   "t1": 13.9
+  },
+  {
+   "id": "L06",
+   "speaker": "Ellie",
+   "text": "I'm… speechless.",
+   "t0": 14.3,
+   "t1": 16.22
+  },
+  {
+   "id": "L07",
+   "speaker": "Tom",
+   "text": "Great! I sent your MUM one too!",
+   "t0": 16.42,
+   "t1": 18.68
+  },
+  {
+   "id": "L08",
+   "speaker": "Mum",
+   "text": "Oh… Tom. You REALLY shouldn't have.",
+   "t0": 19.08,
+   "t1": 22.71
+  },
+  {
+   "id": "L09",
+   "speaker": "Tom",
+   "text": "See? She LOVES it!",
+   "t0": 22.96,
+   "t1": 25.07
+  }
+ ],
+ "captions": {
+  "instagram": "Tom gave her a toilet brush for Christmas. With a bow. 😭🎁\n\nSend this to someone who opened a terrible gift today.\n\nSave it 📌\n🥰 \"You shouldn't have!\" = thank you, that's so kind\n💀 \"You REALLY shouldn't have.\" = please, never again\n\nSame words. One word changes everything.\n\nWhat's the worst gift you ever got? 👇\n\n#learnenglish #britishhumour #christmasgifts #englishphrases #londonlife",
+  "facebook": "A toilet brush. With a bow. For Christmas. 😂🎁\n\n🥰 \"You shouldn't have!\" = thank you, that's so kind\n💀 \"You REALLY shouldn't have.\" = please, never again\n\nTag the person who gives the worst gifts 😂\nFree 60-second English games: https://dilgames.app/en/?ref=ellietom_fb\n\n#LearnEnglish #BritishHumour #ChristmasGifts",
+  "youtube": {
+   "title": "What \"You Shouldn't Have\" REALLY Means 🎁 #shorts",
+   "description": "What does \"you shouldn't have\" mean when someone gives you a present? Tom gives Ellie the worst Christmas gift ever, and she has to be very British about it.\n\n• \"You shouldn't have!\" = a warm, polite way to say thank you for a gift\n• \"You REALLY shouldn't have.\" = said slowly, a joke that means you don't like it\n\nLondon Survival #4: small British rules that surprise every visitor.\n\nAbout the series: Ellie & Tom is an animated English-learning comedy. Ellie, a Londoner, shows Tom what real English and British life are like.\n\nCharacters and video are AI-generated (animated, fictional).\nPractise free: https://dilgames.app/en/?ref=ellietom_yt\n\n#shorts #learnenglish #britishculture",
+   "tags": [
+    "you shouldn't have meaning",
+    "polite english",
+    "christmas gift",
+    "british humour",
+    "english phrases",
+    "british english",
+    "learn english",
+    "london survival",
+    "english comedy",
+    "christmas english",
+    "sarcasm in english",
+    "worst christmas gift",
+    "esl",
+    "ellie and tom",
+    "real english"
+   ]
+  },
+  "tiktok": "he gave her a TOILET BRUSH for christmas 😭🎁 wait for mum… london survival #4 #learnenglish #britishhumour #christmasgifts #worstgift #englishcomedy"
+ },
+ "pinned_comment": {
+  "instagram": "Tom here. It has a BOW on it. What's the worst gift you ever got? 👇",
+  "facebook": "Tom here. It has a BOW on it. What's the worst gift you ever got? 👇",
+  "youtube": "Tom here. It has a BOW on it. What's the worst gift you ever got? 👇",
+  "tiktok": "Tom here. It has a BOW on it. What's the worst gift you ever got? 👇"
+ },
+ "ig_thumb_offset_ms": 100,
+ "playlist": "Ellie & Tom · Day 1–30 in London",
+ "dm": {
+  "keyword": null
+ },
+ "kaizen": {
+  "benchmark_episode": "London Survival #1 (15.12): 8.389 izlenme, atlama %34,1, ort. 10,0 sn",
+  "applied_lessons": [
+   "London Survival serisi (en iyi 2 video)",
+   "KURALLAR.md: ilk karede görsel hata, aksiyon sahnesi, whip-pan/crash zoom, ters köşe",
+   "süre 25.67 sn"
+  ],
+  "how_we_beat_it": "Noel sabahı güncel, herkesin yaşadığı kötü hediye anı + annesine de göndermiş ters köşesi"
+ },
+ "notes": "Kapak: ilk kare zaten kanca yazılı.",
+ "date": "2026-12-25 07:47 TR",
+ "ig_cover_url": null,
+ "ig_trial": null,
+ "approved_by": "kullanıcı 2026-12-24 (\"bölüm videolarını da üretip koyabilirsin sıraya\")"
+}
