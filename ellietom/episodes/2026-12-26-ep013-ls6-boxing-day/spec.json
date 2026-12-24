@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-26-ep013-ls6-boxing-day",
+ "title": "Boxing Day is not boxing",
+ "series": "London Survival #6",
+ "status": "approved",
+ "episode_no": 13,
+ "format": "London Survival: 0 sn görsel hata + İngiliz kuralı + ters köşe",
+ "duration_s": 18.8,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Tom",
+   "text": "I'm ready! Who do I fight?",
+   "t0": 0.06,
+   "t1": 1.95
+  },
+  {
+   "id": "L02",
+   "speaker": "Ellie",
+   "text": "Nobody fights on Boxing Day, Tom. It's just shopping.",
+   "t0": 2.1,
+   "t1": 5.02
+  },
+  {
+   "id": "L03",
+   "speaker": "Granny",
+   "text": "Oh, I'm so sorry, love. That's MY toaster.",
+   "t0": 6.27,
+   "t1": 10.09
+  },
+  {
+   "id": "L04",
+   "speaker": "Tom",
+   "text": "You said… NOBODY fights!",
+   "t0": 11.34,
+   "t1": 13.68
+  },
+  {
+   "id": "L05",
+   "speaker": "Granny",
+   "text": "Happy Boxing Day, dears!",
+   "t0": 14.03,
+   "t1": 15.56
+  },
+  {
+   "id": "L06",
+   "speaker": "Ellie",
+   "text": "Give me… the gloves.",
+   "t0": 16.01,
+   "t1": 17.7
+  }
+ ],
+ "captions": {
+  "instagram": "Tom brought boxing gloves to Boxing Day. He was right. 😭🥊\n\nSend this to the person you'd fight for a half-price toaster.\n\nSave it 📌\n🛍️ Boxing Day = 26 December, a UK holiday famous for big sales\n🥊 It has nothing to do with boxing (the name probably comes from Christmas boxes: gifts for workers)\n\nWhat would YOU fight a granny for? 👇\n\n#boxingday #learnenglish #britishculture #londonlife #englishvocabulary",
+  "facebook": "He brought boxing gloves to Boxing Day. He was right. 😂🥊\n\n🛍️ Boxing Day = 26 December, a UK holiday famous for big sales\n🥊 It has nothing to do with boxing\n\nTag your shopping partner 😂\nFree 60-second English games: https://dilgames.app/en/?ref=ellietom_fb\n\n#BoxingDay #LearnEnglish #BritishCulture",
+  "youtube": {
+   "title": "Boxing Day Is NOT Boxing 🥊 (Or Is It?) #shorts",
+   "description": "What is Boxing Day in the UK? Tom arrives with boxing gloves. Ellie says nobody fights. Then they meet a granny who wants the same toaster.\n\n• Boxing Day = 26 December, the day after Christmas and a public holiday in the UK\n• It is known for sales, sport and leftovers, not boxing\n• The name probably comes from \"Christmas boxes\", gifts once given to workers\n\nLondon Survival #6: small British rules that surprise every visitor.\n\nAbout the series: Ellie & Tom is an animated English-learning comedy. Ellie, a Londoner, shows Tom what real English and British life are like.\n\nCharacters and video are AI-generated (animated, fictional).\nPractise free: https://dilgames.app/en/?ref=ellietom_yt\n\n#shorts #learnenglish #britishculture",
+   "tags": [
+    "boxing day",
+    "what is boxing day",
+    "boxing day meaning",
+    "boxing day sales",
+    "british culture",
+    "uk holidays",
+    "british christmas",
+    "learn english",
+    "london survival",
+    "english comedy",
+    "british english",
+    "english vocabulary",
+    "esl",
+    "ellie and tom",
+    "real english"
+   ]
+  },
+  "tiktok": "he brought GLOVES to boxing day 😭🥊 don't touch granny's toaster… london survival #6 #boxingday #learnenglish #britishculture #londonlife #englishcomedy"
+ },
+ "pinned_comment": {
+  "instagram": "Tom here. I TOLD her. What would you fight a granny for? 👇",
+  "facebook": "Tom here. I TOLD her. What would you fight a granny for? 👇",
+  "youtube": "Tom here. I TOLD her. What would you fight a granny for? 👇",
+  "tiktok": "Tom here. I TOLD her. What would you fight a granny for? 👇"
+ },
+ "ig_thumb_offset_ms": 100,
+ "playlist": "Ellie & Tom · Day 1–30 in London",
+ "dm": {
+  "keyword": null
+ },
+ "kaizen": {
+  "benchmark_episode": "London Survival #1 (15.12): 8.389 izlenme, atlama %34,1, ort. 10,0 sn",
+  "applied_lessons": [
+   "London Survival serisi (en iyi 2 video)",
+   "KURALLAR.md: ilk karede görsel hata, aksiyon sahnesi, whip-pan/crash zoom, ters köşe",
+   "süre 18.8 sn"
+  ],
+  "how_we_beat_it": "26 Aralık güncelliği + iki aksiyon sahnesi + savaşçı nine; Ellie'nin fikir değiştirmesi ters köşe"
+ },
+ "notes": "Kapak: ilk kare zaten kanca yazılı.",
+ "date": "2026-12-26 07:47 TR",
+ "ig_cover_url": null,
+ "ig_trial": null,
+ "approved_by": "kullanıcı 2026-12-24 (\"bölüm videolarını da üretip koyabilirsin sıraya\")"
+}
