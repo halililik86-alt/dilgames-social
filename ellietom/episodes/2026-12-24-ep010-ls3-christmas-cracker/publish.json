@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "17975828090961403",
+  "permalink": "https://www.instagram.com/reel/DhVqmqMRElo/",
+  "timestamp": "2026-12-24T16:47:26+0000",
+  "trial": null,
+  "at_utc": "2026-12-24T16:47:33Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1819637905810270",
+  "url": "https://www.facebook.com/reel/1819637905810270",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-24T16:47:42Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7722913140317243412",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "he tried to EAT the christmas cracker 😭💥 wait for the bang… london survival #3 #londonlife #britishculture #learnenglish #christmasinlondon #englishcomedy",
+  "at_utc": "2026-12-24T16:47:46Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "b91u_2JfvWk",
+  "url": "https://youtube.com/shorts/b91u_2JfvWk",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-24T16:47:50Z",
+  "by": "github"
+ }
+}
