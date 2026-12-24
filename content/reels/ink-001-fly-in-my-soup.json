@@ -4,7 +4,7 @@
   "format": "ink",
   "pillar": "mizah",
   "series": "INK CARTOONS",
-  "status": "approved",
+  "status": "published",
   "approved_by": "Halil, 2026-12-24 sohbette: 'Direkt paylaş'",
   "video": "media/ink/ink-001-fly-in-my-soup.mp4",
   "duration": 40.9,
@@ -16,5 +16,8 @@
   "youtube": {
     "hold": "YouTube başlığı kullanıcı onayını bekliyor; onaydan sonra bu alan kaldırılıp yt_title/yt_description eklenecek"
   },
-  "video_url": "https://halililik86-alt.github.io/reels/ink-001-fly-in-my-soup.mp4"
+  "video_url": "https://halililik86-alt.github.io/reels/ink-001-fly-in-my-soup.mp4",
+  "media_id": "18119679703871660",
+  "permalink": "https://www.instagram.com/reel/DhViqGAA_DD/",
+  "published_at": "2026-12-24T15:38:28+0000"
 }
