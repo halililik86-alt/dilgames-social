@@ -1,0 +1,129 @@
+{
+ "id": "2026-12-25-ep012-ls5-put-the-kettle-on",
+ "title": "Put the kettle on",
+ "series": "London Survival #5",
+ "status": "approved",
+ "episode_no": 12,
+ "format": "London Survival: 0 sn görsel hata + İngiliz kuralı + ters köşe",
+ "duration_s": 18.13,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Tom",
+   "text": "It's a bit… tight.",
+   "t0": 0.06,
+   "t1": 1.97
+  },
+  {
+   "id": "L02",
+   "speaker": "Ellie",
+   "text": "Tom! What are you DOING?!",
+   "t0": 2.12,
+   "t1": 3.56
+  },
+  {
+   "id": "L03",
+   "speaker": "Tom",
+   "text": "You said, \"Put the kettle ON!\"",
+   "t0": 3.68,
+   "t1": 5.51
+  },
+  {
+   "id": "L04",
+   "speaker": "Ellie",
+   "text": "It means… MAKE TEA!",
+   "t0": 6.68,
+   "t1": 8.46
+  },
+  {
+   "id": "L05",
+   "speaker": "Tom",
+   "text": "Then SAY, \"Make tea!\"",
+   "t0": 8.58,
+   "t1": 10.2
+  },
+  {
+   "id": "L06",
+   "speaker": "Firefighter",
+   "text": "Right. This is serious.",
+   "t0": 10.6,
+   "t1": 13.46
+  },
+  {
+   "id": "L07",
+   "speaker": "Firefighter",
+   "text": "Somebody… put the kettle on.",
+   "t0": 13.76,
+   "t1": 15.84
+  },
+  {
+   "id": "L08",
+   "speaker": "Tom",
+   "text": "SEE?",
+   "t0": 16.39,
+   "t1": 16.83
+  }
+ ],
+ "captions": {
+  "instagram": "Ellie said, \"Put the kettle on.\" So Tom put it on. 😭🫖\n\nSend this to someone who takes everything literally.\n\nSave it 📌\n☕ \"Put the kettle on\" = boil some water, make tea\n💀 It is NOT a hat\n\nIn Britain, it's the answer to everything: bad news, good news, and firefighters.\n\nTea or coffee? 👇\n\n#learnenglish #britishculture #teatime #englishphrases #londonlife",
+  "facebook": "\"Put the kettle on,\" she said. So he did. 😂🫖\n\n☕ \"Put the kettle on\" = boil some water, make tea\n💀 It is NOT a hat\n\nTag someone who would need the fire brigade 😂\nFree 60-second English games: https://dilgames.app/en/?ref=ellietom_fb\n\n#LearnEnglish #BritishCulture #TeaTime",
+  "youtube": {
+   "title": "\"Put the Kettle On\" Does NOT Mean This 🫖 #shorts",
+   "description": "What does \"put the kettle on\" mean in British English? Ellie asks Tom to put the kettle on. He takes it literally, and now they need a firefighter.\n\n• \"Put the kettle on\" = start boiling water, usually to make tea\n• \"Put something on\" can also mean to wear it (put your hat on), and that is Tom's mistake\n\nLondon Survival #5: small British rules that surprise every visitor.\n\nAbout the series: Ellie & Tom is an animated English-learning comedy. Ellie, a Londoner, shows Tom what real English and British life are like.\n\nCharacters and video are AI-generated (animated, fictional).\nPractise free: https://dilgames.app/en/?ref=ellietom_yt\n\n#shorts #learnenglish #britishculture",
+   "tags": [
+    "put the kettle on meaning",
+    "british phrases",
+    "british tea",
+    "phrasal verbs",
+    "put on meaning",
+    "british english",
+    "learn english",
+    "london survival",
+    "english comedy",
+    "british culture",
+    "english idioms",
+    "tea time",
+    "esl",
+    "ellie and tom",
+    "real english"
+   ]
+  },
+  "tiktok": "she said \"put the kettle ON\" 😭🫖 the firefighter is SO british… london survival #5 #learnenglish #britishculture #teatok #londonlife #englishcomedy"
+ },
+ "pinned_comment": {
+  "instagram": "Tom here. It's still on. Tea or coffee? 👇",
+  "facebook": "Tom here. It's still on. Tea or coffee? 👇",
+  "youtube": "Tom here. It's still on. Tea or coffee? 👇",
+  "tiktok": "Tom here. It's still on. Tea or coffee? 👇"
+ },
+ "ig_thumb_offset_ms": 100,
+ "playlist": "Ellie & Tom · Day 1–30 in London",
+ "dm": {
+  "keyword": null
+ },
+ "kaizen": {
+  "benchmark_episode": "London Survival #1 (15.12): 8.389 izlenme, atlama %34,1, ort. 10,0 sn",
+  "applied_lessons": [
+   "London Survival serisi (en iyi 2 video)",
+   "KURALLAR.md: ilk karede görsel hata, aksiyon sahnesi, whip-pan/crash zoom, ters köşe",
+   "süre 18.13 sn"
+  ],
+  "how_we_beat_it": "0. saniyede kafada çaydanlık (yazısız anlaşılır) + aksiyon + itfaiyecinin çay istemesi ters köşesi"
+ },
+ "notes": "Kapak: ilk kare zaten kanca yazılı.",
+ "date": "2026-12-25 19:47 TR",
+ "ig_cover_url": null,
+ "ig_trial": null,
+ "approved_by": "kullanıcı 2026-12-24 (\"bölüm videolarını da üretip koyabilirsin sıraya\")"
+}
