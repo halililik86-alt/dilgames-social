@@ -2,6 +2,7 @@
 """Instagram için onaylanmış (approved/published) ve saati gelmiş reel'leri YouTube Shorts'a da yükler.
 
 Onay aynıdır: yalnızca main'de 'approved' ya da 'published' durumundaki reel'ler yüklenir.
+'yt_schedule': true olan onaylı reel, saati gelmeden gizli yüklenir ve YouTube'un kendi zamanlamasıyla publish_at'te açılır.
 Her reel bir kez yüklenir; sonuç spec'e 'youtube' alanı olarak yazılır. Instagram yayınından bağımsızdır.
 Kullanım: python3 scripts/youtube_due.py [--dry-run] [--max 1]
 """
@@ -94,19 +95,23 @@ def main():
         if s.get('status') not in ('approved', 'published') or s.get('youtube') or s.get('media') in ('image', 'story'):
             continue
         at = dt.datetime.fromisoformat(s['publish_at'])
-        if at <= now and s['publish_at'][:10] >= START:
+        early = s.get('yt_schedule') and at > now + dt.timedelta(minutes=20)  # YouTube zamanlamasıyla önceden yükle
+        if (at <= now or early) and s['publish_at'][:10] >= START:
             due.append((s['publish_at'], p, s))
     due.sort()
     if dry:
         print(json.dumps({'kanal': yt.whoami(), 'sirada': [d[2]['id'] for d in due]}, ensure_ascii=False))
     for _, p, s in due[:mx]:
+        at = dt.datetime.fromisoformat(s['publish_at']).astimezone(dt.timezone.utc)
+        when = at.strftime('%Y-%m-%dT%H:%M:%SZ') if at > now else None
         desc = s.get('yt_description') or (post_text(s) + '\n\n#shorts')  # seo.py üretir
         res = yt.upload(video_path(s), title(s), desc, s.get('yt_tags') or s.get('hashtags', []), dry, synthetic=s.get('type') in ('duel', 'ff', 'kaza', 'harf', 'duel2', 'ifade', 'sitkom', 'promo', 'ellietom', 'gelin', 'kagit'),
-                        lang=s.get('yt_lang', 'tr'), audio_lang=s.get('yt_audio_lang'))
+                        lang=s.get('yt_lang', 'tr'), audio_lang=s.get('yt_audio_lang'), publish_at=when)
         print(json.dumps({s['id']: res}, ensure_ascii=False))
         if dry: continue
         s['youtube'] = {'video_id': res['video_id'], 'url': res['url'], 'privacy': res.get('privacy'),
                         'uploaded_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
+        if when: s['youtube']['scheduled_for'] = res.get('publish_at') or when
         thumb(s)
         pl = playlists.add_one(s)  # serinin oynatma listesine (content/series.json); hata yüklemeyi etkilemez
         if pl: s['youtube']['playlist'] = pl
