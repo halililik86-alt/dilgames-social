@@ -35,5 +35,12 @@
   ],
   "yt_lang": "en",
   "yt_audio_lang": "en",
-  "yt_schedule": true
+  "yt_schedule": true,
+  "youtube": {
+    "video_id": "4mXcBSFuomM",
+    "url": "https://youtube.com/shorts/4mXcBSFuomM",
+    "privacy": "private",
+    "uploaded_at": "2026-12-25T07:41:40+00:00",
+    "scheduled_for": "2026-12-26T19:00:00Z"
+  }
 }

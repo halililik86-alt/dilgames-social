@@ -35,5 +35,12 @@
   ],
   "yt_lang": "en",
   "yt_audio_lang": "en",
-  "yt_schedule": true
+  "yt_schedule": true,
+  "youtube": {
+    "video_id": "qke00-mFHTA",
+    "url": "https://youtube.com/shorts/qke00-mFHTA",
+    "privacy": "private",
+    "uploaded_at": "2026-12-25T07:40:36+00:00",
+    "scheduled_for": "2026-12-26T10:00:00Z"
+  }
 }
