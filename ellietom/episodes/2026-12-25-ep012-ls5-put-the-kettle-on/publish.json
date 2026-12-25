@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "18095590667706196",
+  "permalink": "https://www.instagram.com/reel/DhYPbWjJZT4/",
+  "timestamp": "2026-12-25T16:47:42+0000",
+  "trial": null,
+  "at_utc": "2026-12-25T16:47:48Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1887488619210526",
+  "url": "https://www.facebook.com/reel/1887488619210526",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-25T16:47:59Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7723284112110290965",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "she said \"put the kettle ON\" 😭🫖 the firefighter is SO british… london survival #5 #learnenglish #britishculture #teatok #londonlife #englishcomedy",
+  "at_utc": "2026-12-25T16:48:02Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "nFxVu4PSp9A",
+  "url": "https://youtube.com/shorts/nFxVu4PSp9A",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-25T16:48:08Z",
+  "by": "github"
+ }
+}
