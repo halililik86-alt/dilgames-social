@@ -4,7 +4,7 @@
   "format": "ink",
   "pillar": "mizah",
   "series": "INK CARTOONS",
-  "status": "approved",
+  "status": "published",
   "approved_by": "Halil, 2026-12-25 sohbette: 'İkisini de kur' (Instagram + YouTube, 25 Aralık 13:00)",
   "platforms": [
     "instagram",
@@ -47,5 +47,8 @@
     "privacy": "private",
     "uploaded_at": "2026-12-25T08:46:15+00:00",
     "scheduled_for": "2026-12-25T10:00:00Z"
-  }
+  },
+  "media_id": "17928331719523716",
+  "permalink": "https://www.instagram.com/reel/DhXhBdfxXac/",
+  "published_at": "2026-12-25T10:02:17+0000"
 }
