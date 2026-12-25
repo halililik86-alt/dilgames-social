@@ -29,6 +29,15 @@ def video_file(s):
     return video
 
 
+def first_line(t):
+    return ((t or '').strip().splitlines() or [''])[0].strip()
+
+
+def already_posted(s):
+    """'once_check': true olan spec için: açıklamasının ilk satırı aynı olan gönderi hesapta varsa onu döndürür."""
+    return next((m for m in ig.recent_media() if first_line(m.get('caption')) == first_line(s['caption'])), None)
+
+
 def autopilot_on():
     # Kapatma anahtarı: content/autopilot/config.json "enabled": false iken otopilot spec'leri yayınlanmaz.
     try:
@@ -47,9 +56,14 @@ def main():
         acct = ig.whoami()
         print(json.dumps({'hesap': acct.get('username'), 'takipci': acct.get('followers_count'), 'gonderi': acct.get('media_count'),
                           'kota': ig.publishing_limit().get('data')}, ensure_ascii=False))
+        for m in ig.recent_media():
+            print('gonderi:', m.get('timestamp'), m.get('permalink'), first_line(m.get('caption'))[:80])
+    only = os.environ.get('ONLY', '').strip()  # bekçi tek bir reel ister; onay ve saat koşulu yine aranır
     due = []
     for path in sorted(glob.glob(os.path.join(ROOT, 'content/reels/*.json'))):
         s = json.load(open(path, encoding='utf-8'))
+        if only and s['id'] != only:
+            continue
         if s.get('autopilot') and not autopilot_on():
             continue  # kapatma anahtarı
         if 'instagram' not in s.get('platforms', ['instagram']):
@@ -81,6 +95,14 @@ def main():
             s.update({'status': 'published', 'media_id': res['media_id'], 'permalink': res.get('permalink'), 'published_at': res.get('timestamp')})
             json.dump(s, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2); open(path, 'a').write('\n')
             continue
+        if s.get('once_check'):  # aynı video hesapta varsa (elle ya da yarım kalmış çalışmadan) yeniden paylaşma
+            m = already_posted(s)
+            if m:
+                print(json.dumps({rid: {'zaten_yayinda': m.get('permalink')}}, ensure_ascii=False))
+                if dry: continue
+                s.update({'status': 'published', 'media_id': m['id'], 'permalink': m.get('permalink'), 'published_at': m.get('timestamp')})
+                json.dump(s, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2); open(path, 'a').write('\n')
+                continue
         video = video_file(s)
         res = ig.publish_reel(video, post_text(s), s.get('cover_offset_ms', 1500), True, dry, bool(s.get('trial')), s.get('cover_url'), s.get('video_url'))
         print(json.dumps({rid: res}, ensure_ascii=False))

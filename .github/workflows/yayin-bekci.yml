@@ -1,0 +1,39 @@
+name: Yayın bekçisi (saatinde Instagram)
+
+# GitHub zamanlayıcısı saatlerce gecikebildiği için: 'bekci': true olan onaylı reel'lerin saatini bekler, gelince publish.yml'i başlatır.
+# Kendisi yayın yapmaz ve Instagram anahtarını görmez. Sıra bitince kendiliğinden durur. Ayrıntı: scripts/yayin_bekci.py
+# Buradaki zamanlayıcı yedektir: bekçi bir nedenle durduysa yeniden başlatır.
+on:
+  schedule:
+    - cron: '27 2,5,8,12,14,16,22 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Yalnızca dene: planı yaz, publish.yml'i deneme modunda başlat'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: yayin-bekci
+  cancel-in-progress: false
+
+jobs:
+  bekle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            scripts
+            content/reels
+      - name: Bekle ve başlat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u scripts/yayin_bekci.py ${{ inputs.dry_run && '--dry-run' || '' }}

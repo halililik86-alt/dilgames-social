@@ -58,6 +58,11 @@ def publishing_limit():
     return call('GET', f'{env("IG_USER_ID")}/content_publishing_limit', {'fields': 'quota_usage,config'})
 
 
+def recent_media(limit=50):
+    """Kendi hesabımızın son gönderileri (salt okuma): aynı videonun ikinci kez paylaşılmasını önlemek için."""
+    return call('GET', f'{env("IG_USER_ID")}/media', {'fields': 'id,caption,permalink,timestamp', 'limit': str(limit)}).get('data', [])
+
+
 def wait_container(cid, tries=30, every=10):
     for _ in range(tries):
         st = call('GET', cid, {'fields': 'id,status,status_code'})
