@@ -59,6 +59,13 @@ def main():
         for m in ig.recent_media():
             print('gonderi:', m.get('timestamp'), m.get('permalink'), first_line(m.get('caption'))[:80])
     only = os.environ.get('ONLY', '').strip()  # bekçi tek bir reel ister; onay ve saat koşulu yine aranır
+    if dry and only:  # deneme + id (virgülle birden çok): videoyu Instagram'a işlet, yayınlama
+        for rid in only.split(','):
+            s = json.load(open(os.path.join(ROOT, 'content/reels', os.path.basename(rid) + '.json'), encoding='utf-8'))
+            try: r = ig.test_reel(post_text(s), s['video_url'], s.get('cover_offset_ms', 1500))
+            except SystemExit as e: r = str(e)[:300]
+            print('isleme:', rid, r, flush=True)
+        return
     due = []
     for path in sorted(glob.glob(os.path.join(ROOT, 'content/reels/*.json'))):
         s = json.load(open(path, encoding='utf-8'))
