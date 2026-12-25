@@ -33,6 +33,7 @@ jobs:
           sparse-checkout: |
             scripts
             content/reels
+            ellietom/episodes
       - name: Bekle ve başlat
         env:
           GH_TOKEN: ${{ github.token }}
