@@ -40,5 +40,12 @@
   "yt_audio_lang": "en",
   "yt_schedule": true,
   "bekci": true,
-  "once_check": true
+  "once_check": true,
+  "youtube": {
+    "video_id": "HE4r_43HPns",
+    "url": "https://youtube.com/shorts/HE4r_43HPns",
+    "privacy": "private",
+    "uploaded_at": "2026-12-25T08:46:15+00:00",
+    "scheduled_for": "2026-12-25T10:00:00Z"
+  }
 }
