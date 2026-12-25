@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: 'Yalnızca dene: planı yaz, publish.yml'i deneme modunda başlat'
+        description: 'Yalnızca dene: planı yaz, publish.yml deneme modunda başlasın'
         type: boolean
         default: false
 
