@@ -5,11 +5,11 @@
   "pillar": "mizah",
   "series": "INK CARTOONS",
   "status": "approved",
-  "approved_by": "Halil, 2026-12-25 sohbette: 'Tamam, sıraya al.' (YouTube zamanlaması)",
+  "approved_by": "Halil, 2026-12-25 sohbette: 'Tamam, sıraya al.' (YouTube zamanlaması); 'Instagram'ları da sıraya al.' (Instagram, aynı saatler)",
   "platforms": [
+    "instagram",
     "youtube"
   ],
-  "instagram_hold": "Halil o video için 'yayınla' demeden Instagram'a gitmez; deyince platforms listesine 'instagram' ekle",
   "video_url": "https://halililik86-alt.github.io/reels/ink-006-hey-nova.mp4",
   "duration": 43.5,
   "publish_at": "2026-12-27T22:00:00+03:00",
@@ -40,5 +40,7 @@
     "privacy": "private",
     "uploaded_at": "2026-12-25T07:43:44+00:00",
     "scheduled_for": "2026-12-27T19:00:00Z"
-  }
+  },
+  "bekci": true,
+  "once_check": true
 }

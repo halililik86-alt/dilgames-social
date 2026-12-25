@@ -5,11 +5,11 @@
   "pillar": "mizah",
   "series": "INK CARTOONS",
   "status": "approved",
-  "approved_by": "Halil, 2026-12-25 sohbette: 'Tamam, sıraya al.' (YouTube zamanlaması)",
+  "approved_by": "Halil, 2026-12-25 sohbette: 'Tamam, sıraya al.' (YouTube zamanlaması); 'Instagram'ları da sıraya al.' (Instagram, aynı saatler)",
   "platforms": [
+    "instagram",
     "youtube"
   ],
-  "instagram_hold": "Halil o video için 'yayınla' demeden Instagram'a gitmez; deyince platforms listesine 'instagram' ekle",
   "video_url": "https://halililik86-alt.github.io/reels/ink-008-family-photo.mp4",
   "duration": 22.5,
   "publish_at": "2026-12-28T22:00:00+03:00",
@@ -43,5 +43,7 @@
     "privacy": "private",
     "uploaded_at": "2026-12-25T07:45:47+00:00",
     "scheduled_for": "2026-12-28T19:00:00Z"
-  }
+  },
+  "bekci": true,
+  "once_check": true
 }
