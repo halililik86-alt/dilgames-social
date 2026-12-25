@@ -21,6 +21,8 @@ def video_file(s):
     video = os.path.join(ROOT, 'out', rid + '.mp4')
     if s.get('video') and os.path.exists(os.path.join(ROOT, s['video'])):
         return os.path.join(ROOT, s['video'])  # repoda duran (elle ya da yerelde üretilmiş) video
+    if s.get('video_url') and not s.get('release') and not s.get('video'):
+        return video  # Instagram dosyayı video_url'den kendisi çeker; yerel kopya gerekmez
     if not os.path.exists(video):
         os.makedirs(os.path.dirname(video), exist_ok=True)
         subprocess.run(['gh', 'release', 'download', s['release'], '-p', rid + '.mp4', '-D', os.path.dirname(video), '--clobber'], check=True)
