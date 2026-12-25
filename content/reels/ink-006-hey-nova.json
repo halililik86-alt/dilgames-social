@@ -33,5 +33,12 @@
   ],
   "yt_lang": "en",
   "yt_audio_lang": "en",
-  "yt_schedule": true
+  "yt_schedule": true,
+  "youtube": {
+    "video_id": "cGVCEP4QABc",
+    "url": "https://youtube.com/shorts/cGVCEP4QABc",
+    "privacy": "private",
+    "uploaded_at": "2026-12-25T07:43:44+00:00",
+    "scheduled_for": "2026-12-27T19:00:00Z"
+  }
 }

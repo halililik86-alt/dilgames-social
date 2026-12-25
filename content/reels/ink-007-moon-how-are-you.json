@@ -35,5 +35,12 @@
   ],
   "yt_lang": "en",
   "yt_audio_lang": "en",
-  "yt_schedule": true
+  "yt_schedule": true,
+  "youtube": {
+    "video_id": "6DoJOxR3p1g",
+    "url": "https://youtube.com/shorts/6DoJOxR3p1g",
+    "privacy": "private",
+    "uploaded_at": "2026-12-25T07:43:47+00:00",
+    "scheduled_for": "2026-12-28T10:00:00Z"
+  }
 }
