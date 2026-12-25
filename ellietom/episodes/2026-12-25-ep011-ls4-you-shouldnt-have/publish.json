@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "18081909185770848",
+  "permalink": "https://www.instagram.com/reel/DhXWHBhtrZ8/",
+  "timestamp": "2026-12-25T08:26:49+0000",
+  "trial": null,
+  "at_utc": "2026-12-25T08:26:56Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1816872742704100",
+  "url": "https://www.facebook.com/reel/1816872742704100",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-25T08:27:05Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7723153443233417237",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "he gave her a TOILET BRUSH for christmas 😭🎁 wait for mum… london survival #4 #learnenglish #britishhumour #christmasgifts #worstgift #englishcomedy",
+  "at_utc": "2026-12-25T08:27:08Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "XqA5twBI8UY",
+  "url": "https://youtube.com/shorts/XqA5twBI8UY",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-25T08:27:13Z",
+  "by": "github"
+ }
+}
