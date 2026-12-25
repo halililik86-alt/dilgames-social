@@ -6,7 +6,7 @@ Onay aynıdır: yalnızca main'de 'approved' ya da 'published' durumundaki reel'
 Her reel bir kez yüklenir; sonuç spec'e 'youtube' alanı olarak yazılır. Instagram yayınından bağımsızdır.
 Kullanım: python3 scripts/youtube_due.py [--dry-run] [--max 1]
 """
-import datetime as dt, glob, json, os, subprocess, sys
+import datetime as dt, glob, json, os, subprocess, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
@@ -42,6 +42,9 @@ def video_path(s):
     if not os.path.exists(v) and s.get('release'):
         os.makedirs(os.path.dirname(v), exist_ok=True)
         subprocess.run(['gh', 'release', 'download', s['release'], '-p', s['id'] + '.mp4', '-D', os.path.dirname(v), '--clobber'], check=True)
+    if not os.path.exists(v) and s.get('video_url'):  # yalnızca site deposunda duran video
+        os.makedirs(os.path.dirname(v), exist_ok=True)
+        urllib.request.urlretrieve(s['video_url'], v + '.part'); os.replace(v + '.part', v)
     return v
 
 

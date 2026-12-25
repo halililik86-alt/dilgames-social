@@ -5,7 +5,11 @@
   "pillar": "mizah",
   "series": "INK CARTOONS",
   "status": "approved",
-  "release": "ink-yayin-sirasi-1",
+  "approved_by": "Halil, 2026-12-25 sohbette: 'Tamam, sıraya al.' (YouTube zamanlaması)",
+  "platforms": [
+    "youtube"
+  ],
+  "instagram_hold": "Halil o video için 'yayınla' demeden Instagram'a gitmez; deyince platforms listesine 'instagram' ekle",
   "video_url": "https://halililik86-alt.github.io/reels/ink-005-speed-dating.mp4",
   "duration": 41.9,
   "publish_at": "2026-12-27T13:00:00+03:00",
