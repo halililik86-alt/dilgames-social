@@ -13,7 +13,7 @@ on:
         type: boolean
         default: false
       only:
-        description: 'Yalnızca bu id (boş = zamanı gelen ilk reel). Onay ve saat kuralı aynen geçerli.'
+        description: 'Yalnızca bu id (boş = zamanı gelen ilk reel). dry_run ile: videoyu Instagram işler, yayınlamaz'
         type: string
         default: ''
 

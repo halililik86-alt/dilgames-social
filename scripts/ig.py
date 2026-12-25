@@ -110,6 +110,12 @@ def publish_reel(video, caption, cover_offset_ms=None, share_to_feed=True, dry_r
     return {'container_id': c['id'], 'media_id': pub['id'], 'permalink': media.get('permalink'), 'timestamp': media.get('timestamp')}
 
 
+def test_reel(caption, video_url, cover_offset_ms=1500):
+    """Videoyu Instagram'a işletir ama YAYINLAMAZ (media_publish çağrılmaz); taslak kapsayıcı 24 saatte silinir."""
+    c = call('POST', f'{env("IG_USER_ID")}/media', {'media_type': 'REELS', 'caption': caption, 'video_url': video_url, 'thumb_offset': str(int(cover_offset_ms))})
+    return wait_container(c['id']).get('status_code')
+
+
 def publish_image(image_url, caption, dry_run=False):
     """Tek görsellik akış gönderisi (JPEG, herkese açık adres; en-boy 4:5 ile 1,91:1 arası)."""
     params = {'image_url': image_url, 'caption': caption}
