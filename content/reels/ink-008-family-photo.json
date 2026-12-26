@@ -45,5 +45,7 @@
     "scheduled_for": "2026-12-28T19:00:00Z"
   },
   "bekci": true,
-  "once_check": true
+  "once_check": true,
+  "cover": "media/covers/ink-008-family-photo.jpg",
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-008-family-photo.jpg"
 }

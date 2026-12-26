@@ -62,7 +62,7 @@ def main():
     if dry and only:  # deneme + id (virgülle birden çok): videoyu Instagram'a işlet, yayınlama
         for rid in only.split(','):
             s = json.load(open(os.path.join(ROOT, 'content/reels', os.path.basename(rid) + '.json'), encoding='utf-8'))
-            try: r = ig.test_reel(post_text(s), s['video_url'], s.get('cover_offset_ms', 1500))
+            try: r = ig.test_reel(post_text(s), s['video_url'], s.get('cover_offset_ms', 1500), s.get('cover_url'))
             except SystemExit as e: r = str(e)[:300]
             print('isleme:', rid, r, flush=True)
         return

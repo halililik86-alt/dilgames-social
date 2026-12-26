@@ -44,5 +44,7 @@
     "scheduled_for": "2026-12-26T19:00:00Z"
   },
   "bekci": true,
-  "once_check": true
+  "once_check": true,
+  "cover": "media/covers/ink-004-hi-hungry.jpg",
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-004-hi-hungry.jpg"
 }
