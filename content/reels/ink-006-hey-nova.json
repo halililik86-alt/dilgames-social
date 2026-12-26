@@ -42,5 +42,7 @@
     "scheduled_for": "2026-12-27T19:00:00Z"
   },
   "bekci": true,
-  "once_check": true
+  "once_check": true,
+  "cover": "media/covers/ink-006-hey-nova.jpg",
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-006-hey-nova.jpg"
 }

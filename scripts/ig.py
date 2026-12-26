@@ -110,9 +110,10 @@ def publish_reel(video, caption, cover_offset_ms=None, share_to_feed=True, dry_r
     return {'container_id': c['id'], 'media_id': pub['id'], 'permalink': media.get('permalink'), 'timestamp': media.get('timestamp')}
 
 
-def test_reel(caption, video_url, cover_offset_ms=1500):
+def test_reel(caption, video_url, cover_offset_ms=1500, cover_url=None):
     """Videoyu Instagram'a işletir ama YAYINLAMAZ (media_publish çağrılmaz); taslak kapsayıcı 24 saatte silinir."""
-    c = call('POST', f'{env("IG_USER_ID")}/media', {'media_type': 'REELS', 'caption': caption, 'video_url': video_url, 'thumb_offset': str(int(cover_offset_ms))})
+    c = call('POST', f'{env("IG_USER_ID")}/media', {'media_type': 'REELS', 'caption': caption, 'video_url': video_url,
+             **({'cover_url': cover_url} if cover_url else {'thumb_offset': str(int(cover_offset_ms))})})
     return wait_container(c['id']).get('status_code')
 
 
