@@ -39,7 +39,8 @@
     "url": "https://youtube.com/shorts/cPyp-qgzJ4I",
     "privacy": "private",
     "uploaded_at": "2026-12-25T07:43:42+00:00",
-    "scheduled_for": "2026-12-27T10:00:00Z"
+    "scheduled_for": "2026-12-27T10:00:00Z",
+    "thumbnail": "custom"
   },
   "bekci": true,
   "once_check": true,
