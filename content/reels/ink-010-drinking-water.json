@@ -39,5 +39,13 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-010-drinking-water.jpg",
-  "cover_url": "https://halililik86-alt.github.io/covers/ink-010-drinking-water.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-010-drinking-water.jpg",
+  "youtube": {
+    "video_id": "OADcJ_eVeoM",
+    "url": "https://youtube.com/shorts/OADcJ_eVeoM",
+    "privacy": "private",
+    "uploaded_at": "2026-12-26T19:06:16+00:00",
+    "scheduled_for": "2026-12-29T19:00:00Z",
+    "thumbnail": "custom"
+  }
 }
