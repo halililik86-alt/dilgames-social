@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "18126574987950196",
+  "permalink": "https://www.instagram.com/reel/DhaECNqzmhT/",
+  "timestamp": "2026-12-26T09:46:37+0000",
+  "trial": null,
+  "at_utc": "2026-12-26T09:46:43Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "1852457935993980",
+  "url": "https://www.facebook.com/reel/1852457935993980",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-26T09:46:52Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7723546519081666581",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "he brought GLOVES to boxing day 😭🥊 don't touch granny's toaster… london survival #6 #boxingday #learnenglish #britishculture #londonlife #englishcomedy",
+  "at_utc": "2026-12-26T09:46:58Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "75ZUvy-a40c",
+  "url": "https://youtube.com/shorts/75ZUvy-a40c",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-26T09:47:02Z",
+  "by": "github"
+ }
+}
