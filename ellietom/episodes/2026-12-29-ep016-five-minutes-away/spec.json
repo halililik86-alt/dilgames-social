@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-29-ep016-five-minutes-away",
+ "title": "Five minutes away",
+ "series": "Ellie & Tom",
+ "status": "approved",
+ "episode_no": 16,
+ "format": "İlişki anı: tek kelime alarmı + kendini ele verme; tek üretimde 10 plan (Renderforest Pro)",
+ "duration_s": 14.27,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Ellie",
+   "text": "I'm five minutes away!",
+   "t0": 0,
+   "t1": 1.18
+  },
+  {
+   "id": "L02",
+   "speaker": "Tom",
+   "text": "Me too! I can see the restaurant!",
+   "t0": 1.5,
+   "t1": 3.18
+  },
+  {
+   "id": "L03",
+   "speaker": "Ellie",
+   "text": "Why can I hear an echo?",
+   "t0": 7.13,
+   "t1": 8.36
+  },
+  {
+   "id": "L04",
+   "speaker": "Ellie",
+   "text": "You're early.",
+   "t0": 10.97,
+   "t1": 11.82
+  },
+  {
+   "id": "L05",
+   "speaker": "Tom",
+   "text": "So are you.",
+   "t0": 12.78,
+   "t1": 13.4
+  }
+ ],
+ "captions": {
+  "instagram": "Both of them were \"five minutes away.\" Both of them were at home. 🛁📞\n\nSend this to the friend who is ALWAYS five minutes away.\n\nSave it 📌\n🚿 \"I'm five minutes away.\" = I'm in the shower\n👟 \"I'm on my way.\" = I'm looking for my shoes\n🚪 \"I'm outside.\" = now I'm leaving\n\nWhich one are you? 👇\n\n#alwayslate #couplehumor #learnenglish #relatable #animation",
+  "facebook": "\"I'm five minutes away!\" said two people. From the same flat. 😂\n\nTag the friend who is always \"five minutes away\" 😂\nFree 60-second English games: https://dilgames.app/en/?ref=ellietom_fb\n\n#AlwaysLate #CoupleHumor #LearnEnglish",
+  "tiktok": "both \"5 minutes away\"… from the same hallway 😭📞 tag the friend who's always late #alwayslate #couplehumor #relatable #relationshipcomedy #learnenglish",
+  "youtube": {
+   "title": "\"I'm 5 Minutes Away\" 📞 They Were BOTH Still Home",
+   "description": "\"I'm five minutes away!\" Ellie is still in a towel. Tom is still brushing his teeth. They are on the phone in the same flat, and neither of them knows it. Who is always late in your life?\n\nEllie & Tom: a London couple, tiny lies, big trouble. New animated comedy shorts every week.\n\nCharacters, voices and animation are AI-generated (fictional).\n\n#couplecomedy #funnyanimation #shorts",
+   "tags": [
+    "i'm 5 minutes away",
+    "five minutes away",
+    "always late friend",
+    "on my way lie",
+    "couple comedy",
+    "funny couple animation",
+    "relationship humor",
+    "3d animation comedy",
+    "animated short",
+    "late for date",
+    "relatable couple",
+    "ellie and tom"
+   ],
+   "category": "23"
+  }
+ },
+ "pinned_comment": {
+  "instagram": "Ellie here. We WERE five minutes away. From the shower. Who is always late? 👇",
+  "facebook": "Ellie here. We WERE five minutes away. From the shower. Who is always late? 👇",
+  "youtube": "Ellie here. We WERE five minutes away. From the shower. Who is always late? 👇",
+  "tiktok": "Ellie here. We WERE five minutes away. From the shower. Who is always late? 👇"
+ },
+ "ig_thumb_offset_ms": 100,
+ "playlist": "Ellie & Tom · Couple Comedy",
+ "dm": {
+  "keyword": null
+ },
+ "kaizen": {
+  "benchmark_episode": "London Survival #1 (15.12): 8.389 izlenme",
+  "applied_lessons": [
+   "replik başına klip yerine çok planlı üretim, ort. plan 1,5 sn",
+   "kelime şakası yerine tanıdık ilişki anı",
+   "her yakın planda ifade dönüşümü, crash zoom, 1 sn sessizlik"
+  ],
+  "how_we_beat_it": "hep geç kalan arkadaşa gönderilir; ters köşe: ikisi de aynı evde, aynı yalan"
+ },
+ "notes": "Konuşma video modelinin kendi sesi; dialogue/st_dia = modelin özgün sahne sesi, st_bg = eklenen vurgu efektleri. Kapıda alt süre 14 sn (kullanıcı kararı: 15 sn videolar).",
+ "date": "2026-12-29 19:47 TR",
+ "ig_cover_url": null,
+ "ig_trial": null,
+ "approved_by": "kullanıcı 2026-12-26 21:49 (\"Tamam üret\"; takvim 27/28/29 Aralık 19:47)"
+}
