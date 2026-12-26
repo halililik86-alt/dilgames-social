@@ -180,7 +180,7 @@ def yt_publish(ep, spec, dry, publish_at):
     if publish_at:
         status["publishAt"] = publish_at
     meta = {"snippet": {"title": y["title"][:100], "description": y["description"], "tags": y.get("tags", []),
-                        "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": status}
+                        "categoryId": str(y.get("category", "27")), "defaultLanguage": "en", "defaultAudioLanguage": "en"}, "status": status}
     data = video.read_bytes()
     st, js, hd = http("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                       json.dumps(meta).encode(), {**h, "Content-Type": "application/json; charset=UTF-8",
