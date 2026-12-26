@@ -1,0 +1,106 @@
+{
+ "id": "2026-12-28-ep015-not-hungry",
+ "title": "I'm not hungry",
+ "series": "Ellie & Tom",
+ "status": "approved",
+ "episode_no": 15,
+ "format": "İlişki anı: tek kelime alarmı + kendini ele verme; tek üretimde 10 plan (Renderforest Pro)",
+ "duration_s": 15.13,
+ "files": {
+  "video": "final.mp4",
+  "cover": "cover.jpg",
+  "cover_yt": "cover_yt.jpg",
+  "cover_tt": "cover_tt.jpg",
+  "dialogue": "dialogue.wav",
+  "stems": {
+   "dia": "st_dia.wav",
+   "bg": "st_bg.wav"
+  }
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Ellie",
+   "text": "I'm not hungry.",
+   "t0": 0,
+   "t1": 1.2
+  },
+  {
+   "id": "L02",
+   "speaker": "Tom",
+   "text": "That was my last one!",
+   "t0": 7.62,
+   "t1": 9.0
+  },
+  {
+   "id": "L03",
+   "speaker": "Ellie",
+   "text": "I only had one.",
+   "t0": 9.06,
+   "t1": 10.42
+  },
+  {
+   "id": "L04",
+   "speaker": "Tom",
+   "text": "I ordered you your own.",
+   "t0": 10.48,
+   "t1": 11.95
+  },
+  {
+   "id": "L05",
+   "speaker": "Ellie",
+   "text": "Yours tastes better.",
+   "t0": 13.32,
+   "t1": 14.5
+  }
+ ],
+ "captions": {
+  "instagram": "\"I'm not hungry,\" she said. Tell that to his fries. 🍟💀\n\nSend this to the person who is never hungry but always eats yours.\n\nSave it 📌\n🍟 \"I'm not hungry.\" = I'm eating yours\n🤏 \"I only had one.\" = one handful\n🍔 \"Yours tastes better.\" = there is no winning\n\nWho steals your food? 👇\n\n#couplehumor #relatable #learnenglish #foodthief #animation",
+  "facebook": "She wasn't hungry. His fries disagree. 😂🍟\n\nHe even ordered her her own. She said: \"Yours tastes better.\"\n\nTag the food thief in your life 😂\nFree 60-second English games: https://dilgames.app/en/?ref=ellietom_fb\n\n#CoupleHumor #Relatable #LearnEnglish",
+  "tiktok": "she said she's NOT HUNGRY 😭🍟 he even ordered her own… #couplehumor #foodthief #relatable #relationshipcomedy #learnenglish",
+  "youtube": {
+   "title": "\"I'm Not Hungry\" She Said 🍟 Then She Ate His Fries",
+   "description": "She said \"I'm not hungry\", then every single fry disappeared. Tom has a plan: he orders Ellie her own. It does not work. Does your girlfriend, boyfriend or best friend steal your food too?\n\nEllie & Tom: a London couple, tiny lies, big trouble. New animated comedy shorts every week.\n\nCharacters, voices and animation are AI-generated (fictional).\n\n#couplecomedy #funnyanimation #shorts",
+   "tags": [
+    "i'm not hungry",
+    "girlfriend eats my fries",
+    "my girlfriend is not hungry",
+    "food thief",
+    "couple comedy",
+    "funny couple animation",
+    "relationship humor",
+    "3d animation comedy",
+    "animated short",
+    "stealing fries",
+    "relatable couple",
+    "ellie and tom"
+   ],
+   "category": "23"
+  }
+ },
+ "pinned_comment": {
+  "instagram": "Tom here. I bought her her OWN. Who steals your fries? 👇",
+  "facebook": "Tom here. I bought her her OWN. Who steals your fries? 👇",
+  "youtube": "Tom here. I bought her her OWN. Who steals your fries? 👇",
+  "tiktok": "Tom here. I bought her her OWN. Who steals your fries? 👇"
+ },
+ "ig_thumb_offset_ms": 100,
+ "playlist": "Ellie & Tom · Couple Comedy",
+ "dm": {
+  "keyword": null
+ },
+ "kaizen": {
+  "benchmark_episode": "London Survival #1 (15.12): 8.389 izlenme",
+  "applied_lessons": [
+   "replik başına klip yerine çok planlı üretim, ort. plan 1,5 sn",
+   "kelime şakası yerine tanıdık ilişki anı",
+   "her yakın planda ifade dönüşümü, crash zoom, 1 sn sessizlik"
+  ],
+  "how_we_beat_it": "herkesin yaşadığı patates hırsızlığı; ters köşe: ikinci porsiyon işe yaramaz"
+ },
+ "notes": "Konuşma video modelinin kendi sesi; dialogue/st_dia = modelin özgün sahne sesi, st_bg = eklenen vurgu efektleri. Kapıda alt süre 14 sn (kullanıcı kararı: 15 sn videolar).",
+ "date": "2026-12-28 19:47 TR",
+ "ig_cover_url": null,
+ "ig_trial": null,
+ "approved_by": "kullanıcı 2026-12-26 21:49 (\"Tamam üret\"; takvim 27/28/29 Aralık 19:47)"
+}
