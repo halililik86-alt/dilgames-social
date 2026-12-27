@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "18445776019196310",
+  "permalink": "https://www.instagram.com/reel/DhdY_kMKxHu/",
+  "timestamp": "2026-12-27T16:47:30+0000",
+  "trial": null,
+  "at_utc": "2026-12-27T16:47:35Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "3835106443331452",
+  "url": "https://www.facebook.com/reel/3835106443331452",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-27T16:47:48Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7724026155795499014",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "she was ACTUALLY fine 😭 he told on himself… what vase?? #imfine #couplehumor #relatable #relationshipcomedy #learnenglish",
+  "at_utc": "2026-12-27T16:47:54Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "egqbrVQjESY",
+  "url": "https://youtube.com/shorts/egqbrVQjESY",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "{\"error\": {\"code\": 409, \"message\": \"Requested entity already exists\", \"errors\": [{\"message\": \"Requested entity already exists\", \"domain\": \"global\", \"reason\": \"a",
+  "at_utc": "2026-12-27T16:48:01Z",
+  "by": "github"
+ }
+}
