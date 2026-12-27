@@ -42,5 +42,13 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-012-dont-move.jpg",
-  "cover_url": "https://halililik86-alt.github.io/covers/ink-012-dont-move.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-012-dont-move.jpg",
+  "youtube": {
+    "video_id": "TntZasRVjGI",
+    "url": "https://youtube.com/shorts/TntZasRVjGI",
+    "privacy": "private",
+    "uploaded_at": "2026-12-27T20:16:18+00:00",
+    "scheduled_for": "2026-12-30T16:00:00Z",
+    "thumbnail": "custom"
+  }
 }
