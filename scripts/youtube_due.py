@@ -3,6 +3,7 @@
 
 Onay aynıdır: yalnızca main'de 'approved' ya da 'published' durumundaki reel'ler yüklenir.
 'yt_schedule': true olan onaylı reel, saati gelmeden gizli yüklenir ve YouTube'un kendi zamanlamasıyla publish_at'te açılır.
+'yt_publish_at' varsa YouTube saati odur (publish_at o zaman yalnızca Instagram'ındır); zaten yüklenmiş videonun saatini değiştirmez.
 Her reel bir kez yüklenir; sonuç spec'e 'youtube' alanı olarak yazılır. Instagram yayınından bağımsızdır.
 Kullanım: python3 scripts/youtube_due.py [--dry-run] [--max 1]
 """
@@ -16,6 +17,10 @@ from tr import soru_eki  # noqa: E402
 from produce import post_text  # noqa: E402
 
 START = os.environ.get('YT_START', '2026-10-21')  # bundan eski reel'ler geriye dönük yüklenmez
+
+
+def yt_at(s):
+    return dt.datetime.fromisoformat(s.get('yt_publish_at') or s['publish_at'])
 
 
 def title(s):
@@ -97,7 +102,7 @@ def main():
             continue  # kapatma anahtarı
         if s.get('status') not in ('approved', 'published') or s.get('youtube') or s.get('media') in ('image', 'story'):
             continue
-        at = dt.datetime.fromisoformat(s['publish_at'])
+        at = yt_at(s)
         early = s.get('yt_schedule') and at > now + dt.timedelta(minutes=20)  # YouTube zamanlamasıyla önceden yükle
         if (at <= now or early) and s['publish_at'][:10] >= START:
             due.append((s['publish_at'], p, s))
@@ -105,7 +110,7 @@ def main():
     if dry:
         print(json.dumps({'kanal': yt.whoami(), 'sirada': [d[2]['id'] for d in due]}, ensure_ascii=False))
     for _, p, s in due[:mx]:
-        at = dt.datetime.fromisoformat(s['publish_at']).astimezone(dt.timezone.utc)
+        at = yt_at(s).astimezone(dt.timezone.utc)
         when = at.strftime('%Y-%m-%dT%H:%M:%SZ') if at > now else None
         desc = s.get('yt_description') or (post_text(s) + '\n\n#shorts')  # seo.py üretir
         res = yt.upload(video_path(s), title(s), desc, s.get('yt_tags') or s.get('hashtags', []), dry, synthetic=s.get('type') in ('duel', 'ff', 'kaza', 'harf', 'duel2', 'ifade', 'sitkom', 'promo', 'ellietom', 'gelin', 'kagit'),
