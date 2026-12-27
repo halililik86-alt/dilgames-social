@@ -4,7 +4,7 @@
   "format": "ink",
   "pillar": "mizah",
   "series": "INK CARTOONS",
-  "status": "approved",
+  "status": "published",
   "approved_by": "Halil, 2026-12-25 sohbette: 'Tamam, sıraya al.' (YouTube zamanlaması); 'Instagram'ları da sıraya al.' (Instagram, aynı saatler)",
   "platforms": [
     "instagram",
@@ -45,5 +45,8 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-005-speed-dating.jpg",
-  "cover_url": "https://halililik86-alt.github.io/covers/ink-005-speed-dating.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-005-speed-dating.jpg",
+  "media_id": "18104037305393050",
+  "permalink": "https://www.instagram.com/reel/DhcqfNHSkg7/",
+  "published_at": "2026-12-27T10:01:22+0000"
 }
