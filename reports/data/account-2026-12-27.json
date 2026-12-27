@@ -1,12 +1,33 @@
 {
- "at": "2026-12-27T15:10:37+00:00",
+ "at": "2026-12-27T20:35:07+00:00",
  "account": {
   "id": "17841416860945444",
   "followers_count": 136,
-  "media_count": 57,
+  "media_count": 58,
   "username": "dilgamesapp"
  },
  "media": [
+  {
+   "id": "18082304156737249",
+   "caption": "She said \"Turn off the lights.\" Nova turned off the MOON 🌙😂",
+   "comments_count": 0,
+   "like_count": 26,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhdoapKBYNz/",
+   "timestamp": "2026-12-27T19:02:20+0000",
+   "insights": {
+    "views": 1407,
+    "reach": 903,
+    "likes": 26,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 26,
+    "ig_reels_avg_watch_time": 21314,
+    "ig_reels_video_view_total_time": 23318225
+   }
+  },
   {
    "id": "18104037305393050",
    "caption": "Speed dating, but every wrong answer gets launched through the ceiling 🚀😂",
@@ -17,15 +38,15 @@
    "permalink": "https://www.instagram.com/reel/DhcqfNHSkg7/",
    "timestamp": "2026-12-27T10:01:22+0000",
    "insights": {
-    "views": 1850,
-    "reach": 1426,
+    "views": 1980,
+    "reach": 1514,
     "likes": 63,
     "comments": 0,
     "shares": 1,
-    "saved": 2,
-    "total_interactions": 69,
-    "ig_reels_avg_watch_time": 23661,
-    "ig_reels_video_view_total_time": 36202145
+    "saved": 3,
+    "total_interactions": 70,
+    "ig_reels_avg_watch_time": 23647,
+    "ig_reels_video_view_total_time": 38781881
    }
   },
   {
@@ -38,15 +59,15 @@
    "permalink": "https://www.instagram.com/reel/DhbDoLMBGUM/",
    "timestamp": "2026-12-26T19:02:16+0000",
    "insights": {
-    "views": 1927,
-    "reach": 1454,
+    "views": 1942,
+    "reach": 1465,
     "likes": 42,
     "comments": 0,
     "shares": 2,
     "saved": 4,
     "total_interactions": 48,
-    "ig_reels_avg_watch_time": 11775,
-    "ig_reels_video_view_total_time": 17391721
+    "ig_reels_avg_watch_time": 11772,
+    "ig_reels_video_view_total_time": 17517890
    }
   },
   {
@@ -80,15 +101,15 @@
    "permalink": "https://www.instagram.com/reel/DhYe0WgtEyM/",
    "timestamp": "2026-12-25T19:02:14+0000",
    "insights": {
-    "views": 1607,
-    "reach": 1125,
+    "views": 1609,
+    "reach": 1126,
     "likes": 12,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 12190,
-    "ig_reels_video_view_total_time": 13702355
+    "ig_reels_avg_watch_time": 12192,
+    "ig_reels_video_view_total_time": 13716811
    }
   },
   {
@@ -458,15 +479,15 @@
    "permalink": "https://www.instagram.com/reel/DgaczCXz29n/",
    "timestamp": "2026-12-01T16:51:41+0000",
    "insights": {
-    "views": 2287,
-    "reach": 1916,
+    "views": 2288,
+    "reach": 1917,
     "likes": 15,
     "comments": 0,
     "shares": 1,
     "saved": 3,
     "total_interactions": 20,
     "ig_reels_avg_watch_time": 9703,
-    "ig_reels_video_view_total_time": 18533871
+    "ig_reels_video_view_total_time": 18543174
    }
   },
   {
@@ -801,8 +822,8 @@
     "shares": 2,
     "saved": 1,
     "total_interactions": 21,
-    "ig_reels_avg_watch_time": 8236,
-    "ig_reels_video_view_total_time": 17454127
+    "ig_reels_avg_watch_time": 8233,
+    "ig_reels_video_view_total_time": 17454607
    }
   },
   {
@@ -2154,7 +2175,32 @@
       "end_time": "2026-12-25T08:00:00+0000"
      },
      {
-      "value": {},
+      "value": {
+       "0": 49,
+       "1": 54,
+       "2": 57,
+       "3": 58,
+       "4": 58,
+       "5": 62,
+       "6": 63,
+       "7": 71,
+       "8": 73,
+       "9": 76,
+       "10": 73,
+       "11": 77,
+       "12": 66,
+       "13": 61,
+       "14": 47,
+       "15": 33,
+       "16": 27,
+       "17": 22,
+       "18": 18,
+       "19": 14,
+       "20": 24,
+       "21": 34,
+       "22": 42,
+       "23": 40
+      },
       "end_time": "2026-12-26T08:00:00+0000"
      },
      {
@@ -2167,8 +2213,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1797174812&until=1797779612",
-   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1798384414&until=1798989214"
+   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1797194399&until=1797799199",
+   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=online_followers&period=lifetime&since=1798404001&until=1799008801"
   }
  },
  "daily": {
@@ -2291,7 +2337,7 @@
       "end_time": "2026-12-26T08:00:00+0000"
      },
      {
-      "value": 1450,
+      "value": 2573,
       "end_time": "2026-12-27T08:00:00+0000"
      }
     ],
@@ -2425,8 +2471,8 @@
    }
   ],
   "paging": {
-   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1793373212&until=1795878812",
-   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1798384414&until=1800890014"
+   "previous": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1793392799&until=1795898399",
+   "next": "https://graph.facebook.com/v26.0/17841416860945444/insights?metric=reach%2Cfollower_count&period=day&since=1798404001&until=1800909601"
   }
  },
  "demographics": {
@@ -2446,19 +2492,19 @@
        "results": [
         {
          "dimension_values": [
-          "Barvikha, Moscow Oblast"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
           "Potsdam, Brandenburg"
          ],
          "value": 1
         },
         {
          "dimension_values": [
-          "Al Khuraytiyat, Umm Salal"
+          "Sirjan, Kerman Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Basra, Basra Governorate"
          ],
          "value": 1
         },
@@ -2482,7 +2528,7 @@
         },
         {
          "dimension_values": [
-          "Izmir, İzmir Province"
+          "Bekasi, West Java"
          ],
          "value": 1
         },
@@ -2491,12 +2537,6 @@
           "Sogutlu, Trabzon Province"
          ],
          "value": 2
-        },
-        {
-         "dimension_values": [
-          "Yalıkavak, Muğla Province"
-         ],
-         "value": 1
         },
         {
          "dimension_values": [
@@ -2518,18 +2558,6 @@
         },
         {
          "dimension_values": [
-          "Iskenderun, Hatay Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Kalkancı, Samsun Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
           "Kars, Kars Province"
          ],
          "value": 1
@@ -2542,15 +2570,9 @@
         },
         {
          "dimension_values": [
-          "Cizre, Şırnak Province"
+          "Balıkesir, Balıkesir Province"
          ],
          "value": 1
-        },
-        {
-         "dimension_values": [
-          "Denizli, Denizli Province"
-         ],
-         "value": 2
         },
         {
          "dimension_values": [
@@ -2566,19 +2588,13 @@
         },
         {
          "dimension_values": [
+          "Chabahar, Sistan and Baluchestan Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
           "Beirut, Beirut Governorate"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Eslamshahr, Tehran Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Lahore, Punjab"
          ],
          "value": 1
         },
@@ -2590,13 +2606,13 @@
         },
         {
          "dimension_values": [
-          "Karadenizereglisi, Zonguldak Province"
+          "Jamadoba, Jharkhand"
          ],
          "value": 1
         },
         {
          "dimension_values": [
-          "Zonguldak, Zonguldak Province"
+          "Karadenizereglisi, Zonguldak Province"
          ],
          "value": 1
         },
@@ -2620,6 +2636,12 @@
         },
         {
          "dimension_values": [
+          "Tekirdag, Tekirdağ Province"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
           "Alasehir, Manisa Province"
          ],
          "value": 1
@@ -2632,13 +2654,37 @@
         },
         {
          "dimension_values": [
+          "Gaza, Gaza Strip"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Courtice, Ontario"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
           "Ankara, Ankara Province"
          ],
          "value": 13
         },
         {
          "dimension_values": [
+          "Damaturu, Yobe State"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
           "Irbil, Erbil Governorate"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Igdır, Iğdır Province"
          ],
          "value": 1
         },
@@ -2650,7 +2696,7 @@
         },
         {
          "dimension_values": [
-          "Serdivan, Sakarya Province"
+          "Bayat, Afyonkarahisar Province"
          ],
          "value": 1
         },
@@ -2662,25 +2708,19 @@
         },
         {
          "dimension_values": [
-          "Kulittalai, Tamil Nadu"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
-          "Bayat, Afyonkarahisar Province"
-         ],
-         "value": 1
-        },
-        {
-         "dimension_values": [
           "Tehran, Tehran Province"
          ],
          "value": 3
         },
         {
          "dimension_values": [
-          "Siirt, Siirt Province"
+          "Dubai, Dubai"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Beyagac, Denizli Province"
          ],
          "value": 1
         },
@@ -2704,13 +2744,19 @@
         },
         {
          "dimension_values": [
-          "Campinas, São Paulo (state)"
+          "Kızıltepe, Mardin Province"
          ],
          "value": 1
         },
         {
          "dimension_values": [
-          "Kızıltepe, Mardin Province"
+          "Richmond Hill, Ontario"
+         ],
+         "value": 1
+        },
+        {
+         "dimension_values": [
+          "Kayabası, Istanbul Province"
          ],
          "value": 1
         }
