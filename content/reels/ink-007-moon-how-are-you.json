@@ -4,7 +4,7 @@
   "format": "ink",
   "pillar": "mizah",
   "series": "INK CARTOONS",
-  "status": "approved",
+  "status": "published",
   "approved_by": "Halil, 2026-12-25 sohbette: 'Tamam, sıraya al.' (YouTube zamanlaması); 'Instagram'ları da sıraya al.' (Instagram, aynı saatler)",
   "platforms": [
     "instagram",
@@ -48,5 +48,8 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-007-moon-how-are-you.jpg",
-  "cover_url": "https://halililik86-alt.github.io/covers/ink-007-moon-how-are-you.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-007-moon-how-are-you.jpg",
+  "media_id": "18445453834181936",
+  "permalink": "https://www.instagram.com/reel/DhfPgEwMgWQ/",
+  "published_at": "2026-12-28T10:03:06+0000"
 }
