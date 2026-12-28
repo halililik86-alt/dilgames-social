@@ -4,10 +4,12 @@
 Onay aynıdır: yalnızca main'de 'approved' ya da 'published' durumundaki reel'ler yüklenir.
 'yt_schedule': true olan onaylı reel, saati gelmeden gizli yüklenir ve YouTube'un kendi zamanlamasıyla publish_at'te açılır.
 'yt_publish_at' varsa YouTube saati odur (publish_at o zaman yalnızca Instagram'ındır); zaten yüklenmiş videonun saatini değiştirmez.
+'parts_branch': depoya sığmayan uzun film, o dalda <id>.mp4.000, .001... parçaları olarak durur; indirilip birleştirilir ('sha256' ile denetlenir).
+'cover_later': true ise kapak yükleme anında değil, video işlendikten sonra (en az 90 dk) sonraki çalışmada kurulur.
 Her reel bir kez yüklenir; sonuç spec'e 'youtube' alanı olarak yazılır. Instagram yayınından bağımsızdır.
 Kullanım: python3 scripts/youtube_due.py [--dry-run] [--max 1]
 """
-import datetime as dt, glob, json, os, subprocess, sys, urllib.request
+import datetime as dt, glob, hashlib, json, os, subprocess, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
@@ -40,10 +42,30 @@ def title(s):
     return first[:90]
 
 
+def join_parts(s, v):
+    """Uzun filmi geçici daldaki parçalardan birleştirir; özet tutmazsa yükleme yapılmaz."""
+    git = lambda *a, **k: subprocess.run(['git', *a], cwd=ROOT, check=True, **k)
+    git('fetch', '-q', '--depth=1', 'origin', s['parts_branch'])
+    names = git('ls-tree', '--name-only', 'FETCH_HEAD', 'film/', capture_output=True, text=True).stdout.split()
+    parts = sorted(n for n in names if os.path.basename(n).startswith(s['id'] + '.mp4.'))
+    os.makedirs(os.path.dirname(v), exist_ok=True)
+    with open(v + '.part', 'wb') as f:
+        for n in parts:
+            git('cat-file', 'blob', 'FETCH_HEAD:' + n, stdout=f); f.flush()
+    h = hashlib.sha256()
+    with open(v + '.part', 'rb') as f:
+        for b in iter(lambda: f.read(1 << 20), b''): h.update(b)
+    if h.hexdigest() != s['sha256']:
+        sys.exit(f"{s['id']}: birleşen dosya asıl dosyayla aynı değil, yüklenmedi.")
+    os.replace(v + '.part', v)
+
+
 def video_path(s):
     if s.get('video') and os.path.exists(os.path.join(ROOT, s['video'])):
         return os.path.join(ROOT, s['video'])
     v = os.path.join(ROOT, 'out', s['id'] + '.mp4')
+    if not os.path.exists(v) and s.get('parts_branch'):
+        join_parts(s, v)
     if not os.path.exists(v) and s.get('release'):
         os.makedirs(os.path.dirname(v), exist_ok=True)
         subprocess.run(['gh', 'release', 'download', s['release'], '-p', s['id'] + '.mp4', '-D', os.path.dirname(v), '--clobber'], check=True)
@@ -73,6 +95,8 @@ def backfill_thumbs(dry, mx=3):
         y = s.get('youtube') or {}
         if not y.get('video_id') or 'thumbnail' in y or 'thumb_error' in y or not s.get('cover'):
             continue
+        if s.get('cover_later') and dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(y['uploaded_at']) < dt.timedelta(minutes=90):
+            continue  # YouTube işlemeyi bitirmeden gönderilen kapak video karesine dönüyor
         if dry:
             print('kapak sırada:', s['id']); continue
         if thumb(s):
@@ -114,13 +138,13 @@ def main():
         when = at.strftime('%Y-%m-%dT%H:%M:%SZ') if at > now else None
         desc = s.get('yt_description') or (post_text(s) + '\n\n#shorts')  # seo.py üretir
         res = yt.upload(video_path(s), title(s), desc, s.get('yt_tags') or s.get('hashtags', []), dry, synthetic=s.get('type') in ('duel', 'ff', 'kaza', 'harf', 'duel2', 'ifade', 'sitkom', 'promo', 'ellietom', 'gelin', 'kagit'),
-                        lang=s.get('yt_lang', 'tr'), audio_lang=s.get('yt_audio_lang'), publish_at=when)
+                        lang=s.get('yt_lang', 'tr'), audio_lang=s.get('yt_audio_lang'), publish_at=when, category=s.get('yt_category', '27'))
         print(json.dumps({s['id']: res}, ensure_ascii=False))
         if dry: continue
         s['youtube'] = {'video_id': res['video_id'], 'url': res['url'], 'privacy': res.get('privacy'),
                         'uploaded_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')}
         if when: s['youtube']['scheduled_for'] = res.get('publish_at') or when
-        thumb(s)
+        if not s.get('cover_later'): thumb(s)
         pl = playlists.add_one(s)  # serinin oynatma listesine (content/series.json); hata yüklemeyi etkilemez
         if pl: s['youtube']['playlist'] = pl
         json.dump(s, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2); open(p, 'a').write('\n')

@@ -1,0 +1,39 @@
+{
+  "id": "film-001-pazarlikci-buyukanne",
+  "type": "film",
+  "format": "film",
+  "status": "approved",
+  "platforms": [
+    "youtube"
+  ],
+  "parts_branch": "film-001-parcalar",
+  "sha256": "2d948621dbe2ee639a636f5c79714e0148981d7fed6077595cd29dbfd68806ea",
+  "duration": 733.5,
+  "publish_at": "2026-12-28T22:00:00+03:00",
+  "yt_publish_at": "2026-12-28T22:00:00+03:00",
+  "yt_schedule": true,
+  "caption": "What If Your GRANDMA Secretly Trained You to Be the World's Best NEGOTIATOR?",
+  "hashtags": [],
+  "yt_title": "What If Your GRANDMA Secretly Trained You to Be the World's Best NEGOTIATOR?",
+  "yt_description": "Your grandma never gave you a cookie for free. You thought she was just cheap. Then three robbers in paper plate masks walked into your bank, asked for a helicopter, and you knew exactly what to say.\n\nA paper-cut comedy about a cookie, a cow, a bank robbery that goes very politely wrong, and the one deal grandma never expected to lose.\n\n0:00 Nobody move\n1:12 The price of a cookie\n2:21 What's in the box\n3:18 Broccoli, round one\n4:08 One shelf in a freezer\n4:48 The seventh step\n5:59 The 8:15 to Toledo\n7:27 The oven mitt\n8:08 The hole in the page\n9:16 The last negotiation\n11:36 Sunday\n\nWhat would your grandma charge for a cookie? Tell us in the comments. Then go call her.\n\nMade by DilGames: dilgames.app\n\n#animation #comedy #grandma #whatif #papercut #animatedstory #storytime #family #negotiation #learnenglish",
+  "yt_tags": [
+    "what if your grandma",
+    "grandma story",
+    "animated story",
+    "funny animation",
+    "paper cut animation",
+    "what if you",
+    "negotiator",
+    "bank robbery comedy",
+    "family comedy",
+    "wholesome animation",
+    "storytime animation",
+    "animated short film"
+  ],
+  "yt_lang": "en",
+  "yt_audio_lang": "en",
+  "yt_category": "23",
+  "cover": "media/covers/film-001-pazarlikci-buyukanne.jpg",
+  "cover_later": true,
+  "approved_by": "Halil, 2026-12-28 18:51 sohbette: 'Bu videoyu bugün saat 22'de yayınlayalım.' (gösterilen metinler ve kapak, DilGames YouTube)"
+}
