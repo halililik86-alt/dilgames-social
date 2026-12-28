@@ -59,9 +59,9 @@ def whoami():
             'abone': c.get('statistics', {}).get('subscriberCount'), 'video': c.get('statistics', {}).get('videoCount')}
 
 
-def upload(video, title, description, tags=(), dry=False, synthetic=False, lang='tr', audio_lang=None, publish_at=None):
+def upload(video, title, description, tags=(), dry=False, synthetic=False, lang='tr', audio_lang=None, publish_at=None, category='27'):
     meta = {'snippet': {'title': title[:100], 'description': description[:4900], 'tags': [t.lstrip('#') for t in tags][:15],
-                        'categoryId': '27', 'defaultLanguage': lang, 'defaultAudioLanguage': audio_lang or lang},
+                        'categoryId': category, 'defaultLanguage': lang, 'defaultAudioLanguage': audio_lang or lang},
             'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'embeddable': True,
                        'containsSyntheticMedia': bool(synthetic)}}  # YouTube kuralı: gerçekçi AI görüntü bildirilir
     if publish_at:  # YouTube'un kendi zamanlaması (UTC RFC3339): gizli yüklenir, o saatte kendiliğinden herkese açılır
@@ -75,8 +75,8 @@ def upload(video, title, description, tags=(), dry=False, synthetic=False, lang=
     r, _ = _req(init)
     loc = r.headers['Location']
     with open(video, 'rb') as f:
-        put = urllib.request.Request(loc, data=f.read(), method='PUT', headers={'Content-Type': 'video/mp4', 'Content-Length': str(size)})
-    _, j = _req(put)
+        put = urllib.request.Request(loc, data=f, method='PUT', headers={'Content-Type': 'video/mp4', 'Content-Length': str(size)})  # parça parça gönderir (uzun film)
+        _, j = _req(put)
     return {'video_id': j['id'], 'url': f'https://youtube.com/shorts/{j["id"]}', 'privacy': j.get('status', {}).get('privacyStatus'),
             'upload_status': j.get('status', {}).get('uploadStatus'), 'publish_at': j.get('status', {}).get('publishAt')}
 
