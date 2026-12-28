@@ -35,5 +35,12 @@
   "yt_category": "23",
   "cover": "media/covers/film-001-pazarlikci-buyukanne.jpg",
   "cover_later": true,
-  "approved_by": "Halil, 2026-12-28 18:51 sohbette: 'Bu videoyu bugün saat 22'de yayınlayalım.' (gösterilen metinler ve kapak, DilGames YouTube)"
+  "approved_by": "Halil, 2026-12-28 18:51 sohbette: 'Bu videoyu bugün saat 22'de yayınlayalım.' (gösterilen metinler ve kapak, DilGames YouTube)",
+  "youtube": {
+    "video_id": "g5RnV_pnouE",
+    "url": "https://youtube.com/shorts/g5RnV_pnouE",
+    "privacy": "private",
+    "uploaded_at": "2026-12-28T15:59:12+00:00",
+    "scheduled_for": "2026-12-28T19:00:00Z"
+  }
 }
