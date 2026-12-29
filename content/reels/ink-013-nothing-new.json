@@ -45,5 +45,13 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-013-nothing-new.jpg",
-  "cover_url": "https://halililik86-alt.github.io/covers/ink-013-nothing-new.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-013-nothing-new.jpg",
+  "youtube": {
+    "video_id": "3lk6nbiANog",
+    "url": "https://youtube.com/shorts/3lk6nbiANog",
+    "privacy": "private",
+    "uploaded_at": "2026-12-29T08:27:48+00:00",
+    "scheduled_for": "2026-12-31T16:00:00Z",
+    "thumbnail": "custom"
+  }
 }
