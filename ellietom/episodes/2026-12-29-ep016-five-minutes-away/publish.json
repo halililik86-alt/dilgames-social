@@ -1,0 +1,37 @@
+{
+ "instagram": {
+  "status": "published",
+  "media_id": "18138041491839061",
+  "permalink": "https://www.instagram.com/reel/DhiilAxAp1V/",
+  "timestamp": "2026-12-29T16:47:26+0000",
+  "trial": null,
+  "at_utc": "2026-12-29T16:47:33Z",
+  "by": "github"
+ },
+ "facebook": {
+  "status": "published",
+  "video_id": "2233211314072807",
+  "url": "https://www.facebook.com/reel/2233211314072807",
+  "thumbnail": "ok",
+  "at_utc": "2026-12-29T16:47:41Z",
+  "by": "github"
+ },
+ "tiktok": {
+  "status": "sent_to_inbox",
+  "publish_id": "v_inbox_file~v2.7724766884587046933",
+  "mode": "UPLOAD_TO_INBOX",
+  "caption_for_user": "both \"5 minutes away\"… from the same hallway 😭📞 tag the friend who's always late #alwayslate #couplehumor #relatable #relationshipcomedy #learnenglish",
+  "at_utc": "2026-12-29T16:47:48Z",
+  "by": "github"
+ },
+ "youtube": {
+  "status": "published",
+  "video_id": "T2cEX5y7wrc",
+  "url": "https://youtube.com/shorts/T2cEX5y7wrc",
+  "publish_at": null,
+  "thumbnail": "ok",
+  "playlist": "ok",
+  "at_utc": "2026-12-29T16:47:54Z",
+  "by": "github"
+ }
+}
