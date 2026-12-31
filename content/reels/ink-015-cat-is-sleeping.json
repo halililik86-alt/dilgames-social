@@ -42,5 +42,13 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-015-cat-is-sleeping.jpg",
-  "cover_url": "https://halililik86-alt.github.io/covers/ink-015-cat-is-sleeping.jpg"
+  "cover_url": "https://halililik86-alt.github.io/covers/ink-015-cat-is-sleeping.jpg",
+  "youtube": {
+    "video_id": "PSl4uGoYnWo",
+    "url": "https://youtube.com/shorts/PSl4uGoYnWo",
+    "privacy": "private",
+    "uploaded_at": "2026-12-31T07:01:45+00:00",
+    "scheduled_for": "2026-12-31T16:47:00Z",
+    "thumbnail": "custom"
+  }
 }
