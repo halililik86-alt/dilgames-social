@@ -4,7 +4,7 @@
   "format": "ink",
   "pillar": "mizah",
   "series": "INK CARTOONS",
-  "status": "approved",
+  "status": "published",
   "approved_by": "Halil, 2026-12-31 09:53 sohbette: 'Kedi, kuaför ve raf. Bunları saat 19'a almanı istiyorum.' + 'Instagram'da saat 19'da yayınlanacak. YouTube'da 19.47.' (gösterilen metinler ve kapak)",
   "platforms": [
     "instagram",
@@ -49,5 +49,8 @@
     "uploaded_at": "2026-12-31T07:07:22+00:00",
     "scheduled_for": "2027-01-01T16:47:00Z",
     "thumbnail": "custom"
-  }
+  },
+  "media_id": "17924492514508447",
+  "permalink": "https://www.instagram.com/reel/DhqLsK7g7L5/",
+  "published_at": "2027-01-01T16:01:26+0000"
 }
