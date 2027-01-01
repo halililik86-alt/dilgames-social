@@ -4,7 +4,7 @@
   "format": "ink",
   "pillar": "mizah",
   "series": "INK CARTOONS",
-  "status": "approved",
+  "status": "published",
   "approved_by": "Halil, 2026-12-29 11:21 sohbette: 'Yayınlansın.' (YouTube 31 Aralık 19:00, Instagram 1 Ocak 13:00, gösterilen metinler ve kapak)",
   "platforms": [
     "instagram",
@@ -53,5 +53,8 @@
     "uploaded_at": "2026-12-29T08:27:48+00:00",
     "scheduled_for": "2026-12-31T16:00:00Z",
     "thumbnail": "custom"
-  }
+  },
+  "media_id": "18130979566987956",
+  "permalink": "https://www.instagram.com/reel/DhpiiSQpCAb/",
+  "published_at": "2027-01-01T10:01:51+0000"
 }
