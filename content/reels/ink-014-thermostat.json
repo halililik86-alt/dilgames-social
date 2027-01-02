@@ -4,7 +4,7 @@
   "format": "ink",
   "pillar": "mizah",
   "series": "INK CARTOONS",
-  "status": "approved",
+  "status": "published",
   "approved_by": "Halil, 2026-12-30 12:48 sohbette: 'Tamam, bunu sıraya alalım.' (YouTube 1 Ocak 19:00, Instagram 2 Ocak 13:00, gösterilen metinler ve kapak)",
   "platforms": [
     "instagram",
@@ -54,5 +54,8 @@
     "uploaded_at": "2026-12-30T09:59:47+00:00",
     "scheduled_for": "2027-01-01T16:00:00Z",
     "thumbnail": "custom"
-  }
+  },
+  "media_id": "18125519809999737",
+  "permalink": "https://www.instagram.com/reel/DhsHXVDSRuw/",
+  "published_at": "2027-01-02T10:02:10+0000"
 }
