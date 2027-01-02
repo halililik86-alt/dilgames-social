@@ -42,5 +42,13 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-019-tiny-bite.jpg",
-  "cover_url": "https://raw.githubusercontent.com/halililik86-alt/halililik86-alt.github.io/bekleyen-videolar/ink-019-tiny-bite.jpg"
+  "cover_url": "https://raw.githubusercontent.com/halililik86-alt/halililik86-alt.github.io/bekleyen-videolar/ink-019-tiny-bite.jpg",
+  "youtube": {
+    "video_id": "aTlWrs9WOSo",
+    "url": "https://youtube.com/shorts/aTlWrs9WOSo",
+    "privacy": "private",
+    "uploaded_at": "2027-01-02T11:30:45+00:00",
+    "scheduled_for": "2027-01-04T16:47:00Z",
+    "thumbnail": "custom"
+  }
 }

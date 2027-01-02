@@ -42,5 +42,13 @@
   "bekci": true,
   "once_check": true,
   "cover": "media/covers/ink-020-sofa-left.jpg",
-  "cover_url": "https://raw.githubusercontent.com/halililik86-alt/halililik86-alt.github.io/bekleyen-videolar/ink-020-sofa-left.jpg"
+  "cover_url": "https://raw.githubusercontent.com/halililik86-alt/halililik86-alt.github.io/bekleyen-videolar/ink-020-sofa-left.jpg",
+  "youtube": {
+    "video_id": "JvKDXa_Gyb8",
+    "url": "https://youtube.com/shorts/JvKDXa_Gyb8",
+    "privacy": "private",
+    "uploaded_at": "2027-01-02T11:30:52+00:00",
+    "scheduled_for": "2027-01-05T16:47:00Z",
+    "thumbnail": "custom"
+  }
 }
